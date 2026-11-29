@@ -1,16 +1,9 @@
 {
-  "updated_at": "2026-11-29T21:08:40Z",
+  "updated_at": "2026-11-29T21:30:14Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
-        {
-          "title": "New colouring book explores the Saanich Peninsula and beyond",
-          "title_ko": "새로운 컬러링북은 사니치 ​​반도와 그 너머를 탐험합니다.",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGlNVjgxUW85Ynd2UmFOVjlRRk85cEtObXRXNW5QSEozUl81T2JkaU9WWXFtYUZqQ3h3dXpSU3dUc3VLa0xGUTRFQUt4X0JIOU4yNnNmUm91MFBXSjlmMDJhVEhienQzcjJxVzM4d1FDLVNMV0NkQS0tS1pQS3U5MHZWQXl1N28zcUU0dVh1QjdkNVotb05sY2hJbVJ2UEdCTjFYOE5ZYw?oc=5",
-          "source": "Peninsula News Review",
-          "published": "2026-11-25T12:47:40Z"
-        },
         {
           "title": "New Saanich council to discuss slashing affordable housing project height and bike lane moratorium",
           "title_ko": "저렴한 주택 프로젝트 높이 인하와 자전거 도로 유예를 논의하는 새로운 Saanich 의회",
@@ -19,11 +12,18 @@
           "published": "2026-11-24T22:33:30Z"
         },
         {
-          "title": "BC Gov News",
-          "title_ko": "BC 주지사 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVlDVmNYdlpuYUJKMG1CMUdJWlhQU1BZWmNXN2JySFNDYVlkSFE2Sm9idVR5cGx1cEJNbkdyNHZHcUgzUjNZb1dVVUd6RHcyRGFTWXJzVm1uV0lySVJOV1g3dkx6ZTI4OHRQaERUMnN5U0Y1aXBZUFVxdldqOC1aMmFYRzBLSnRfOWhrb292VQ?oc=5",
+          "title": "Former B.C. NDP MLA George Heyman is dead",
+          "title_ko": "전 브리티시 컬럼비아 NDP MLA 조지 헤이먼(George Heyman)이 사망했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjQtd2xhdU9KVFo1Ul80M1JzVkpSSGw3b2ZFZ2ZTWml0bkhxOEl4dkEyN2lRLVRJZFlPdk9maHhQTUNFY3V1WW5OWlZ2Wm5TYl8tVUdycExnYVdRZXlVRGs4TTE1MjdXbl9XZWVmeXZSTm4td3BLMVo0cG1WQkMzM253?oc=5",
+          "source": "Saanich News",
+          "published": "2026-11-28T00:14:24Z"
+        },
+        {
+          "title": "Minister’s statement on North Saanich adviser",
+          "title_ko": "North Saanich 고문에 대한 장관의 성명",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JZE1mbk93WU9PaVZPcU5JMzltbG9yR243d3J4bVB0bW1TZVdHWXVhc0htSFlJdjQyZnlsSUFtcGF4VGVKYVo5eTQ4S1p4NEJ6N1cxSTZVUzNVS05zWmtV?oc=5",
           "source": "BC Gov News",
-          "published": "2026-11-21T07:14:58Z"
+          "published": "2026-06-16T21:40:14Z"
         }
       ]
     },
@@ -38,18 +38,18 @@
           "published": "2026-11-25T12:00:00Z"
         },
         {
+          "title": "King tides along Greater Victoria coastlines Nov 30 and Xmas",
+          "title_ko": "11월 30일과 크리스마스에 광역 빅토리아 해안선을 따라 만조가 발생함",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ01FTDlNZjA0cF81MVg1dnZ0cXlvNnRXWWptVHl2Rm5mSUx4VU1ha2lyZmUtbEZaUVVrWDM5b1dxZ2V5OVhMRkRRX0JyV0JjU190bXRpLXlhaHJITDhBckI0dERPOEdxckd0WmhUTGlSTDVJZ043a2Y4c0puZFVaZWhiMU1pcVFDU29lRkVhcF9rX25FRVE?oc=5",
+          "source": "islandsocialtrends.ca",
+          "published": "2026-11-29T19:58:32Z"
+        },
+        {
           "title": "Greater Victoria transit strike averted as tentative deal reached",
-          "title_ko": "잠정적 합의가 타결되면서 광역 빅토리아 대중교통 파업은 기피되었습니다",
+          "title_ko": "잠정적 합의가 타결됨에 따라 광역 빅토리아 대중교통 파업은 기각되었습니다",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTdMc3BldGF6ekFrWlE1YjJuVWR5c0JLaUkzeGJXaHMzczg5dkZpX25KcklTZE5MRll6d0NrakFRYWFvdUY2TjFRWG5jVi1WTXJSNURFeno5MGJNX1lmaWdiUUFsaHVYWHNtdnlTUTlGOENlLTNOQ2I4emtkSTMtdFVzV0hTbVA1VUl3U24tN01wWE0?oc=5",
           "source": "CBC",
           "published": "2026-11-26T11:00:00Z"
-        },
-        {
-          "title": "Victoria bus strike called off, B.C. Transit announces deal",
-          "title_ko": "빅토리아주 버스 파업 취소, 브리티시컬럼비아 교통공사, 합의 발표",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVEpSb1duU2RERkxTeUM1R2dud0RtSExIdUdFR2tYLWk1UTljSTV1RFBCVTRCd1V4cnp0OTA1dWJQSDBtQUJMWkJyNTNTeFkxaUF6SDNvbHlxSW5XQVB3c2swYjVVOVNpbHAyMy1QTWhITmNIcWtmTHpOSDhqMG5SMEZVVENvb28xWlI0X0xodUJ1U1RkMmx5XzZaamZNR1FTTXJLMVJXcFluVXB1amZ3d0Y5RWwzZw?oc=5",
-          "source": "CTV News",
-          "published": "2026-11-27T01:09:00Z"
         }
       ]
     },
@@ -97,11 +97,11 @@
           "published": "2026-11-29T15:36:51Z"
         },
         {
-          "title": "Quebec premier calls Manitoba counterpart's remarks intolerant after he brands Bill 21 'legislative racism'",
-          "title_ko": "퀘벡 총리는 Bill 21에 '입법적 인종차별'이라는 낙인을 찍은 후 매니토바 측의 발언을 용납하지 않는다고 비난했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVBzcW8tNk5xODZrVWNOMDlPaVR3WE5peDQ4YkJiT1pBOHFmakFTZjljQ1kzcTRtMXRpRVpHLUJhaFFzUkM0R3N5NjdPbkE0aTJ3Yy1Sb2pzbkllVXI5NmlKeGgzME1HY2FrX0FjS3pJXzVKdGhlbGtZVEhaZXNtdlhrTFFKZzRyc0F4V0pBcjJBdjBLeElybmR4aUQ3dHR3OVBTc3VtbTFyejZodjAtb1VHWU5vaC1RNGItNDVfdXcyWVpxLXpv?oc=5",
-          "source": "Montreal Gazette",
-          "published": "2026-11-28T22:00:21Z"
+          "title": "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
+          "title_ko": "퀘벡 보수당 지도자는 Bill 21 판결을 축하하지만 분리주의자에게는 '큰 손실'이라고 말했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDg0Z3h4OXpXX3NpcU9mTmxPSTROZTExMHJSRDF2OW1BS2xKQVFQLWJHSjlDOGsxRXJaRXRQTzN2aGJ2NEd3aXF6LW5qbTl1cEdfMDh0UW91LVBlNHNYRGR2RkNLcXVFQ2p3UDBTbnFONWJRMlJtVWJRbk9leHN4SGtGN2QtQ3JqWkZjWXZsdVd0QlN2VWpvdmx3dzVQRDViT0laZDcxMS12WV9CNVRhbldn?oc=5",
+          "source": "CBC",
+          "published": "2026-11-29T18:56:20Z"
         }
       ]
     }
