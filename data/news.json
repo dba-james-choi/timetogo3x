@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:32:27Z",
+  "updated_at": "2026-12-01T04:19:33Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
@@ -38,31 +38,24 @@
           "published": "2026-12-01T00:54:29Z"
         },
         {
+          "title": "NAV CANADA inaugurates the new Victoria Control Tower",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW9iYVFudzJtRDgwckc0eFRGTGlJUEFHSFVuN3I1ZUpwa3V3NWQ4cEhYTDJjdm9mZ1hKakd1YVdTLXRSUnNIU1BfdUdOS0FTekpmYk5YS0JnaEtIM1NtWGFOdUFQLUhRV2hKeThIQ083UWdoVnM2cHhyNC1aZnZOREFrMG9OdVpmd2tVcUN3UzlNZjV6MTNuc190aHN5N05UUWxzZXBpcjNsQQ?oc=5",
+          "source": "PR Newswire Canada",
+          "published": "2026-11-30T22:10:00Z"
+        },
+        {
           "title": "← 2017 Cycling Canada Gala in Victoria BC",
           "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUHA2RVVzdTRCR2V4bkljZzZKcjJGRFp6NTZ1ckhLdVdQUnBFTktzdXB0LVBoZVNNMkNtdXpCQjBCSUQzYUNPcTZGZGMwcGh5QWhseVpIWmF6ejNoa2N0S2dOQWg2TnBQa09iR2VYaDRNUEMxQUQ3ZjU4WXRIZ1FLaHNqZUdwRDZWZ1RKcm1QbkdnN3o2REVVQ3E3ZG0?oc=5",
           "source": "Canadian Cyclist",
           "published": "2026-11-30T14:04:40Z"
-        },
-        {
-          "title": "Victoria, Saanich hotels among $210M portfolio sale, largest in B.C. for decade",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFJvN0kyNlNRNk96V2dlSUZnbzYtUE5VODhEY044b29ndDJDZzNBVV9aQVJOaU52QlFGdmEzOUlDNEh2Ny0ya2pOXzBtb0N1MGpFZm9tT24tNHNXYm5QYmcyQjBUVnp6WVA4ckdiT1BrSnc0Ml9GVXhoZk90S3ZfNzc2aFBSQWdQMUNXZHMtck01aURhaUFtQ2VkYTRFMVh0eno1Y1hJWVA0a0ZhV1BKSw?oc=5",
-          "source": "Saanich News",
-          "published": "2026-11-30T23:24:50Z"
         }
       ]
     },
     "vancouver": {
       "label": "Vancouver",
       "articles": [
-        {
-          "title": "Driver killed after hitting hydro pole in East Vancouver, police watchdog investigating",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUENFWmNnV1NrV0U0S1VpLW9nLXYtRUZlYXhCa1Y3bkl4dUJxX3VCWE5pSGU4cHFnVktORmZXREVwR09fSElFNEg1ckdubVJucjFTdlRIMFp4cGlIdU5zNGhMeS1wbkJkUFhjWHgyWGNIakpXa2JFS0Vnd2VaWkpFdTRMbWdSTExYTmstMkhyN2k1a0c3LTlEaHk3b1g3S25FamQtRkhn?oc=5",
-          "source": "CBC",
-          "published": "2026-11-28T20:06:47Z"
-        },
         {
           "title": "Coastal flooding statement, rainfall warnings for Metro Vancouver",
           "title_ko": null,
@@ -71,11 +64,18 @@
           "published": "2026-12-01T01:09:00Z"
         },
         {
-          "title": "Vancouver Whitecaps preparing for big playoff crowd at BC Place",
+          "title": "BC Buy Local Week kicks off today",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVmExc3p6eDFiVGRIdGNMUHFIc0p1Vlp5RjU2TGF0ZVc3QzNEbTgzMERIQllTbld5Y0ZZWkdmdVREeVRvbXcxeTg1Q3dtUUpBVlBLamNNbUFULUhVT1hFMDFJbS1LdnhrSDBDckxTci16QUp3cXhaWUVWSXRCY2J3dXFiY0M?oc=5",
-          "source": "Daily Hive",
-          "published": "2026-12-01T00:01:00Z"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmh1dHc0Y2NuWkZRZk8yU2RycDRUczhuU3h1WmhGZHNVZm1OYVYtRGVldTEtQVVkSUk2VFh3OExEcUxEa1VIVW02OVZpcEpBeU9jSEdwUy1QNXBjY2t1bkg0WmNHOThKRlVsT284UTcxRzU5TzQxNGF3SWU0X1R2Nm9jU240ZXI1VTh1SA?oc=5",
+          "source": "CTV News",
+          "published": "2026-11-30T15:10:46Z"
+        },
+        {
+          "title": "Vancouver produces housing target report despite Doerkson’s plan to scrap legislation",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNakV3TzZtWVhTc05OalVudVZTaUg1SG5vS0preFhBMmRlZWh2QjVSS2xCdlpCejJDLVA3NWxhTG9lejZnVzNiRC1vd3pVWXlHZHgwN0RTOFlOeWJtREQwQ0ZiTnJqYTBqZXJNQS0xTVVKQ2VSTlBHRWpXODZiTjRsQlBWdnNJYVJVcnRHSkx3OVJXZkJ1UWRHTTN1V1RfeEdoOXNmeFBoM0NBMW9yQ2Q5bGx2VVFPZ1UwYVVMNTQ0NXZwRF94T2tuaUtJY085dFhkbU91Yk5MUW1iOXRLQ2dPcHI4QQ?oc=5",
+          "source": "Vancouver Is Awesome",
+          "published": "2026-11-30T22:02:23Z"
         }
       ]
     },
@@ -90,18 +90,18 @@
           "published": "2026-12-01T01:04:00Z"
         },
         {
-          "title": "Man arrested in Project South corruption probe among 11 charged in ‘murder-for-hire’ investigation",
+          "title": "York Regional Police Make 11 Arrests in Murder-for-Hire Network Investigation",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdnVUZk5KSlh2MjZqWFVvZjRLZ0xhWUMtbzVZQWc5MlNvOEFjWmpMZkU2QnlMeUQ3czREdVFSX3NaV0o3U1FORVB2N19MZlhSaE56NV81c2FsMmRSRGxWU3FsRGlpaFhmTXpkVzVnN2JfRERhdGl1NzVUVU5NSzg5UlV3d3Y0T2swZ0w0MEcyN2ZDVEdhZHFOZjJVNTlCU1NXQm5uS0JSOW04ajQ2dVVjRFF6ZjlJNDVaOWJoU21wNFc5eFhKREZZQlVkdmNuRWpfZVhqVi1QWEFVZ2UycEFTS0l4MjRJeEJ3Z1dFcGtB?oc=5",
-          "source": "Toronto Star",
-          "published": "2026-12-01T00:49:20Z"
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HZDNhVTcxZnlzSUVYY1BfRkJnbVZ0YlpkaWkzSmJ5RDd6QVJjRDZKRGNwR0s4ZEdhOU1uZW1oc1hWMG1TcW5lU185RQ?oc=5",
+          "source": "VOCM",
+          "published": "2026-11-30T20:02:00Z"
         },
         {
-          "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
+          "title": "Klein sues union over alleged ‘extremist,’ ‘alt-right’ labels used in mayoral race",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGd3aW43UXd5eG9yUVhpRTNyV3hTUl9LbkhFMVVTSjl0d2FhelgwS04tb2h0VUNQWkdQOGV6TlN4c2pKVjhscjFtVXIyTmVNVlNibzBqTkFBX05Rd3lUbnVvUHdHeGRYOWhWcWVOSWxUTDdvREU2cy1vUnptMHloSA?oc=5",
-          "source": "CNN",
-          "published": "2026-11-30T22:27:39Z"
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0Yzb3lxRVVNSjhtMzU2UnEycXpXejRMUEZHMURHQWFZUElsaDIzQzhkNzVzekRUSEV5dF9MU2YzWEdsNHRPVjBpbkNuTDF3RHRmaHF0MHZwX25sZUx3SWF1VGwzVGtuZDhfZkVaVzNvb0w1dzNzMTlwaFZPVjBaMVluNUMxcmYyOFpOZUYzZW84aWUxZzhNMkt5bk5naE80S1Z6b3dfbjdPNzhpbkxsckZ5M2xsQW0yNHc?oc=5",
+          "source": "CTV News",
+          "published": "2026-11-30T22:24:55Z"
         }
       ]
     }
