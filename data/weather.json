@@ -3,302 +3,302 @@
   "latitude": 48.4284,
   "longitude": -123.3656,
   "timezone": "America/Vancouver",
-  "updated_at": "2026-12-05T00:00",
+  "updated_at": "2026-12-05T13:00",
   "current": {
-    "time": "2026-12-05T00:00",
-    "temperature": 7.9,
-    "wind_speed": 8.2,
+    "time": "2026-12-05T13:00",
+    "temperature": 8.9,
+    "wind_speed": 15.6,
     "weather_code": 3,
-    "precipitation_probability": 0,
-    "pm10": 12.4,
-    "pm2_5": 10.6
+    "precipitation_probability": 4,
+    "pm10": 7.3,
+    "pm2_5": 6.0
   },
   "hourly": [
     {
-      "time": "2026-12-05T00:00",
-      "temperature": 7.9,
-      "precipitation_probability": 0,
-      "wind_speed": 8.2,
-      "weather_code": 3,
-      "pm10": 12.4,
-      "pm2_5": 10.6
-    },
-    {
-      "time": "2026-12-05T01:00",
-      "temperature": 8.1,
-      "precipitation_probability": 0,
-      "wind_speed": 8.0,
-      "weather_code": 3,
-      "pm10": 11.8,
-      "pm2_5": 10.3
-    },
-    {
-      "time": "2026-12-05T02:00",
-      "temperature": 7.7,
-      "precipitation_probability": 0,
-      "wind_speed": 7.6,
-      "weather_code": 3,
-      "pm10": 10.9,
-      "pm2_5": 9.6
-    },
-    {
-      "time": "2026-12-05T03:00",
-      "temperature": 7.1,
-      "precipitation_probability": 1,
-      "wind_speed": 5.6,
-      "weather_code": 2,
-      "pm10": 10.1,
-      "pm2_5": 9.1
-    },
-    {
-      "time": "2026-12-05T04:00",
-      "temperature": 6.5,
-      "precipitation_probability": 1,
-      "wind_speed": 3.1,
-      "weather_code": 3,
-      "pm10": 9.5,
-      "pm2_5": 8.9
-    },
-    {
-      "time": "2026-12-05T05:00",
-      "temperature": 7.1,
-      "precipitation_probability": 2,
-      "wind_speed": 0.8,
-      "weather_code": 3,
-      "pm10": 8.9,
-      "pm2_5": 8.4
-    },
-    {
-      "time": "2026-12-05T06:00",
-      "temperature": 6.9,
-      "precipitation_probability": 1,
-      "wind_speed": 5.4,
-      "weather_code": 3,
-      "pm10": 8.4,
-      "pm2_5": 7.9
-    },
-    {
-      "time": "2026-12-05T07:00",
-      "temperature": 7.0,
-      "precipitation_probability": 0,
-      "wind_speed": 5.3,
-      "weather_code": 3,
-      "pm10": 7.9,
-      "pm2_5": 7.3
-    },
-    {
-      "time": "2026-12-05T08:00",
-      "temperature": 7.2,
-      "precipitation_probability": 0,
-      "wind_speed": 7.2,
-      "weather_code": 3,
-      "pm10": 7.7,
-      "pm2_5": 7.0
-    },
-    {
-      "time": "2026-12-05T09:00",
-      "temperature": 7.7,
-      "precipitation_probability": 0,
-      "wind_speed": 13.2,
-      "weather_code": 3,
-      "pm10": 7.9,
-      "pm2_5": 7.1
-    },
-    {
-      "time": "2026-12-05T10:00",
-      "temperature": 8.1,
-      "precipitation_probability": 1,
-      "wind_speed": 13.5,
-      "weather_code": 3,
-      "pm10": 8.2,
-      "pm2_5": 7.3
-    },
-    {
-      "time": "2026-12-05T11:00",
-      "temperature": 8.7,
-      "precipitation_probability": 1,
-      "wind_speed": 10.9,
-      "weather_code": 3,
-      "pm10": 8.5,
-      "pm2_5": 7.3
-    },
-    {
-      "time": "2026-12-05T12:00",
-      "temperature": 9.0,
-      "precipitation_probability": 1,
-      "wind_speed": 12.6,
-      "weather_code": 3,
-      "pm10": 8.1,
-      "pm2_5": 6.8
-    },
-    {
       "time": "2026-12-05T13:00",
-      "temperature": 9.1,
-      "precipitation_probability": 2,
-      "wind_speed": 13.5,
+      "temperature": 8.9,
+      "precipitation_probability": 4,
+      "wind_speed": 15.6,
       "weather_code": 3,
       "pm10": 7.3,
-      "pm2_5": 5.9
-    },
-    {
-      "time": "2026-12-05T14:00",
-      "temperature": 9.2,
-      "precipitation_probability": 4,
-      "wind_speed": 13.0,
-      "weather_code": 3,
-      "pm10": 7.0,
-      "pm2_5": 5.6
-    },
-    {
-      "time": "2026-12-05T15:00",
-      "temperature": 9.1,
-      "precipitation_probability": 4,
-      "wind_speed": 12.4,
-      "weather_code": 3,
-      "pm10": 7.2,
-      "pm2_5": 5.7
-    },
-    {
-      "time": "2026-12-05T16:00",
-      "temperature": 8.9,
-      "precipitation_probability": 5,
-      "wind_speed": 10.1,
-      "weather_code": 3,
-      "pm10": 7.5,
       "pm2_5": 6.0
     },
     {
-      "time": "2026-12-05T17:00",
-      "temperature": 8.5,
+      "time": "2026-12-05T14:00",
+      "temperature": 9.4,
       "precipitation_probability": 5,
-      "wind_speed": 10.4,
+      "wind_speed": 12.9,
       "weather_code": 3,
-      "pm10": 7.7,
-      "pm2_5": 6.2
+      "pm10": 7.4,
+      "pm2_5": 6.1
+    },
+    {
+      "time": "2026-12-05T15:00",
+      "temperature": 9.5,
+      "precipitation_probability": 3,
+      "wind_speed": 12.2,
+      "weather_code": 3,
+      "pm10": 7.9,
+      "pm2_5": 6.4
+    },
+    {
+      "time": "2026-12-05T16:00",
+      "temperature": 9.2,
+      "precipitation_probability": 3,
+      "wind_speed": 10.7,
+      "weather_code": 3,
+      "pm10": 8.3,
+      "pm2_5": 6.8
+    },
+    {
+      "time": "2026-12-05T17:00",
+      "temperature": 8.1,
+      "precipitation_probability": 3,
+      "wind_speed": 10.8,
+      "weather_code": 3,
+      "pm10": 8.5,
+      "pm2_5": 7.1
     },
     {
       "time": "2026-12-05T18:00",
-      "temperature": 8.1,
-      "precipitation_probability": 4,
-      "wind_speed": 10.2,
+      "temperature": 7.5,
+      "precipitation_probability": 2,
+      "wind_speed": 11.4,
       "weather_code": 3,
-      "pm10": 8.0,
-      "pm2_5": 6.6
+      "pm10": 8.6,
+      "pm2_5": 7.3
     },
     {
       "time": "2026-12-05T19:00",
-      "temperature": 7.8,
-      "precipitation_probability": 3,
-      "wind_speed": 10.5,
+      "temperature": 7.6,
+      "precipitation_probability": 2,
+      "wind_speed": 12.3,
       "weather_code": 3,
-      "pm10": 8.4,
-      "pm2_5": 7.0
+      "pm10": 9.0,
+      "pm2_5": 7.7
     },
     {
       "time": "2026-12-05T20:00",
-      "temperature": 7.7,
-      "precipitation_probability": 3,
-      "wind_speed": 10.5,
+      "temperature": 7.9,
+      "precipitation_probability": 2,
+      "wind_speed": 10.7,
       "weather_code": 3,
-      "pm10": 9.0,
-      "pm2_5": 7.6
+      "pm10": 9.4,
+      "pm2_5": 8.3
     },
     {
       "time": "2026-12-05T21:00",
-      "temperature": 7.5,
-      "precipitation_probability": 3,
+      "temperature": 7.8,
+      "precipitation_probability": 1,
       "wind_speed": 9.2,
       "weather_code": 3,
       "pm10": 9.8,
-      "pm2_5": 8.4
+      "pm2_5": 8.7
     },
     {
       "time": "2026-12-05T22:00",
-      "temperature": 7.2,
-      "precipitation_probability": 3,
-      "wind_speed": 8.6,
+      "temperature": 7.4,
+      "precipitation_probability": 1,
+      "wind_speed": 9.1,
       "weather_code": 3,
-      "pm10": 10.5,
-      "pm2_5": 9.2
+      "pm10": 10.3,
+      "pm2_5": 9.4
     },
     {
       "time": "2026-12-05T23:00",
       "temperature": 6.9,
-      "precipitation_probability": 3,
-      "wind_speed": 8.5,
+      "precipitation_probability": 1,
+      "wind_speed": 10.1,
       "weather_code": 3,
-      "pm10": 11.0,
-      "pm2_5": 9.8
+      "pm10": 11.3,
+      "pm2_5": 10.4
+    },
+    {
+      "time": "2026-12-06T00:00",
+      "temperature": 6.6,
+      "precipitation_probability": 1,
+      "wind_speed": 10.3,
+      "weather_code": 3,
+      "pm10": 12.1,
+      "pm2_5": 11.3
+    },
+    {
+      "time": "2026-12-06T01:00",
+      "temperature": 6.4,
+      "precipitation_probability": 1,
+      "wind_speed": 10.2,
+      "weather_code": 3,
+      "pm10": 12.8,
+      "pm2_5": 12.0
+    },
+    {
+      "time": "2026-12-06T02:00",
+      "temperature": 6.1,
+      "precipitation_probability": 1,
+      "wind_speed": 8.7,
+      "weather_code": 3,
+      "pm10": 13.2,
+      "pm2_5": 12.4
+    },
+    {
+      "time": "2026-12-06T03:00",
+      "temperature": 5.4,
+      "precipitation_probability": 1,
+      "wind_speed": 7.6,
+      "weather_code": 3,
+      "pm10": 13.6,
+      "pm2_5": 12.8
+    },
+    {
+      "time": "2026-12-06T04:00",
+      "temperature": 5.1,
+      "precipitation_probability": 1,
+      "wind_speed": 6.7,
+      "weather_code": 3,
+      "pm10": 13.6,
+      "pm2_5": 12.8
+    },
+    {
+      "time": "2026-12-06T05:00",
+      "temperature": 4.8,
+      "precipitation_probability": 1,
+      "wind_speed": 6.3,
+      "weather_code": 3,
+      "pm10": 13.5,
+      "pm2_5": 12.8
+    },
+    {
+      "time": "2026-12-06T06:00",
+      "temperature": 4.5,
+      "precipitation_probability": 1,
+      "wind_speed": 4.3,
+      "weather_code": 3,
+      "pm10": 13.4,
+      "pm2_5": 12.6
+    },
+    {
+      "time": "2026-12-06T07:00",
+      "temperature": 4.7,
+      "precipitation_probability": 2,
+      "wind_speed": 2.9,
+      "weather_code": 3,
+      "pm10": 13.1,
+      "pm2_5": 12.3
+    },
+    {
+      "time": "2026-12-06T08:00",
+      "temperature": 5.0,
+      "precipitation_probability": 2,
+      "wind_speed": 4.5,
+      "weather_code": 3,
+      "pm10": 11.7,
+      "pm2_5": 11.0
+    },
+    {
+      "time": "2026-12-06T09:00",
+      "temperature": 5.2,
+      "precipitation_probability": 2,
+      "wind_speed": 6.5,
+      "weather_code": 3,
+      "pm10": 10.0,
+      "pm2_5": 9.4
+    },
+    {
+      "time": "2026-12-06T10:00",
+      "temperature": 6.6,
+      "precipitation_probability": 3,
+      "wind_speed": 10.6,
+      "weather_code": 3,
+      "pm10": 7.9,
+      "pm2_5": 7.3
+    },
+    {
+      "time": "2026-12-06T11:00",
+      "temperature": 8.2,
+      "precipitation_probability": 4,
+      "wind_speed": 6.6,
+      "weather_code": 3,
+      "pm10": 6.5,
+      "pm2_5": 5.8
+    },
+    {
+      "time": "2026-12-06T12:00",
+      "temperature": 8.8,
+      "precipitation_probability": 5,
+      "wind_speed": 5.1,
+      "weather_code": 3,
+      "pm10": 6.1,
+      "pm2_5": 5.4
     }
   ],
   "daily": [
     {
       "date": "2026-12-05",
-      "temp_max": 9.2,
-      "temp_min": 6.4,
+      "temp_max": 9.6,
+      "temp_min": 4.4,
       "precipitation_probability_max": 5,
-      "wind_speed_max": 13.5,
-      "weather_code": 3,
-      "pm10_avg": 8.9,
-      "pm2_5_avg": 7.7
+      "wind_speed_max": 15.6,
+      "weather_code": 45,
+      "pm10_avg": 10.0,
+      "pm2_5_avg": 8.9
     },
     {
       "date": "2026-12-06",
-      "temp_max": 10.1,
-      "temp_min": 4.0,
-      "precipitation_probability_max": 14,
-      "wind_speed_max": 14.5,
+      "temp_max": 9.0,
+      "temp_min": 4.5,
+      "precipitation_probability_max": 28,
+      "wind_speed_max": 22.7,
       "weather_code": 3,
-      "pm10_avg": 11.0,
-      "pm2_5_avg": 9.7
+      "pm10_avg": 10.8,
+      "pm2_5_avg": 9.5
     },
     {
       "date": "2026-12-07",
-      "temp_max": 8.7,
+      "temp_max": 9.1,
       "temp_min": 6.9,
-      "precipitation_probability_max": 64,
-      "wind_speed_max": 17.2,
+      "precipitation_probability_max": 88,
+      "wind_speed_max": 20.7,
       "weather_code": 63,
-      "pm10_avg": 13.8,
-      "pm2_5_avg": 10.4
+      "pm10_avg": 11.5,
+      "pm2_5_avg": 8.2
     },
     {
       "date": "2026-12-08",
-      "temp_max": 11.5,
-      "temp_min": 7.7,
-      "precipitation_probability_max": 90,
-      "wind_speed_max": 37.5,
+      "temp_max": 11.1,
+      "temp_min": 7.9,
+      "precipitation_probability_max": 96,
+      "wind_speed_max": 38.0,
       "weather_code": 81,
       "pm10_avg": 4.4,
-      "pm2_5_avg": 3.5
+      "pm2_5_avg": 3.3
     },
     {
       "date": "2026-12-09",
-      "temp_max": 9.1,
-      "temp_min": 7.1,
-      "precipitation_probability_max": 85,
-      "wind_speed_max": 31.1,
+      "temp_max": 10.1,
+      "temp_min": 6.9,
+      "precipitation_probability_max": 80,
+      "wind_speed_max": 33.9,
       "weather_code": 63,
-      "pm10_avg": 9.4,
-      "pm2_5_avg": 5.6
+      "pm10_avg": 10.8,
+      "pm2_5_avg": 7.0
     },
     {
       "date": "2026-12-10",
-      "temp_max": 9.1,
-      "temp_min": 5.6,
-      "precipitation_probability_max": 80,
-      "wind_speed_max": 37.0,
-      "weather_code": 61,
+      "temp_max": 8.8,
+      "temp_min": 6.2,
+      "precipitation_probability_max": 90,
+      "wind_speed_max": 37.4,
+      "weather_code": 81,
       "pm10_avg": null,
       "pm2_5_avg": null
     },
     {
       "date": "2026-12-11",
-      "temp_max": 8.1,
-      "temp_min": 3.8,
-      "precipitation_probability_max": 27,
-      "wind_speed_max": 20.0,
-      "weather_code": 51,
+      "temp_max": 8.3,
+      "temp_min": 4.4,
+      "precipitation_probability_max": 24,
+      "wind_speed_max": 23.8,
+      "weather_code": 3,
       "pm10_avg": null,
       "pm2_5_avg": null
     }
