@@ -1,22 +1,15 @@
 {
-  "updated_at": "2026-12-06T21:33:55Z",
+  "updated_at": "2026-12-08T02:46:33Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
-          "title": "Police watchdog seeks witnesses after woman suffers medical distress in Saanich",
-          "title_ko": "경찰 감시단은 Saanich에서 여성이 의료적 고통을 겪은 후 증인을 찾고 있습니다.",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVkweXMzR1lVS1k1RFR3aHJMUHVIQ0ZYVmlMWXVtVnJ2U1RramtqUXRPaDQzb0pNZmtTMmtCcW5TNXZBUEpBM0M3RmhFSGRZRnZvTEhBWmJrajJYb2hCRXJEVDVkYzZzVmlPcm0xQXl4R1d1T3Jac2Y4S29CbE9GbFlKeGNCdGlyY1NnTUo2cHIwUTlQTXhhcHhlbkp2VDk5U3lnY0VQTkd2ZVMxQmZROGM4TUVCYUhXb1FR?oc=5",
-          "source": "Sooke News Mirror",
-          "published": "2026-12-06T17:40:13Z"
-        },
-        {
-          "title": "IIO investigating after woman goes into medical distress following arrest in Saanich",
-          "title_ko": "사니치에서 체포된 여성이 의료적 고통을 겪은 후 IIO 조사 중",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkVBa2hicnR0Z1c0QUpVRXhiMDdXZ0s0ZGd1ZWhsV3hUTm1lZW54UU4zdjU5ZDg3bk9YRm5UMXBfV29UeEZvZGt2V0MxRE5ITWpzQXMxV3p5bC1TOFBPREJOaGw1eE5Pa08zZkp4dGlhSWFyY01KOGl3VmQ0TVNPMGtzektyVzhSOU1odWJJNVIwRkJxNmhhRXlQS3FDTWVtSmV6Zk9DSVhfMnZNb1dUYUZZWQ?oc=5",
-          "source": "CHEK News",
-          "published": "2026-12-06T18:18:11Z"
+          "title": "Plan ahead: BC Hydro pole replacement to close Highlands road",
+          "title_ko": "미리 계획: Highlands 도로 폐쇄를 위한 BC 수력전주 교체",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2hUcXJwbU9zRW5ORUtYekVfWnJYRHYtMWxscWVrUTZYOXg2M3NjZjFsVDhzU3U1b0FTMndfbVBIM3NHMnYtdGpNQ0R3dC13N1JNOXM1bTVQblg3UHJYOHRJaWUxLU04enRIOURjZjNSQUV1alFkcmFCYWQ2UjVpMjNmMGtYRjhvSThabFpJczM1a041UFdscF9ubmU?oc=5",
+          "source": "Saanich News",
+          "published": "2026-12-08T00:32:01Z"
         },
         {
           "title": "Quadra Street closed following motorcycle and vehicle crash in Saanich",
@@ -24,6 +17,13 @@
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSE5kdVROZ01IeExqYVpaRWttY0Fval9CaXZreTk2YlZPQWlrRk9fLUNaZXV5TUI4dk9TNHBfb3NQdXNRVl9JOTJ0YjVrM1VMaHVjWnlXd2xuMzd6MDQzeF8zb2h4cG91aUJ6X2lUWEV4N3JHYXpwR3hEOXhBcDJVMW9sTDNjQTZ2ZXlNdVVNcEZVUmJwYkpaenBHbVZwX2JZeEM1aTJWLTBBa0RQbVItVjFR?oc=5",
           "source": "Victoria Buzz",
           "published": "2026-12-06T04:47:14Z"
+        },
+        {
+          "title": "Motorcyclist injured in West Saanich Road crash has died",
+          "title_ko": "West Saanich Road 충돌사고로 부상당한 오토바이 운전자가 사망했습니다",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3RTZTJLUmswMFJpUnRNZWFXNFI0ai15Q3EyRXRlV2FqekNiWVM3aDBJYmpBd2ZhRnhPa04xMHhsdDgzSngzS084VDhRdTN3RGpKYzBXS2N5d1JkSTBUU3E3STVfdGpodXBwN2ZOYWd6OXhjMjQzMWY2OTJPUzI2ejVXeUNNOTVKMEVxRl9YXzdxU1M1amlrSmpXZjUxNXYzZmdLclEzVnNqZw?oc=5",
+          "source": "Times Colonist",
+          "published": "2026-12-02T18:30:00Z"
         }
       ]
     },
@@ -31,31 +31,38 @@
       "label": "Victoria",
       "articles": [
         {
+          "title": "Crews knock down fire at building on Victoria’s Gorge Road East",
+          "title_ko": "직원들이 빅토리아 협곡 로드 이스트(Victoria’s Gorge Road East) 건물의 화재를 진압했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUhUcURMWkhhTmRoZjNxVlh5allXWFdJWE41TXhUWlduaTBwVEdvdHI5LURyd1BTSVdPX0tfSlQ3NVVubDU1SHd3WFNkRlpSNDAyU18xSVgxOU5haXljSHIxYkRMcE9jYkZDc1Rac3BYTU5FVHFTX3ZRWm9FQVRGUEZHR19PdkFVVjBxSHNoTEpjN0dySGc?oc=5",
+          "source": "CHEK News",
+          "published": "2026-12-07T16:34:38Z"
+        },
+        {
+          "title": "BC government’s return-to-office sets back women, families, remote workers",
+          "title_ko": "BC 주 정부의 복귀로 인해 여성, 가족, 원격 근무자가 뒤쳐짐",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeHJpWXh0X3Ewd0JUdmsxSENlYTY3eTU5N19XVTdJb28yUkt3MFV6NXh5VldjSzZxcDd5NEVvMXJxU2R0SFlKNHRnN3BEVUJMOHJPU0xpUVd4cXA5cmpyZk9ZY3E4Q2xYblFZeHhsYVhxVUlscWR4Ri1NakdfNHhRSW9tVk1FWExDMjN6OG9nY29ONEhrSGNtMVM2SXE0d2lPWTBISQ?oc=5",
+          "source": "islandsocialtrends.ca",
+          "published": "2026-12-08T00:44:21Z"
+        },
+        {
           "title": "Jack Wong",
           "title_ko": "잭 웡",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmltTFhTWklZR19MRHRwR0tyMGQzQWVFaUdFWXlCcWpIYkNXSGpZOWdZclQ4NG93b2NlUzItUE9iRmhOcGhlblFPd0I0emVJUWZSZFYtbUtibGY4dkM2RWhuSQ?oc=5",
           "source": "McCall Gardens Funeral and Cremation Service",
           "published": "2026-11-30T19:31:40Z"
-        },
-        {
-          "title": "IEOA Truck Parade & Food Drive: What You Need to Know",
-          "title_ko": "IEOA 트럭 퍼레이드 및 푸드 드라이브: 알아야 할 사항",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NGR3IyN1o5ekZuaE1ybWpKek56eUVLUXVGQXByWTB3SExNTHRjQ0hYM1lxVVBZR21UQ3daNkh1TUstWVB1YnppVXJIN01JOFY1RzhpdVpXblVNQmJOUEsyanQxaVE0SzRiRHNfMGZ3WmNpRks1S2dEaF9ZUGVETUFQUk1jMXRxTnU0dkRVbTNPc25RWWZv?oc=5",
-          "source": "City of Victoria",
-          "published": "2026-12-02T12:00:00Z"
-        },
-        {
-          "title": "Victoria rally planned for Thursday over SOGI 123 removal",
-          "title_ko": "SOGI 123 철거로 목요일 빅토리아 집회 예정",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNW0tS3BGSjB4cUJhN3Bkc2pfWU9xTF9yUngtdFVFM005U2lUQm5nN0hhSDVXak11ZTRURG5XbmtrZFJjSmhnX1NDbUQtSzh4YkVsN2pwQTUxaC1BUWVjT0h2OFJIa1BOcG5saDBDMVhXQURvSE9VRGtkeUNtVEVCMGc1RV81bWp6ZWpDVl9NeWcxaUZ5?oc=5",
-          "source": "Capital Daily",
-          "published": "2026-12-06T06:51:22Z"
         }
       ]
     },
     "vancouver": {
       "label": "Vancouver",
       "articles": [
+        {
+          "title": "Woman, 90, in critical condition after getting hit by TransLink bus in Vancouver",
+          "title_ko": "90세 여성, 밴쿠버에서 트랜스링크(TransLink) 버스에 치여 위독한 상태",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUZaYzVwTEphdW5uOHZmTlI1azZRU1gyanBVdEl2WF9FUUdsOGlTeHlpUzBZR3IyZUY5OXRLcTdZTldncTlmU0h3bVJ0ZnlGRG5PSzRUaUFsQ1Uza24zT19UNjBwTzRlWWdqY3Nrd1hJdlRCUWZzQ3hfUEU5V245NncyUWJ2Q3RJTzF4bUs5elRvdDNLWVdtTXhIaHhMdHow?oc=5",
+          "source": "CBC",
+          "published": "2026-12-07T01:41:00Z"
+        },
         {
           "title": "Surprise marmot colony discovered on Vancouver Island",
           "title_ko": "밴쿠버 섬에서 깜짝 마못 서식지 발견",
@@ -64,18 +71,11 @@
           "published": "2026-12-06T14:00:00Z"
         },
         {
-          "title": "Vancouver submits bid for global defence bank headquarters",
-          "title_ko": "밴쿠버, 글로벌 국방은행 본부에 입찰 제출",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWVp4RlUzMFd0VFJtME5zUzhud1dZSkc4ZjZ6UF94TmZ0UnZvNXRnQVpESnlnWFREMzE3QVlLdUJKMnF3ZklPRFh3R2E2eS1fQjFDQWtDMXBqYWJPTGNHRmMtNEpkTEFQSVZsLTRiQXpBQm9mMEtlbjBacjRfdlNJQXdmenY2MEJ3aEc1VEQyZFJVdHRQdVY1b1c4M2JIX3NhaGZPQ18yQWw4ZEZDaGYxM0lR?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-03T16:47:32Z"
-        },
-        {
-          "title": "Independent investigators to probe injuries during arrests in Vancouver and Chilliwack",
-          "title_ko": "밴쿠버와 칠리왁에서 체포 중 부상을 조사하기 위한 독립 수사관",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXg0VXBmcWdCQlZ6YjJmb2pQWWF2aG9qaTBuVG9OREhYVnpPemZUX2tmbG1RT0JuVVd1UUZ3SHA1QmY0ZWs2TFkxM1E5clZJdkI2Ym02N3NLa0hzZGE5WEgtbUFSSEdHdFEwaHAtQUdlRU0yZXZKTWpMN2xhWUhPb2tOdjZIelFCR3VxMGdR?oc=5",
-          "source": "Vancouver Sun",
-          "published": "2026-12-06T19:21:09Z"
+          "title": "No connection between police involvement and death of girl who fell from Vancouver high-rise in 2025: IIO",
+          "title_ko": "2025년 밴쿠버 고층빌딩에서 추락한 소녀의 죽음과 경찰의 개입 사이에는 연관성이 없다: IIO",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRk9hYndMNWxhYUZlZEc5bUEyM29RelM1UktTSEZXSzVybjZVQi1IMTN3S292Nkp3VklHa1N1ZDFLVjVxSHlTSkJ3eTVnQlJuWWVaeURRZ0UxSXZ4TDcyZUY5N2JQUmtTbWpLWVQ0QnY5VVdrOW81SFIwa2t5bS01eTBHeVVDRExkNEJFaGVmQlVhYl9LeU1YLVc1bE5WUjNmN3Z1TmVOZ2pDRVEzNFVnRnFSd2FwTGE2bGRUWG1OWFJ0akQ5SDFEdmVxV2lmSXpLN0lsLTYwODluenpON3hj?oc=5",
+          "source": "CityNews Vancouver",
+          "published": "2026-12-07T18:44:56Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
-          "title_ko": "폴리테크니크 학살 37주년을 기념하기 위해 몬트리올에 수십 명이 모였습니다.",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0swdk93TnVldGtSTnFYNXlkbkgwR2VFcmQ2QlVXLXZZNTM3TG1EWjJZX25CWlZEWW9XUGdtZHhCTGxuekNMSl90Q2FGX0RXZC13QXhzUnNSTFJscl9MRTJnVHgzZlJUNnVfVkZMSWdwdlVCcjViSUZuTngxUHNmMFFrejdKWmZVX0ctbEVSalV2a3lnVFE?oc=5",
-          "source": "CBC",
-          "published": "2026-12-06T18:50:15Z"
-        },
-        {
-          "title": "Canadian Armed Forces heading to Rankin Inlet",
-          "title_ko": "랜킨 만(Rankin Inlet)으로 향하는 캐나다군",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUxCZkExT0p4dkhwcWg4M09IVlNPbU5GT0JvdzZ0M3phWlNTcXV0N25PMXpHb2o5WEJkRFZ6cnoteXJ1T2tDbmk0SFBkcTg2czgtVWlxdHBIUExNcEZVM0szTFAtNUFJRTJfYXFaQnh6cWlFWFN5aFVnT1ZNWHh4bUhVZ2dLTmNIRk55VmltQmFmcjRY?oc=5",
-          "source": "CBC",
-          "published": "2026-12-06T15:39:20Z"
-        },
-        {
-          "title": "One of two men wanted in Perth homicide arrested in Ottawa",
-          "title_ko": "퍼스 살인 사건 수배범 2명 중 1명 오타와서 체포",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmtKSGd5c0pUUGx5YkdvalZqWEhsajlMQWVQdmdxMjh1Y3pWREVBMWp3RWMwQkNUVE8zUGZxU0pOSURlaFQ2elk0LWh4UlY4LUJsS1dXblBiREo4bEtWVEZkdll5NWw0MjNPUHh4TTRhNnVaVnVSRU1zTkhPdzJWcG5TT0ZCMmRPTEJFWVdBMmVCd09IS2tuZ0o1X0hfdw?oc=5",
+          "title": "Polls close for six federal byelections in Ontario, Quebec and Saskatchewan. Live updates here.",
+          "title_ko": "온타리오, 퀘벡, 서스캐처원의 6개 연방 보궐선거에 대한 여론조사가 종료되었습니다. 여기에서 실시간 업데이트를 받으세요.",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdnptMUs1a0E0OXVvdjJrZHotcmxydVh1RFRnemVpVTkwcHlvVkJBcGxzdEExa3dKOXZFZ183YmpfTnhBaDM1OEx3b28zWnFkMnl2Q0x5bndEeFVlWWV4aVNCeEdsYjFDT01JSVBydTZGUUJDQzNua1B2ZzltaGxfbUx3b3JCbDhDVGNuaUxfOFFuZXpMcTF6QUlPelEyRGhDOU02czFpXzNGNmpSTlBjelZRV19iZkJXamtiWUFNWHdraEx6TkZGU2IzZDJLS1ZTdlZrcUV4TGo?oc=5",
           "source": "CTV News",
-          "published": "2026-12-06T20:26:33Z"
+          "published": "2026-12-07T20:21:08Z"
+        },
+        {
+          "title": "Service resumes after bomb threat shuts down Metro Vancouver transit system",
+          "title_ko": "폭탄 위협으로 인해 메트로 밴쿠버 대중교통 시스템이 폐쇄된 후 서비스 재개",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObE85Vkx5MDE2R1FDQjUtM2xCZzVLemZ4ek44QkY5WHF2allJNHg3SXE3T0lGSW9xbV80YjZRTVNGcG5tNHdxOExJMVpyMUZiZHRoNGhFdGxWcGRYUTVPNHVNQlNMc0tVdk1tR0VqdFNEUElaUzJQWTlwb01PV0NjSW9YTF84bThHUDN6Q2p2bmNyeElUQ0hrVUxXY2pscU5jSDdRbW8xSmJjRXEwS05RUGNaWmlaZG8?oc=5",
+          "source": "CBC",
+          "published": "2026-12-08T02:13:44Z"
+        },
+        {
+          "title": "Parks Canada gets $40M funding boost from Ottawa, pledge to keep all park wardens",
+          "title_ko": "캐나다 공원청(Parks Canada)은 오타와로부터 4천만 달러의 자금 지원을 받아 모든 공원 관리인을 유지하겠다고 약속했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3ZLeDZTdnB6MG8tMHZNQkQ2S2dlTmU5d2ZGLUEtbVZ5b2JzQkJ5a2s2TzVCV3JoUkd2V09COUpnV3l1bUFhM3BhbXJNNklLSDREWWhPbE1ITW1lOWpFc1E2YkQ0b1JJS2dZTUZJTVotcEk3c2ZEbTZuc2g4NFBqU0Y1MTQzZW9Pc2c5REh5QWhTWkxabUFfNDd5M28zZmo0b0E?oc=5",
+          "source": "CBC",
+          "published": "2026-12-07T17:58:16Z"
         }
       ]
     }
