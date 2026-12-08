@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:46:33Z",
+  "updated_at": "2026-12-08T03:15:56Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Polls close for six federal byelections in Ontario, Quebec and Saskatchewan. Live updates here.",
-          "title_ko": "온타리오, 퀘벡, 서스캐처원의 6개 연방 보궐선거에 대한 여론조사가 종료되었습니다. 여기에서 실시간 업데이트를 받으세요.",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdnptMUs1a0E0OXVvdjJrZHotcmxydVh1RFRnemVpVTkwcHlvVkJBcGxzdEExa3dKOXZFZ183YmpfTnhBaDM1OEx3b28zWnFkMnl2Q0x5bndEeFVlWWV4aVNCeEdsYjFDT01JSVBydTZGUUJDQzNua1B2ZzltaGxfbUx3b3JCbDhDVGNuaUxfOFFuZXpMcTF6QUlPelEyRGhDOU02czFpXzNGNmpSTlBjelZRV19iZkJXamtiWUFNWHdraEx6TkZGU2IzZDJLS1ZTdlZrcUV4TGo?oc=5",
+          "title": "Polls close for 6 federal byelections in Ontario, Quebec and Saskatchewan",
+          "title_ko": "온타리오·퀘벡·서스캐처원주 6개 연방 보궐선거 투표 마감",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWpxcExEa3ZUY3B4WldpUkREOUdjTWJBbk1SS0VLbXNTNVNMaUZRTU5DRVU1QWpzMzYtRGNZZnBIc2R3QWtBOHd3YThZUlI3YkNzY0tjRWVhckg3Y2FkMWYwV1ZncklTNmdrYlZmSlo0SV9FdEdJZXBnQkdhWFNQRnBqQWhCWkRDci13OHd4SlBjMldWUXlWcHZSTQ?oc=5",
+          "source": "CBC",
+          "published": "2026-12-08T02:58:57Z"
+        },
+        {
+          "title": "Federal government to give Parks Canada extra $40M, impact on jobs unknown",
+          "title_ko": "연방 정부, 캐나다 공원에 추가로 4천만 달러 제공, 일자리에 미치는 영향은 알려지지 않음",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXFxbW9ibEJxU0loT1FkblZ4UEozaUxXcXlhRFV0S1pNeEthUl90ME1xM2pSWGt5X19DZDBKLWNFM0VnaFdqR29CRy1hdll2U01nblZuZVVVekZlcVcySm1KN1diTF9rbmlDdXJneXQ2NEd4aEpzVFEwU2kyLVFMVXBBUmQ0QWpoOE8yc0R4eTJaZw?oc=5",
+          "source": "CBC",
+          "published": "2026-12-08T00:56:00Z"
+        },
+        {
+          "title": "Unfounded bomb threat caused Metro Vancouver transit shutdown: police",
+          "title_ko": "근거 없는 폭탄 위협으로 인해 메트로 밴쿠버 교통 폐쇄: 경찰",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM05yMDBrQmJEa0p2dXhuYzFKakgyZm4tRy03ZkZPVlBkZDdvVGhmZ3NyLUo5QjhndzRwdl9TeV8tN3VsZG04SGpRQUV6TWxDQzRNR25DLTJoSHBPUjZOcHVqYzRYdU5mb1BBWFJYdFhUeFR6LWZtQ2VCeFBZbk1EN2NFenR4ZWhUNGJFZFdkb195bTNySGdEckdiaHAxVTRxeEpxQkNLb0owalJnRUFj?oc=5",
           "source": "CTV News",
-          "published": "2026-12-07T20:21:08Z"
-        },
-        {
-          "title": "Service resumes after bomb threat shuts down Metro Vancouver transit system",
-          "title_ko": "폭탄 위협으로 인해 메트로 밴쿠버 대중교통 시스템이 폐쇄된 후 서비스 재개",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObE85Vkx5MDE2R1FDQjUtM2xCZzVLemZ4ek44QkY5WHF2allJNHg3SXE3T0lGSW9xbV80YjZRTVNGcG5tNHdxOExJMVpyMUZiZHRoNGhFdGxWcGRYUTVPNHVNQlNMc0tVdk1tR0VqdFNEUElaUzJQWTlwb01PV0NjSW9YTF84bThHUDN6Q2p2bmNyeElUQ0hrVUxXY2pscU5jSDdRbW8xSmJjRXEwS05RUGNaWmlaZG8?oc=5",
-          "source": "CBC",
-          "published": "2026-12-08T02:13:44Z"
-        },
-        {
-          "title": "Parks Canada gets $40M funding boost from Ottawa, pledge to keep all park wardens",
-          "title_ko": "캐나다 공원청(Parks Canada)은 오타와로부터 4천만 달러의 자금 지원을 받아 모든 공원 관리인을 유지하겠다고 약속했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3ZLeDZTdnB6MG8tMHZNQkQ2S2dlTmU5d2ZGLUEtbVZ5b2JzQkJ5a2s2TzVCV3JoUkd2V09COUpnV3l1bUFhM3BhbXJNNklLSDREWWhPbE1ITW1lOWpFc1E2YkQ0b1JJS2dZTUZJTVotcEk3c2ZEbTZuc2g4NFBqU0Y1MTQzZW9Pc2c5REh5QWhTWkxabUFfNDd5M28zZmo0b0E?oc=5",
-          "source": "CBC",
-          "published": "2026-12-07T17:58:16Z"
+          "published": "2026-12-07T22:50:07Z"
         }
       ]
     }
