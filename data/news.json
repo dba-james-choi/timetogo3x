@@ -1,35 +1,42 @@
 {
-  "updated_at": "2026-12-08T23:54:27Z",
+  "updated_at": "2026-12-10T03:55:30Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
-          "title": "Fire crews battle blaze at Holy Trinity Anglican Church in North Saanich",
+          "title": "141-year-old church on Vancouver Island burns down",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3FaTy1USmxTOVZvWWUzVS1YeW1jYUZGTFRid0NhZldxLTJHYWJfNXBoMmttZmJHeHVvMV9FUUZrX1hKcmE4R2Fia01WQ1dXdWdmTXpzbDAyV3VtRlNxdWNYRlNrbnVGZ21EdDREblIzX1ZvSlQzdzJlX3pVdi1tSXFJSzlIVFkwVnlXU2FhdnVIM2J5clpUanZUMGNpRG14cFBn?oc=5",
-          "source": "CHEK News",
-          "published": "2026-12-08T21:07:41Z"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
+          "source": "CBC",
+          "published": "2026-12-10T01:26:23Z"
         },
         {
-          "title": "Nearly 1,500 BC Hydro customers without power in Victoria",
+          "title": "Historic North Saanich church destroyed by fire",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTks4ZGl0Rm9oRUMwMFNOb3RTaG8xWjVJcVVBY2RDMHFLVFZvd1B0Tk5zQlN4NW1YSzFhbjg5N25scl9BRTdDMnB4VFJ4akRWSlFSeG05eDY5d3lEUmxFSUFoNUVrOVhkMXR5TWFGZmR6ZVZSVE05WE5JYkNNOWs1MHhvRS1KYXhhakM4amRYdUI3V1ZGalJz?oc=5",
-          "source": "Saanich News",
-          "published": "2026-12-08T19:41:23Z"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjN0VUNCYVp4U05BMjN1Vldtdm1rZ24tc1AwNEl4YWd1bUxVVUNKN2tjd3BTLWkwMFYyei01MmcyaUVsWmRPR3AtdXAwQTdFTzBsWTRSTjgyS3pRYXdpa0NCS3hMTF9ReE5sZERtRVVrb0NsZHd2UGFuREFJZXFXbUY3ckR4d1JjRmJqN0RrLVU1T2dPSmZkWER3bndpWmdnXzFvM1E0dEtzZw?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-09T17:22:18Z"
         },
         {
-          "title": "Saanich 2027 rates up for water, sewer and garbage collection",
+          "title": "Parish hall saved as historic church goes up in flames in North Saanich",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdk1XdEd1U3hVM19Ca1BwNFdUZXhvRFdFTFcwRkNvNDJGVllJMEdTcURQQ0s3ZmFLZmtHeEZXNXFWcFBFcGpSaFpvQkFBSEFOclF6dlZvRWxYdUZiUkN4LTJsTkl3NlNaeGM4LWRBMjhYbGFFb1ZLZjd1VExSNkZLRXI2alJrV1d1c0k1aTZTZXdaVTVXT2c?oc=5",
-          "source": "islandsocialtrends.ca",
-          "published": "2026-12-08T23:01:12Z"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2NPSFFzMDJXNXlUMExmeU1mSm5POHZ5UHEyQzRJelFNSWU2YVJMU2JyNDZwM2cyNDhtcXRwYWtSRDlDQWVuSWF2SkJaY0pxd2psTnBRNzNsbkRLOVhEcmY2eEdEY0JyaHA2NXBrTFhaYkplRGliMmhNdjJaUDVoNG9GOVplSUdtSUhiVGMyMTViTEgwclp5UG4zd1ZzYlFVaWYtN3ZCWGFsS1VS?oc=5",
+          "source": "Times Colonist",
+          "published": "2026-12-09T16:00:00Z"
         }
       ]
     },
     "victoria": {
       "label": "Victoria",
       "articles": [
+        {
+          "title": "70-year-old B.C. woman charged after allegedly trying to smuggle 28 kg of meth to Australia",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWGJuT0ZmY1VSbXoxNWRUMlZ3b1gtVkJpUUM0M3ZMZThUaXZ6TjhXTVlpcERtWThxSUppUWJtTzJLbWpqSHFfUUdZNWFkbElPck44TzNTOFg3RzBPMF9MRHFNX2czSXlzQzRIS0ZNUU5KTXJmVlh5NVpyb2Ytb3h2eWZLdnBrM3VzY1JDbDZIWUktdVRzR000VldpS2h4bWlUYmk3TmdkNmdLU0w1cU5XNjhQbVBPQTJPQjhCU1NEYkN0dEVIQnVNdFBpbFY?oc=5",
+          "source": "CityNews Vancouver",
+          "published": "2026-12-09T15:49:50Z"
+        },
         {
           "title": "Update: Power restored to nearly 1,500 BC Hydro customers in Victoria",
           "title_ko": null,
@@ -38,18 +45,11 @@
           "published": "2026-12-08T23:11:37Z"
         },
         {
-          "title": "Victoria, BC Current Weather",
+          "title": "Victoria rally planned for Thursday over SOGI 123 removal",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenZSQmlkZk9fdTVvWlRJOGh3eHEwcHlYUGZOWG1YejBXMEtwUWFLb01xUVBXdm9sVzRZSlJBdXJZd3lmU2xqY2hBY3hWYzBseEI2RDZsMGROMld6VXktb0VRZEoyNGtWT0diNXp0Z24ydnM5QnlzWVlqX0Q5bS03RGZkemdjVTQ?oc=5",
-          "source": "The Weather Network",
-          "published": "2026-12-06T08:00:00Z"
-        },
-        {
-          "title": "Nearly 1,500 BC Hydro customers without power in Victoria",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTks4ZGl0Rm9oRUMwMFNOb3RTaG8xWjVJcVVBY2RDMHFLVFZvd1B0Tk5zQlN4NW1YSzFhbjg5N25scl9BRTdDMnB4VFJ4akRWSlFSeG05eDY5d3lEUmxFSUFoNUVrOVhkMXR5TWFGZmR6ZVZSVE05WE5JYkNNOWs1MHhvRS1KYXhhakM4amRYdUI3V1ZGalJz?oc=5",
-          "source": "Saanich News",
-          "published": "2026-12-08T19:41:23Z"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNW0tS3BGSjB4cUJhN3Bkc2pfWU9xTF9yUngtdFVFM005U2lUQm5nN0hhSDVXak11ZTRURG5XbmtrZFJjSmhnX1NDbUQtSzh4YkVsN2pwQTUxaC1BUWVjT0h2OFJIa1BOcG5saDBDMVhXQURvSE9VRGtkeUNtVEVCMGc1RV81bWp6ZWpDVl9NeWcxaUZ5?oc=5",
+          "source": "Capital Daily",
+          "published": "2026-12-06T06:51:22Z"
         }
       ]
     },
@@ -57,25 +57,25 @@
       "label": "Vancouver",
       "articles": [
         {
-          "title": "Surprise marmot colony discovered on Vancouver Island",
+          "title": "Metro Vancouver weather: 'Hazardous driving conditions' expected on B.C. highways",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdmdQTEtRWTNKcFFldlpMWnVwRWRoa1NmSnk1SUNrcF92aHh4d29sc0tXdU5TMXRvZ2NlTHAzR3BYeHM0TnJJWWJUd29QVHBPaUNjUHc2Y0RDb0JKbjFWZ0phb1FpYU1kMnpRV3k1ck5aV0ZiWVVlX2NPNHNYMEF5aFhkdlI3S1M3OEtQbkRhX1FyQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVlOM2lGemJwTmhXVVBZdTRvM3ZqWG9WdHBwSXpXWWczWmRyTUlXWE9fZWM2QVlORk1uY0lMa1hDN0VvYmVCenkyR19OZUVqSkgzdERYeWJwUGRsRUFOMXJ3NDRQZG5rOU45NTNrZFM0dFdNS0ZLM2d3cG56Qkh5UFk0QS14a2tOcWVaSXYzRjByRXdXc2g5VElhOXFmbFJhbjZvOGRWaw?oc=5",
+          "source": "Vancouver Is Awesome",
+          "published": "2026-12-09T01:10:00Z"
+        },
+        {
+          "title": "70-year-old B.C. woman charged after allegedly trying to smuggle 28 kg of meth to Australia",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWGJuT0ZmY1VSbXoxNWRUMlZ3b1gtVkJpUUM0M3ZMZThUaXZ6TjhXTVlpcERtWThxSUppUWJtTzJLbWpqSHFfUUdZNWFkbElPck44TzNTOFg3RzBPMF9MRHFNX2czSXlzQzRIS0ZNUU5KTXJmVlh5NVpyb2Ytb3h2eWZLdnBrM3VzY1JDbDZIWUktdVRzR000VldpS2h4bWlUYmk3TmdkNmdLU0w1cU5XNjhQbVBPQTJPQjhCU1NEYkN0dEVIQnVNdFBpbFY?oc=5",
+          "source": "CityNews Vancouver",
+          "published": "2026-12-09T15:49:50Z"
+        },
+        {
+          "title": "Atmospheric river triggers weather warnings, flood watch for B.C.'s coast",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSERuaGdpdFVxVHhHWEdYYktNMFZERk90RTRPc3daRnlNZ2NYbkF2Rk1fSHU5WkEzbmxfeXdpTC1ES2E3Wktaa3VWeFBRWl9pd2lBX0FuR256QjlGcHhYNThQbFlGSHhDMzJkZmE0SjRaTUVKYmtUeWdLc1F0aUVEN0VBSmhlRDVfX0M3enpCcExoZVI3MFNDMnZBemNXZw?oc=5",
           "source": "CBC",
-          "published": "2026-12-06T19:43:17Z"
-        },
-        {
-          "title": "B.C. senior charged after allegedly attempting to smuggle over 27 kg of meth to Australia",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdmlfQ28wNml4bWJWR2Z4X3JWeUhjbnR5cTJ2aWpSSHI2a3cwVjNDVVE5WXNDSEw4Mno2eDhqcFF6Yjl1NlhrTlFuUFJRcU5uTW05UC14QV9ESTktUXhwaHN6c3RydHloTmQ4STl5R0lnVkJ1dktkMVZJV2Qzc0lLSUlUbC1PTGxsa3dhR3dMMklzZ1RjN2lPeHR0VWdMbTVMLVdoT29XVy0tLXFxUVBzYVlscm9vVTAzeUtvQVZmWXhGenZGbnROSw?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-08T22:41:32Z"
-        },
-        {
-          "title": "Protest against Alex Ovechkin held before Vancouver Canucks game Monday",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaDdpQWFkLXdtQ1Q5SDNUQ0lrZm1yRGl5b2FwcGpwWDNLYVN5Y1lyeE1KZWg2M3VYQjBxVV9qWDg0WjFZRzdfNXJxdnBETzludmJIaWZ4aUttbmJ4NWRibGhOaW1HLXViVUpEemV1UkxNTkZkOUpNVDg4cjRONjAyZ3E0T0RXRTZfbnVuRmNZUk8zcl93M1VXeXNPMW5DQVdoZFZZ?oc=5",
-          "source": "Global News",
-          "published": "2026-12-07T20:49:10Z"
+          "published": "2026-12-10T02:25:24Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Environment Canada forecasts a warmer-than-average winter across the country",
+          "title": "'No one could verify' whether checks were done before a four-year-old died, Manitoba CFS director says",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SLXRhTlVvYnljS2Q1SkRoWjRkVHR4LWdjTTg1XzdKUUg1YXpWUXluLVMtRjRoVUNoX19ydmVmTWRHbHByMXFlYmFCS0dHN2Q4UURIS2p6b3FuZkFJMnFFMUpZME4xdWVKNDlRcFZqTmdiRXM0d2c?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGlwRE03UlJSTGJxZy1Vb3plT2NkTERVUlFmQmo0MnZfOFg1OTlRbnlhV3JMb0M1amlYRlprNGM2WkJNWEJ1aDZEUnktejdFQU5CVjM5T1hrVDFIeHNvRWZ2cGlfWVA3bERBX2hWZnM5ZHpaQmlXV0Z4bVZ1bTNFVFY3RVJfUQ?oc=5",
           "source": "CBC",
-          "published": "2026-12-08T19:23:13Z"
+          "published": "2026-12-10T01:33:27Z"
         },
         {
-          "title": "ChatGPT allegedly wrote violent stories for Tumbler Ridge shooter: court documents",
+          "title": "‘Coward’: NDP leader kicked out of Ontario legislature for calling out premier on rare cancer cases",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaXJqX0FWSWpGZDZObm43NkFweEFlWHYxNEg2TUduYWtld29rNTcwbkEyMlljT0t1SWFtXzhTQVY4MmNwY1NIR1ZwV0FUQ2Ywb2V6aVJWUHVOMEZfbF96Z3RINTFqc0E3V3p5a2k3bGZmNUZsQUZJVVJQalozemZ0NWlMZHVVRUpneEVWVFJqckdsYzZRY0lnSHBPVkdzdU1xd3c?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZVBhYU1GVFlEdjgzMlBSYU96UE1fMEdsVzJackpqVlNIVXlxQjVxZGxBbHZIUEFHQlVEOHpQUXhlZFlvalFGN0hNYnZCdmRFbURXSDhnd0pERzZPUE5wSTVGSGM0VmdZdmFCRHlTekJBNnRWWFd4Y1pCTHAwU3AwS19ORzZXOE9JSDM2aHlhX1RvdU9LbDZCUEVHcXhqM3cyMXota000X1NURDZSMUpNMThtQUxrd0oxTW1qcDJjUHRnTWh4SU1WWmRiX29BLXBCYktfZWpzZHMySzdEcXc?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-09T20:27:16Z"
+        },
+        {
+          "title": "Danielle Smith acknowledges ‘hurt feelings’ after UCP president quits over board vote",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qeTNjQnBSNHZuWHFRRU1ySmRnb2ZVQ1dVdWVTN2l6RkRvd283Nzc4MEVZV3o5WS11VTJ5bmppekpwYW1wYVlxZ3dKZkVSQjdPSVRDUURzOHh5cTIzcldOWV9YeVc2UjlXdlE0RURFNWJ5YXdMMUJITDVyaw?oc=5",
           "source": "Global News",
-          "published": "2026-12-08T20:28:19Z"
-        },
-        {
-          "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZFJ0cklKUUE3VEp0TEtIUGlCcEY1X0pDd2VnZWhOcjZFOXpSemlrREZzQmluckdxT0lNRFlnYWdpSERsRmVvWVBjZHoxMFdlTHQxRnQtdExPZ2M?oc=5",
-          "source": "BBC",
-          "published": "2026-12-08T18:04:33Z"
+          "published": "2026-12-09T18:43:36Z"
         }
       ]
     }
