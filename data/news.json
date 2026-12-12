@@ -1,9 +1,16 @@
 {
-  "updated_at": "2026-12-11T06:52:20Z",
+  "updated_at": "2026-12-12T06:20:53Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
+        {
+          "title": "B.C. Capital investigates building on Victoria as a Christmas destination",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDVMZW0wSUY0akxpaGFQV1RManE1UXFSa3ZFLWlPblpXbUNCVXV6OEttQjFjSERuTENlY1pLMEFGcXBHOXVHZVlKSTh6aFpaX1NuclM5MFZwV0dkcGxvVnZaV3lyenpuLThVNEp6MTcyeVY1cWM4akdEdmlaWjBlT0d6c1BHTUNnaHJKOUtJbzBGU0ZNNFlqMnJyZk5Zd21aMU9DVDRxZ25kTUM0?oc=5",
+          "source": "Saanich News",
+          "published": "2026-12-11T19:07:49Z"
+        },
         {
           "title": "141-year-old church on Vancouver Island burns down",
           "title_ko": null,
@@ -12,18 +19,11 @@
           "published": "2026-12-10T01:26:23Z"
         },
         {
-          "title": "‘Devastating’: One of the oldest churches in B.C. has burned down",
+          "title": "Fire destroys historic ‘little brown church’ on Vancouver Island",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4ZnZtZUotWGNINGRpcUphUEwweEJMX0Jvd0pvQVhpbHdYQnMtYjAtSklidFVtdFRYYVI5aWxwVDE0bTk1WnZCaFNMcU9ObF9LSFpjRHNjNW9wOTR5ei1oTGJKTW9SS0dpOVp3UXpwS3ZHLVk?oc=5",
-          "source": "Daily Hive",
-          "published": "2026-12-10T21:32:00Z"
-        },
-        {
-          "title": "After SOGI directive, B.C. education minister orders broader sex-ed review",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcExZd1NsVkdBQUdjdkhuQlgySEU5U0czd19XdUR4cXpUY1RmS2k1Y2NOWXdISEEzRTZZd1NUbWxoc3g4T2RZMnBwWm80OUk3MGpRYm81RHVvR3UxdFB6NkgwWEJFREVab0FSOS1feldZN2FiWllhcG50ODVWeXRFQURlU0w4NFZmVzFOVVRHYmtUeEFxMS1EUURmbzY5dVVyUWRhOXkxWGVYYWtM?oc=5",
-          "source": "Saanich News",
-          "published": "2026-12-11T00:01:08Z"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM3RSN1BFMVU1VXkwVlRsZXNydUlPWVBFSERMMnM0UmJCYlkxOGZ5UEhsWFY5Z3RTX1hiX0VzSGRKQXlEUFd3RFdid18wd25yUk9NUzdZVk9uZmI0SE5IMzhlMXFQdUR2eS13YjZld2pzYWpleUNSWVFXY0xMdGU0Q3ViUVdJTVJ3eUxWd1lfaXFsZHhXSm1Vc0NjdW43dXNYb2RaYjlKMzJsYmNkaTVDa2VrdjFEcjg?oc=5",
+          "source": "NanaimoNewsNOW",
+          "published": "2026-12-10T01:28:56Z"
         }
       ]
     },
@@ -57,25 +57,25 @@
       "label": "Vancouver",
       "articles": [
         {
-          "title": "Search continues for North Vancouver 15-year-old missing since Monday",
+          "title": "Fire, explosion reported atop condo building in Vancouver's Yaletown neighbourhood",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4ycGxHSXdEUEZkazRYNlpZOHI0NTV6ZGt2R1kzVmprRktxT3NGX3FNVWJYRmhuT25TOWlxMmpTNzQzTnRmMWFERTdwcTBvSnpxaFVQUXBSek9xTlNfd0gwbC1aUFNFWnUzVGVtX3JnVlc3OUlEZ1hyOUlXUGg?oc=5",
-          "source": "Global News",
-          "published": "2026-12-10T18:56:12Z"
-        },
-        {
-          "title": "Power restored for most after wind storm left 54,000 B.C. Hydro customers in the dark",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2lCYnN5THFCdTV0QjUyX2JDV1lTOUMzaVgybHRiQ2pKb1JXb1VMNk9EWjREZXBrV0NMbGFxUy05Um1oRFU4X1BQaHJ5Y29BTEJzalY4bWZZS2pjOGo4M2tMN3RLSjRpN3Qycmx0OGpSLVVtdldmUGluYmgyM0VWSWMxMWVGS1pPNDBKbGlxUE9TaVB4djA1ZHlxZWRNOE1hSC1OS1hqQzVPRWMwMHgweTV4akQyaGhSamJVcVlRUVZGUQ?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-10T14:04:34Z"
-        },
-        {
-          "title": "141-year-old church on Vancouver Island burns down",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkdBXzktRVRCckR5eDFSTGlqR3J3X2dMTDFfazVhMjZTTVRRenRwcGxuMlltNERSV3AtcjR3Z2xjZ3R5eVlTdTZTOC1MNE11ZFAxcVVjNWROV1NPb3U0Wjl4VXhHTmFkNW9IZm55a090Yi1FQ0oyWHlwNHFRbGFqT2RjMEZvWGNH?oc=5",
           "source": "CBC",
-          "published": "2026-12-10T01:26:23Z"
+          "published": "2026-12-12T04:44:09Z"
+        },
+        {
+          "title": "B.C. could soon wind up an hour ahead of Washington state — permanently",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0ZlTVZhRHc4ZVlFblBpTV9nek9rYURsQVA1Szd1TUFPci1MV2tQeW1WUFpHZ3psLUhVTjAtNy1LejNqQmJsS0RCbXk1ckR5LXk0OS14X1BJMUxmckJxNFBUWFpYT1VOcUFHNl9NZUlnNDZWMkt1cnh4Q0NPSEo5dU1RR3dIX1A1bFFfNFdOUU1wamVHZVpiNGtjd0lud1V4TTU5X25KMVI0WFJW?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-11T02:28:00Z"
+        },
+        {
+          "title": "Contractor in major Vancouver housing development charged with safety violations",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmNTQ1BTMkgyaFpSVEptMUlqZ0JJSllGZzBGRDhleU1rLXBhZ2hYcTRveFc4QTlJU3J5dVg5OFVMUEVPNlRkTTRqcG1BdjZQQUZKNHBHZjU1NHpkMnNFUDdDWWJ3akE2Mk94VkdqdFBJbFdMZVNLVWIwWXQ1X1J3U1JsUFNCWU9ZSzNwRFNTTHFwakU0U0VmT0JHaDBjOFNjTGp0VzZiZUpQOFd0TVFhZTEydWwxNzE3VXQyWDlDcw?oc=5",
+          "source": "CityNews Vancouver",
+          "published": "2026-12-11T22:33:56Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Girl, 16, charged with 2nd-degree murder after Toronto home invasion where musician was killed: police",
+          "title": "Trade deal between Canada and India taking 'final shape,' Modi tells Toronto rally",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0JWWlNpMEFyOGg0SnFZd2ZqdDNaOHhRd0hoVWFJdWxOVi1jZXVFWHFhelVQdURnaGpGU0poeUU5dHpzU1EtVnc3Q1h3S2V6d1Z4VnZvd1Zod09lM0dEWUZ1R1ZOMVUwR0tlbXZvNU9hX0hpR1ZFVFNfaW04U0VVb3UzbjV1ZFRYNlJUVjAybDM0cW83cTI3MGdlUlBQbzhCWmhnWXpTREp4UEFH?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVTRBUmFtQ2VzNmRxSWtmYVlVTHpnbDJHSk5nODNwWGl2ZVZmbE9reG16X3lCdVdmNVFQdTVlRWRVdEtrSF9YTmNMVklJLXhqS3lLRWlhSV9Pb3g3NFV1bVM3N0lKdWExcmpPU0I3M2VTWjZpVWQtemFmR0pZVkMxcDQ4dXRkRHVGRnlkR0JwdUxpcnlab2xESUl6dGlzLXpXd3plbTV4aG5PUDhzQm5KV00wWG8weG94eGJzci16Zkk4R0dJSFE?oc=5",
           "source": "CBC",
-          "published": "2026-12-10T18:25:04Z"
+          "published": "2026-12-12T02:48:47Z"
         },
         {
-          "title": "Unreleased military inquiry reveals safety failures years before Wainwright fire",
+          "title": "Judge eased gun ban for Tumbler Ridge killer due to ‘passion’ for shooting: court doc",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cEFBZGg1UlhnSDZpTWpKRkNJU25oSjkzOFFzREpRcDN1ZmRKSVl5SExEaHNKMlJHb2lzOEc3VGN3VmZibnRzNzloZk5pSG94d0JOVHVhaG1QUzFnaUljdFZPWWZMZ0dYc1gyTXh4RQ?oc=5",
-          "source": "Global News",
-          "published": "2026-12-09T14:01:17Z"
-        },
-        {
-          "title": "Canada has quietly launched a full-fledged foreign spy service",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEFuMXQtS2czS0VhbDVqNkdpaHpPYVhzd3lsbFB5OGtCNkx4UG5SelNzNUZpZTU1ZUpJOTNiNi1CSW54T1VSbDZIZnlNV1l1VklfY0VyUkZJQ0N6aDNxVXhLM1hDQ2cwdW0wd2QxSzM0RHh5cEY5TkEybWVpNGQ2Y1A4T3RFU01hczlUT2gwMk96YkhaM19lc3BsdU5tMExYdk5UREF3?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONjNNS0pwWmlneEFyaG1NdFBMWFBwN3Y0TWNIZlY0YVRYMEd4eDJQdDRmV3REMXNYX0NMZFU2cFVxZUVqS1JpVl8wMFVTOEZWU2tRRldYaWs3M05uY1g2b3N5eGVXbmp1V3loN0w0LXktclh5YnFPRDRZWk5lbEZDelN6TjVmOWxEaDgzQnRNS1k2UFlKMl8xdm92M0tla2NyWGJVTDZYUVp4SlF3cGRVWk5JUzY5LUJ3VU9rWFhCZmg4dw?oc=5",
           "source": "CTV News",
-          "published": "2026-12-11T01:20:00Z"
+          "published": "2026-12-11T19:15:17Z"
+        },
+        {
+          "title": "Memorial tree, plaque planted in memory of son erupts in controversy",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZEZKeEdRZnJLMlVJY1ZKNFZXME5IblJieFIzZXp2WFA3SzgzaHZlbFRIUktfeXZUdGU0cGNoU1hPaDNUWlZ2bm1OaElXT2lKM3VCOEdYcWFYanc3cUxHdUkzY1RKYkI4VjJnaFFMd1ZxZ1FDM3ZxbDFheFJLRFRacUc0QVlBRHVER054THhFeXFtaHVpbGlHR2tMSmxGQ0dNSDVmQl9WZll3TmY5YzNkeDRqaWV5bjN6UWc?oc=5",
+          "source": "OrilliaMatters.com",
+          "published": "2026-12-11T22:34:57Z"
         }
       ]
     }
