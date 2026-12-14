@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-13T05:25:55Z",
+  "updated_at": "2026-12-14T04:06:33Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
+          "title": "Bird strike causes power outages in Saanich and Esquimalt",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWx6TEN5Y2wxalJxMXFuOGxHN0l3VGlBYTBURFB1eFhuV3JKREZaVTI2RWkxaHNDYndKZzY5akZMSkVGRDNmc2FxcGlCQ1FSY1RPQVNQOHhEbHNDa0Jvem9tejQzb3ZsZHJRZTE2VC1WOFNzdG9NN1U4Y0lRQ2k2UFg2VEdoX2FtblZYdDkyS05lQ1B2c3p3amFaMldiYmNhcDlv?oc=5",
+          "source": "Peninsula News Review",
+          "published": "2026-12-13T19:03:30Z"
+        },
+        {
           "title": "141-year-old church on Vancouver Island burns down",
-          "title_ko": "밴쿠버 섬의 141년 된 교회가 불에 탔습니다.",
+          "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
           "source": "CBC",
           "published": "2026-12-10T01:26:23Z"
         },
         {
           "title": "Saanich Predators - Schedule",
-          "title_ko": "Saanich Predators - 일정",
+          "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ba3JNeFE0WkdMWlVGM0IxUjRZMDNfRmRsWnJrVEtZYjliVGxGTkJBMVZBZEZCVWZxSmRTRkI3elBPVWpIWHhQc1A4Mk9iMzRnX2VnVU5fcy1KMVhBWTZ3LVFhR19sS084eERlTURISWVlUlJG?oc=5",
           "source": "FloHockey",
           "published": "2026-12-12T02:25:59Z"
-        },
-        {
-          "title": "Student loan freeze has B.C. massage therapy students fearing for future",
-          "title_ko": "학자금 대출 동결로 인해 브리티시 컬럼비아의 마사지 치료 학생들이 미래를 두려워하게 되었습니다.",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa09adGx3ZHh0al9sT0lDQTA2a2NnaHlkSFJ3ODFEVWJDSVRBcWE2ZEk1ZUJIZGVrVG1UYmtMX2Y3ZFByVWFqUDJQWkx1VVVKS2E4d1JzM3F0VHoxT0hrTFlVTUcwSmdmbmZHdjFFeDI4WkF2VmhxTUVRNTR5aFNtQUpJZXBjZnN3NUpZbGdTT1lpUlBNc29EaVBzRHhfRXJhb0RMZkdseThQNEk?oc=5",
-          "source": "Saanich News",
-          "published": "2026-12-12T23:01:29Z"
         }
       ]
     },
@@ -31,25 +31,25 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "Victoria cruises ahead on housing targets",
-          "title_ko": "빅토리아 크루즈, 주택 목표 달성",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLThMeC00UXMyYWJWeVBsa1phdFZfU0g1WlBBQ25QbWtTdDdwUlFpR1pKV2FBMktpUDJCeDMzZHp5MEdLNmZjMTZ3NWVxRXVMRXNnbkNDekYwbF80XzBhZWhkRmZhR3BZV2Z6WHpCX3JBMjJ2VFVKeElfUWJ4WWlxSWJuVnoxcDk0ajRPTzZBM205MGN1MlE?oc=5",
-          "source": "Times Colonist",
-          "published": "2026-12-13T05:22:33Z"
+          "title": "BC Ferries 4 pm sailing from Victoria to Vancouver on hold for police incident",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeVFTSmtQVEhRVld2SVVLTk1GTFQxaDFVTF9LOTRIWFprZTBDcTQ3bVRzajQtM2syc2ZROTlUUUk4TGlKcHNBMzlfVmdQbUZUZDZpb3liS3FSNHJ2azRJSGMtSG10LUpIV2VCMzZyZHAwdlYyYzFLRW1sdTFfY1Vxal9DTzBHbGhqU3NTY0RkZk9aR0ZvckszTTVkLU1KVE1fUXp1NVdNbklmM3RtcWc?oc=5",
+          "source": "islandsocialtrends.ca",
+          "published": "2026-12-13T23:39:23Z"
+        },
+        {
+          "title": "Robert Bruce Doak Obituary – Victoria, BC",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtTGlMeDF3TEpkc0tYdndlQU9JX01LYjFCZjBIUzRlbU4xdTNZTjVrYmZQVWhhQ3ZUTjRCakc0OTNRdUk4VUpwWUxmWmNnVG1CV3FzTC1ZRTBLQVczcWpzLWswQWdFTURjT0V3aklqUlJHZWQ4dnFORQ?oc=5",
+          "source": "Canadian Obituaries",
+          "published": "2026-12-14T01:03:14Z"
         },
         {
           "title": "Jack Wong",
-          "title_ko": "잭 웡",
+          "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmltTFhTWklZR19MRHRwR0tyMGQzQWVFaUdFWXlCcWpIYkNXSGpZOWdZclQ4NG93b2NlUzItUE9iRmhOcGhlblFPd0I0emVJUWZSZFYtbUtibGY4dkM2RWhuSQ?oc=5",
           "source": "McCall Gardens Funeral and Cremation Service",
           "published": "2026-11-30T08:00:00Z"
-        },
-        {
-          "title": "Greater Victoria transit workers ratify new deal, union says bus shortage remains a concern",
-          "title_ko": "광역 빅토리아 대중교통 노동자들이 새로운 계약을 비준하고, 노조는 버스 부족이 여전히 우려된다고 말했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLUdQczFJODMyX0hlejVCel9SMUNYcFRHeUUtM0RzZXduYTNUNnMxRzVOdFUwOWs5ZE1BZHpGLVlwRTRobGxqbUIyQ0RYWXhoTHZucjRTdjhXUlNQMHotTW9qQ2xkaWhmUXNUS3VwWm5FNGJHa29vYXlmMC1QWGRXWGkwWDVEWFpxSkotZnlwN1M?oc=5",
-          "source": "CBC",
-          "published": "2026-12-11T01:20:40Z"
         }
       ]
     },
@@ -58,21 +58,21 @@
       "articles": [
         {
           "title": "Fire, explosion reported atop condo building in Vancouver's Yaletown neighbourhood",
-          "title_ko": "밴쿠버 예일타운 인근 콘도 건물에서 화재 및 폭발이 보고됐다.",
+          "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkdBXzktRVRCckR5eDFSTGlqR3J3X2dMTDFfazVhMjZTTVRRenRwcGxuMlltNERSV3AtcjR3Z2xjZ3R5eVlTdTZTOC1MNE11ZFAxcVVjNWROV1NPb3U0Wjl4VXhHTmFkNW9IZm55a090Yi1FQ0oyWHlwNHFRbGFqT2RjMEZvWGNH?oc=5",
           "source": "CBC",
-          "published": "2026-12-12T07:51:32Z"
+          "published": "2026-12-12T03:38:53Z"
         },
         {
-          "title": "Search continues for North Vancouver 15-year-old missing since Monday",
-          "title_ko": "월요일부터 노스 밴쿠버 15세 실종자 수색 계속",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4ycGxHSXdEUEZkazRYNlpZOHI0NTV6ZGt2R1kzVmprRktxT3NGX3FNVWJYRmhuT25TOWlxMmpTNzQzTnRmMWFERTdwcTBvSnpxaFVQUXBSek9xTlNfd0gwbC1aUFNFWnUzVGVtX3JnVlc3OUlEZ1hyOUlXUGg?oc=5",
-          "source": "Global News",
-          "published": "2026-12-10T18:56:12Z"
+          "title": "B.C. could soon wind up an hour ahead of Washington state — permanently",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0ZlTVZhRHc4ZVlFblBpTV9nek9rYURsQVA1Szd1TUFPci1MV2tQeW1WUFpHZ3psLUhVTjAtNy1LejNqQmJsS0RCbXk1ckR5LXk0OS14X1BJMUxmckJxNFBUWFpYT1VOcUFHNl9NZUlnNDZWMkt1cnh4Q0NPSEo5dU1RR3dIX1A1bFFfNFdOUU1wamVHZVpiNGtjd0lud1V4TTU5X25KMVI0WFJW?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-11T02:28:00Z"
         },
         {
           "title": "Tickets on sale Monday for MLS Cup at BC Place",
-          "title_ko": "월요일 BC 플레이스에서 MLS 컵 티켓 판매",
+          "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUUzcXBsUngyc19sSEoza2U5YmpYbVlaU3pXSkxhUUYxeXFNdDRfYmtFTDl2LU1aNEVXMW05YTV1LUItSXlLMGpZVXhWRnplOTFnX0NuMWc3aExRbVF3VVM2TFYxc2ZyQ2VRS3JLdjV6ckdhTzc2OUFMZUJJNmZvNGszT0YyUQ?oc=5",
           "source": "www.whitecapsfc.com",
           "published": "2026-12-13T04:20:46Z"
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Power restored to all areas of Yellowknife",
-          "title_ko": "옐로나이프 전역에 전력 복구",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jNGdCM09pNlNNc0ZSYkI1MGJQcjlLbm01NHd3Z21SVDVEekV5eWhteVJEWk0tcVd0aW1lNXl0dklwenF2NlJOQzQ3Yzk3Skpyd2t4Q1NHZmN2c1BnYjdXVXlENGlyTFhXVmZyZlVReEFoNEV5QTEzdGtGMA?oc=5",
+          "title": "Former PM Paul Martin, who balanced federal budget as finance minister, dead at 88",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmxVQzBVVDROazRGXzNfeFRRNTJBUkZ2eUhGeXN6Zjg4MWhFcHFkUVRxUUxoRUhLZy00djhjc0VfZmNKM2VCc3VwNnIySUd3aGRSLXNmUnROaVYyemFIWTlnaXR3SzNhaVRQR2tQTkxYcEFWY2k2Y0ZmVHp0YnJUU2tUbmRvc2VnT2NBTlRwdTZRc1NVTnlzcWJR?oc=5",
           "source": "CBC",
-          "published": "2026-12-13T03:29:31Z"
+          "published": "2026-12-14T03:32:08Z"
         },
         {
-          "title": "PM Carney announces conclusion of Canada-India trade negotiations",
-          "title_ko": "카니 총리, 캐나다-인도 무역 협상 타결 발표",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHVRNXAwU00yN3RmYWR5dWUxZGc4MERZT3JHd2EyT3laV2hVbUFxQ19vazZhZkVnUHB1SjRyUjJKNGNkTC1LNHA4eXR3V0pzMlgwWm50ZURKRUJfdWxnSmxuSC1MN05weEZuaTc5TWI0TjdTUlRWZFBBQjI3N0haLVhqODlNUmVQNjJDOWdIQVdDZ2xQTHkzLUZqLVdnT2d0SHRqMU5ZdkZNdw?oc=5",
+          "title": "Canada, India sign agreement to streamline visas. What does it mean for Canada’s immigration cap?",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2xDcnZWRVEyTUNIaHRHRGEzQXN3VGFhMkplZXZFY3RTUkFqS1hnMkRUT3R6Q2xJamVuUnFQZ3l0Z3VWbmVaeTRNSC1iWVVTNUFWVFFIaHplVlVNM0FtMm9la01udGtnTVpHR1dSQVJiVGthcVo3SnY3c2pIYk1rclNORjhYQnB1WHhUQzlYSzlfUGJLVENzTGpfUUNQQzBRYU9BRkhjTnNCWWY4RzJYTmg2aGlUVlpPMVJIeXVaRnVCTGs1c08yRW85STM?oc=5",
           "source": "CTV News",
-          "published": "2026-12-13T02:59:00Z"
+          "published": "2026-12-14T01:09:00Z"
         },
         {
-          "title": "Woman, 90, dies after being struck by vehicle near Perth, Ont.",
-          "title_ko": "90세 여성, 온타리오주 퍼스 근처에서 차량에 치여 사망.",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUlczcVVhc0lPbzR0SEo3SXdQeW1ranRIT3ZQUm4tU1A5UmRUdmtCZzl2RllGVkY5MzZQcUlEdUxwYUtiT1N5ZTNndnA5MzhBbkVRVzVjR1phVzU4QXV6LVQ2aTlNY1VXNDFmZF8yaGx5Y2owYVFMZG1QdlhNVzc4VGhZMXE0NkxRTnVXYjg0eUJ5a01OaDk0T0RRaDV5dw?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-12T15:44:48Z"
+          "title": "Correctional officer, 2 inmates stabbed at B.C. Fraser Valley prison",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tZmN5eDlUQ2ljb25Fd1o5Vm0zdzE5azF1WnZYVlBfbm1VZzVTRjJsWFRYT1hEZXVROTdkbDR3cGVkR25Yb0o4UDRCZk9FVmdUY0RsTVItR3RKZm94WGRpN0NaVDNiQ21vaUpQYTVqd2RTaU1HZUpxcg?oc=5",
+          "source": "Global News",
+          "published": "2026-12-13T18:50:37Z"
         }
       ]
     }
