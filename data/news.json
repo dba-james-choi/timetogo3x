@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15T10:32:34Z",
+  "updated_at": "2026-12-15T11:03:42Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
           "title": "141-year-old church on Vancouver Island burns down",
-          "title_ko": null,
+          "title_ko": "밴쿠버 섬의 141년 된 교회가 불에 탔습니다.",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
           "source": "CBC",
           "published": "2026-12-10T01:26:23Z"
@@ -20,7 +20,7 @@
         },
         {
           "title": "‘Overwhelmed, frozen:’ Family moves into new, affordable Saanich home",
-          "title_ko": null,
+          "title_ko": "'압도적, 얼어붙음:' 가족이 저렴한 새 주택으로 이사",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGhjYTkxb1FzTWhEbnBVZEktUTBpSHdqS3pUWUFwQW5RUXJzeHozbXJzLXVJdk1SYURfS2NnaGlrMVQyTXRFN2pLWGlQTVZCNGQwRWc0cm1VNzBOY1J4YUlkekwwSF9yQUxnQXctVHZVdnhTZ1F0TEdrbzFXamhTUjdNWUE0YTFnV00wcUI0cHB6TmU0clhkMEdfdURTV1E?oc=5",
           "source": "Today in BC",
           "published": "2026-12-14T19:20:16Z"
@@ -31,22 +31,22 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "Donald Adam Kasianchuk Obituary – Victoria, BC",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbEpFT0hUM2VhRUk0M3hBT2VpRVl4d1B1OUlzZmNEVENOcTdxNW94c1I3WTY1SjZoRy11SG1hVzlRR1E2N2dqQUlENXdEc3VUR3FHVnJWczQ5RmRoU0hGNEw4LWVpREVDTk9HWXpkdW9RMXhOdjFVZDEyOWVkNmc?oc=5",
-          "source": "Canadian Obituaries",
-          "published": "2026-12-15T03:40:29Z"
-        },
-        {
           "title": "Wind and snowfall warnings throughout B.C. as cold front rolls in",
-          "title_ko": null,
+          "title_ko": "한랭전선이 유입됨에 따라 브리티시컬럼비아 전역에 강설 경보가 발령됨",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHhrQUhLM21tb05qMWYtNjRwSkVGWVk3Y01jTG1idHM3YVB5aVVnYXY0MXlNWldON2xJLWtKcVVYUGFQWHZLZGxYNlR2eU8tV1JIMjh0ZTlnbmF1elpmbEFuQ0RfS3RFelpHMS1jbVI3QTBLcklpV01HWmFzZzVqX1J6alU5Sk5oNTdBZjRwMFZiRklwcHNlVXZVQWFvdw?oc=5",
           "source": "CBC",
           "published": "2026-12-15T00:21:24Z"
         },
         {
+          "title": "Donald Adam Kasianchuk Obituary – Victoria, BC",
+          "title_ko": "Donald Adam Kasianchuk 사망 기사 – BC 주 빅토리아",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbEpFT0hUM2VhRUk0M3hBT2VpRVl4d1B1OUlzZmNEVENOcTdxNW94c1I3WTY1SjZoRy11SG1hVzlRR1E2N2dqQUlENXdEc3VUR3FHVnJWczQ5RmRoU0hGNEw4LWVpREVDTk9HWXpkdW9RMXhOdjFVZDEyOWVkNmc?oc=5",
+          "source": "Canadian Obituaries",
+          "published": "2026-12-15T03:40:29Z"
+        },
+        {
           "title": "BC Ferries 4 pm sailing from Victoria to Vancouver on hold for police incident",
-          "title_ko": null,
+          "title_ko": "BC페리 오후 4시 빅토리아발 밴쿠버행 항해, 경찰 사건으로 보류",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeVFTSmtQVEhRVld2SVVLTk1GTFQxaDFVTF9LOTRIWFprZTBDcTQ3bVRzajQtM2syc2ZROTlUUUk4TGlKcHNBMzlfVmdQbUZUZDZpb3liS3FSNHJ2azRJSGMtSG10LUpIV2VCMzZyZHAwdlYyYzFLRW1sdTFfY1Vxal9DTzBHbGhqU3NTY0RkZk9aR0ZvckszTTVkLU1KVE1fUXp1NVdNbklmM3RtcWc?oc=5",
           "source": "islandsocialtrends.ca",
           "published": "2026-12-13T23:39:23Z"
@@ -58,21 +58,21 @@
       "articles": [
         {
           "title": "Fire, explosion reported atop condo building in Vancouver's Yaletown neighbourhood",
-          "title_ko": null,
+          "title_ko": "밴쿠버 예일타운 인근 콘도 건물에서 화재 및 폭발이 보고됐다.",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkdBXzktRVRCckR5eDFSTGlqR3J3X2dMTDFfazVhMjZTTVRRenRwcGxuMlltNERSV3AtcjR3Z2xjZ3R5eVlTdTZTOC1MNE11ZFAxcVVjNWROV1NPb3U0Wjl4VXhHTmFkNW9IZm55a090Yi1FQ0oyWHlwNHFRbGFqT2RjMEZvWGNH?oc=5",
           "source": "CBC",
           "published": "2026-12-12T03:38:53Z"
         },
         {
           "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTk92TUdYanBnYi1RV2w2WFRaZU4yMmhHT2hLSl93MkFWX0tVcUkxSjdVWkpKcGU2NXNtc21Ram1wU2ZhZDVCWmRpOW1yWVhqc2dyUTFDby0zNS11Z09SLUR0em51RzJvcjNDY2FseEF2MF9SQWwzanVQOGdwQmFacFhKOE1JckhVaFdyclN1WmkwMDVoVWlIRGQyNXVaNVFaVnpvc2YzRUVZMGxzVUpBNnI0WnNEbXlSRzJ6Q3NNSXpPT0hZSkhJY1dYVGtONGpNWmhlTXlKaTYyMy1HNVA3OFBQZHd4eGVIdjJ2Z0RhZjVmX3RQbXhCcTNEX25PS2Uwd1hoU0h6R0tRZw?oc=5",
-          "source": "Toronto Star",
-          "published": "2026-12-15T10:00:06Z"
+          "title_ko": "밴쿠버에서 오전 9시가 처음으로 새벽을 맞이함에 따라 뉴 브리티시 컬럼비아 시간대가 우려를 불러일으킵니다.",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXpOOGJIbzVlMGhEQmdpbkp1UWtxRDN2c09nak1ycmpha2NXVW1vZHk4NHJ5c1BSWVZjLWI1eWhCZF9HM3JFSm5rWUJOckpHRkJEajV6eUo5TWp4blNtQVZvZzhXU2JTR21TMjhXVU9zNklNd2hLcEtOaEdKZFc3RUpRdjVDaVRkZlNRUE9KODlVRlZLMHcwaFdudFB6TTJtOUc1cHJpb04ySzFUZE9ic09FeHdfQQ?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-15T10:38:09Z"
         },
         {
           "title": "Tickets on sale Monday for MLS Cup at BC Place",
-          "title_ko": null,
+          "title_ko": "월요일 BC 플레이스에서 MLS 컵 티켓 판매",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUUzcXBsUngyc19sSEoza2U5YmpYbVlaU3pXSkxhUUYxeXFNdDRfYmtFTDl2LU1aNEVXMW05YTV1LUItSXlLMGpZVXhWRnplOTFnX0NuMWc3aExRbVF3VVM2TFYxc2ZyQ2VRS3JLdjV6ckdhTzc2OUFMZUJJNmZvNGszT0YyUQ?oc=5",
           "source": "www.whitecapsfc.com",
           "published": "2026-12-13T04:20:46Z"
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Former prime minister Paul Martin remembered in Manitoba as strong Indigenous advocate",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0k3UmQ4bnNtTVh4UmZnYkV5OWpvd2c4RmJiM0tRNm9BeENkNHB4dmVBeXg3VGhJb1VuRmJheFlYa01FSHJwSURWMkNNRHIxTktDWjdiV3BnSUZGQ3drU1NvQndqTzRhc2hRU0RpU29vWHNET2hvclhPQXZjX2t3b0JGNDJRWGVYQmdWM1c3Zko?oc=5",
+          "title": "Ottawa's Trump Avenue poised to be renamed Brooklyn Avenue",
+          "title_ko": "오타와 트럼프 애비뉴, 브루클린 애비뉴로 이름 변경 예정",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkFXa3dkYzU3dUx5NFExQWxWMDBFN2hKY2x5RWFyTlE5UmotZHlSRHpqWUttXzU4ZldwZExCeGtaN1BrQjZscHhGVVFWVFhlSHl4R3IycjRrNkRBMGpjSXBCNEUwMi1FMlBzVDlVdWc1RVk5R0ZNYmZmcW9fbFQ0T1I4dFN3WmRKNHow?oc=5",
           "source": "CBC",
-          "published": "2026-12-14T22:55:25Z"
+          "published": "2026-12-14T22:35:36Z"
         },
         {
-          "title": "Ottawa residents pick Brooklyn Avenue to rename Trump Avenue",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kSDBDRmkyT3gtS2NtcTVqRVZ4b1FRU2lfTzlVSVhPaEo0WWloMUFNY1RYVGNadlJZRmZ1OWNTMFFDa3R4V0dkNEstUEJ0bmhscGhnX3kza2RVU3Z6WXdUOG5QbF95NmNoVXdYUnJuVDE?oc=5",
+          "title": "B.C. premier admits he’s no fan of dark mornings after time change",
+          "title_ko": "브리티시 컬럼비아 총리는 시간이 변한 후 어두운 아침을 좋아하지 않는다고 인정했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVIzajNSUEh4YjJZY2ZLOHdWc3RaWXBEUkJlYmpRbEVVYWFJeF9lT3BSazEzLUtGZ2lNOGJBdXZDTHZBQm5PaTVPRWdFWVlyc015WWxTeHJhNGJPc09WZkcwZXJxQWhYNUxBSU8taE5VTEJSaWJnODdITEwyVWlNQVVyZmlUOVNUZ01tV0xsS2w?oc=5",
           "source": "Global News",
-          "published": "2026-12-14T19:41:19Z"
+          "published": "2026-12-14T19:42:26Z"
         },
         {
-          "title": "Provincial takeover of Manitoba's biggest child welfare authority can go ahead, judge rules",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHBIYlNaRzg1emtlOGFTNEpldHlfLWpvdnJZNEItREIzeEhia0JFRVFneXkxZzZCTWt2MmZqMlB1ellSdjJhTzJ5WGRELWhvZnJlUmFseHNsY2dPZDZwSXhFNU1BWkcxZHlVeHBXTnVmZURyZS1XbXluWkFDaXp4RTkySVZMT29nNEQyX29RQ0FSQTU5M1VpLUFfSmZpdmpoNy1Ybk8zQ3RJNzVTRWhXQU01QTJZdTFp?oc=5",
-          "source": "CBC",
-          "published": "2026-12-15T00:01:13Z"
+          "title": "Looking back at former PM Paul Martin and U2 frontman Bono’s friendship",
+          "title_ko": "폴 마틴 전 총리와 U2 프론트맨 보노의 우정을 돌아보며",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc08zTURxV0FJZ2ZsR1ljbzJMWUhGbjVIZnRhOGxqOExsUU5GbXEtcEluQlNKYXpTVk4tS1VIbGRrcUwzQklGMmk5bXg5a2dQVmw5YkdXczNrNjVrN0FTQmhTZE1zd1lVNUlWb0dRazNWQjhlZVdzRFFIeC01U3Z5alpST1VuR2U5VjVfLTRiOTgydmtQeFRzUk9PQTlrX3RVaUVfd0l1amxJLV84c25vMQ?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-14T20:39:52Z"
         }
       ]
     }
