@@ -1,16 +1,9 @@
 {
-  "updated_at": "2026-12-14T04:42:33Z",
+  "updated_at": "2026-12-15T10:32:34Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
-        {
-          "title": "Bird strike causes power outages in Saanich and Esquimalt",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWx6TEN5Y2wxalJxMXFuOGxHN0l3VGlBYTBURFB1eFhuV3JKREZaVTI2RWkxaHNDYndKZzY5akZMSkVGRDNmc2FxcGlCQ1FSY1RPQVNQOHhEbHNDa0Jvem9tejQzb3ZsZHJRZTE2VC1WOFNzdG9NN1U4Y0lRQ2k2UFg2VEdoX2FtblZYdDkyS05lQ1B2c3p3amFaMldiYmNhcDlv?oc=5",
-          "source": "Peninsula News Review",
-          "published": "2026-12-13T19:03:30Z"
-        },
         {
           "title": "141-year-old church on Vancouver Island burns down",
           "title_ko": null,
@@ -24,6 +17,13 @@
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ba3JNeFE0WkdMWlVGM0IxUjRZMDNfRmRsWnJrVEtZYjliVGxGTkJBMVZBZEZCVWZxSmRTRkI3elBPVWpIWHhQc1A4Mk9iMzRnX2VnVU5fcy1KMVhBWTZ3LVFhR19sS084eERlTURISWVlUlJG?oc=5",
           "source": "FloHockey",
           "published": "2026-12-12T02:25:59Z"
+        },
+        {
+          "title": "‘Overwhelmed, frozen:’ Family moves into new, affordable Saanich home",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGhjYTkxb1FzTWhEbnBVZEktUTBpSHdqS3pUWUFwQW5RUXJzeHozbXJzLXVJdk1SYURfS2NnaGlrMVQyTXRFN2pLWGlQTVZCNGQwRWc0cm1VNzBOY1J4YUlkekwwSF9yQUxnQXctVHZVdnhTZ1F0TEdrbzFXamhTUjdNWUE0YTFnV00wcUI0cHB6TmU0clhkMEdfdURTV1E?oc=5",
+          "source": "Today in BC",
+          "published": "2026-12-14T19:20:16Z"
         }
       ]
     },
@@ -31,25 +31,25 @@
       "label": "Victoria",
       "articles": [
         {
+          "title": "Donald Adam Kasianchuk Obituary – Victoria, BC",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbEpFT0hUM2VhRUk0M3hBT2VpRVl4d1B1OUlzZmNEVENOcTdxNW94c1I3WTY1SjZoRy11SG1hVzlRR1E2N2dqQUlENXdEc3VUR3FHVnJWczQ5RmRoU0hGNEw4LWVpREVDTk9HWXpkdW9RMXhOdjFVZDEyOWVkNmc?oc=5",
+          "source": "Canadian Obituaries",
+          "published": "2026-12-15T03:40:29Z"
+        },
+        {
+          "title": "Wind and snowfall warnings throughout B.C. as cold front rolls in",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHhrQUhLM21tb05qMWYtNjRwSkVGWVk3Y01jTG1idHM3YVB5aVVnYXY0MXlNWldON2xJLWtKcVVYUGFQWHZLZGxYNlR2eU8tV1JIMjh0ZTlnbmF1elpmbEFuQ0RfS3RFelpHMS1jbVI3QTBLcklpV01HWmFzZzVqX1J6alU5Sk5oNTdBZjRwMFZiRklwcHNlVXZVQWFvdw?oc=5",
+          "source": "CBC",
+          "published": "2026-12-15T00:21:24Z"
+        },
+        {
           "title": "BC Ferries 4 pm sailing from Victoria to Vancouver on hold for police incident",
           "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeVFTSmtQVEhRVld2SVVLTk1GTFQxaDFVTF9LOTRIWFprZTBDcTQ3bVRzajQtM2syc2ZROTlUUUk4TGlKcHNBMzlfVmdQbUZUZDZpb3liS3FSNHJ2azRJSGMtSG10LUpIV2VCMzZyZHAwdlYyYzFLRW1sdTFfY1Vxal9DTzBHbGhqU3NTY0RkZk9aR0ZvckszTTVkLU1KVE1fUXp1NVdNbklmM3RtcWc?oc=5",
           "source": "islandsocialtrends.ca",
           "published": "2026-12-13T23:39:23Z"
-        },
-        {
-          "title": "Robert Bruce Doak Obituary – Victoria, BC",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtTGlMeDF3TEpkc0tYdndlQU9JX01LYjFCZjBIUzRlbU4xdTNZTjVrYmZQVWhhQ3ZUTjRCakc0OTNRdUk4VUpwWUxmWmNnVG1CV3FzTC1ZRTBLQVczcWpzLWswQWdFTURjT0V3aklqUlJHZWQ4dnFORQ?oc=5",
-          "source": "Canadian Obituaries",
-          "published": "2026-12-14T01:03:14Z"
-        },
-        {
-          "title": "Jack Wong",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmltTFhTWklZR19MRHRwR0tyMGQzQWVFaUdFWXlCcWpIYkNXSGpZOWdZclQ4NG93b2NlUzItUE9iRmhOcGhlblFPd0I0emVJUWZSZFYtbUtibGY4dkM2RWhuSQ?oc=5",
-          "source": "McCall Gardens Funeral and Cremation Service",
-          "published": "2026-11-30T08:00:00Z"
         }
       ]
     },
@@ -64,11 +64,11 @@
           "published": "2026-12-12T03:38:53Z"
         },
         {
-          "title": "B.C. could soon wind up an hour ahead of Washington state — permanently",
+          "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0ZlTVZhRHc4ZVlFblBpTV9nek9rYURsQVA1Szd1TUFPci1MV2tQeW1WUFpHZ3psLUhVTjAtNy1LejNqQmJsS0RCbXk1ckR5LXk0OS14X1BJMUxmckJxNFBUWFpYT1VOcUFHNl9NZUlnNDZWMkt1cnh4Q0NPSEo5dU1RR3dIX1A1bFFfNFdOUU1wamVHZVpiNGtjd0lud1V4TTU5X25KMVI0WFJW?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-11T02:28:00Z"
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTk92TUdYanBnYi1RV2w2WFRaZU4yMmhHT2hLSl93MkFWX0tVcUkxSjdVWkpKcGU2NXNtc21Ram1wU2ZhZDVCWmRpOW1yWVhqc2dyUTFDby0zNS11Z09SLUR0em51RzJvcjNDY2FseEF2MF9SQWwzanVQOGdwQmFacFhKOE1JckhVaFdyclN1WmkwMDVoVWlIRGQyNXVaNVFaVnpvc2YzRUVZMGxzVUpBNnI0WnNEbXlSRzJ6Q3NNSXpPT0hZSkhJY1dYVGtONGpNWmhlTXlKaTYyMy1HNVA3OFBQZHd4eGVIdjJ2Z0RhZjVmX3RQbXhCcTNEX25PS2Uwd1hoU0h6R0tRZw?oc=5",
+          "source": "Toronto Star",
+          "published": "2026-12-15T10:00:06Z"
         },
         {
           "title": "Tickets on sale Monday for MLS Cup at BC Place",
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Former PM Paul Martin, who balanced federal budget as finance minister, dead at 88",
+          "title": "Former prime minister Paul Martin remembered in Manitoba as strong Indigenous advocate",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmxVQzBVVDROazRGXzNfeFRRNTJBUkZ2eUhGeXN6Zjg4MWhFcHFkUVRxUUxoRUhLZy00djhjc0VfZmNKM2VCc3VwNnIySUd3aGRSLXNmUnROaVYyemFIWTlnaXR3SzNhaVRQR2tQTkxYcEFWY2k2Y0ZmVHp0YnJUU2tUbmRvc2VnT2NBTlRwdTZRc1NVTnlzcWJR?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0k3UmQ4bnNtTVh4UmZnYkV5OWpvd2c4RmJiM0tRNm9BeENkNHB4dmVBeXg3VGhJb1VuRmJheFlYa01FSHJwSURWMkNNRHIxTktDWjdiV3BnSUZGQ3drU1NvQndqTzRhc2hRU0RpU29vWHNET2hvclhPQXZjX2t3b0JGNDJRWGVYQmdWM1c3Zko?oc=5",
           "source": "CBC",
-          "published": "2026-12-14T03:32:08Z"
+          "published": "2026-12-14T22:55:25Z"
         },
         {
-          "title": "Canada and India reach trade deal to eliminate almost all tariffs",
+          "title": "Ottawa residents pick Brooklyn Avenue to rename Trump Avenue",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5",
-          "source": "The Washington Post",
-          "published": "2026-12-13T23:00:00Z"
-        },
-        {
-          "title": "Correctional officer, 2 inmates stabbed at B.C. Fraser Valley prison",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tZmN5eDlUQ2ljb25Fd1o5Vm0zdzE5azF1WnZYVlBfbm1VZzVTRjJsWFRYT1hEZXVROTdkbDR3cGVkR25Yb0o4UDRCZk9FVmdUY0RsTVItR3RKZm94WGRpN0NaVDNiQ21vaUpQYTVqd2RTaU1HZUpxcg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kSDBDRmkyT3gtS2NtcTVqRVZ4b1FRU2lfTzlVSVhPaEo0WWloMUFNY1RYVGNadlJZRmZ1OWNTMFFDa3R4V0dkNEstUEJ0bmhscGhnX3kza2RVU3Z6WXdUOG5QbF95NmNoVXdYUnJuVDE?oc=5",
           "source": "Global News",
-          "published": "2026-12-13T18:50:37Z"
+          "published": "2026-12-14T19:41:19Z"
+        },
+        {
+          "title": "Provincial takeover of Manitoba's biggest child welfare authority can go ahead, judge rules",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHBIYlNaRzg1emtlOGFTNEpldHlfLWpvdnJZNEItREIzeEhia0JFRVFneXkxZzZCTWt2MmZqMlB1ellSdjJhTzJ5WGRELWhvZnJlUmFseHNsY2dPZDZwSXhFNU1BWkcxZHlVeHBXTnVmZURyZS1XbXluWkFDaXp4RTkySVZMT29nNEQyX29RQ0FSQTU5M1VpLUFfSmZpdmpoNy1Ybk8zQ3RJNzVTRWhXQU01QTJZdTFp?oc=5",
+          "source": "CBC",
+          "published": "2026-12-15T00:01:13Z"
         }
       ]
     }
