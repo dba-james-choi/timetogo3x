@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:19:32Z",
+  "updated_at": "2026-12-16T06:50:50Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
@@ -12,18 +12,18 @@
           "published": "2026-12-15T17:01:21Z"
         },
         {
-          "title": "Yacht clubs dive into fun rivalry to raise funds for the Saanich Peninsula Lions Food Bank",
-          "title_ko": "요트 클럽은 Saanich 반도 라이온스 푸드 뱅크를 위한 기금 마련을 위해 재미있는 경쟁에 뛰어들었습니다.",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFF4YnRNbktyU19Ld3FEQURuaU5RcENIb3UwdGMyOGU5VGlZNk1BUGVSU1V0WTdMMmp6UkhfbGR6c0hwdUdxSUdQcDAzcGpuZUh1QS1qZE9lMlJEX29QNVJQOVZFOTBTX0JwSkJRTUxsbmxnelJDeTNfMVd2Znl2Y05hOVVwVjlBYlBqSk4yMXZuUHF1NDRlZkNBVER3U18waklzLWN1anc5VVZqbnBnMTJTZS1hWVczSzVUWUdXTzhicVZQVG1JdGJ6cnU3c2c?oc=5",
-          "source": "Peninsula News Review",
-          "published": "2026-12-15T12:45:42Z"
-        },
-        {
           "title": "Saanich Predators - Schedule",
           "title_ko": "Saanich Predators - 일정",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ba3JNeFE0WkdMWlVGM0IxUjRZMDNfRmRsWnJrVEtZYjliVGxGTkJBMVZBZEZCVWZxSmRTRkI3elBPVWpIWHhQc1A4Mk9iMzRnX2VnVU5fcy1KMVhBWTZ3LVFhR19sS084eERlTURISWVlUlJG?oc=5",
           "source": "FloHockey",
           "published": "2026-12-12T02:25:59Z"
+        },
+        {
+          "title": "Yacht clubs dive into fun rivalry to raise funds for the Saanich Peninsula Lions Food Bank",
+          "title_ko": "요트 클럽은 Saanich 반도 라이온스 푸드 뱅크를 위한 기금 마련을 위해 재미있는 경쟁에 뛰어들었습니다.",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFF4YnRNbktyU19Ld3FEQURuaU5RcENIb3UwdGMyOGU5VGlZNk1BUGVSU1V0WTdMMmp6UkhfbGR6c0hwdUdxSUdQcDAzcGpuZUh1QS1qZE9lMlJEX29QNVJQOVZFOTBTX0JwSkJRTUxsbmxnelJDeTNfMVd2Znl2Y05hOVVwVjlBYlBqSk4yMXZuUHF1NDRlZkNBVER3U18waklzLWN1anc5VVZqbnBnMTJTZS1hWVczSzVUWUdXTzhicVZQVG1JdGJ6cnU3c2c?oc=5",
+          "source": "Peninsula News Review",
+          "published": "2026-12-15T12:45:42Z"
         }
       ]
     },
@@ -58,7 +58,7 @@
       "articles": [
         {
           "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
-          "title_ko": "밴쿠버에서 오전 9시가 처음으로 새벽을 맞이함에 따라 뉴 브리티시 컬럼비아 시간대가 우려를 불러일으킵니다.",
+          "title_ko": "뉴 브리티시 컬럼비아 시간대는 밴쿠버가 오전 9시 새벽을 경험함에 따라 우려를 불러일으킵니다.",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXpOOGJIbzVlMGhEQmdpbkp1UWtxRDN2c09nak1ycmpha2NXVW1vZHk4NHJ5c1BSWVZjLWI1eWhCZF9HM3JFSm5rWUJOckpHRkJEajV6eUo5TWp4blNtQVZvZzhXU2JTR21TMjhXVU9zNklNd2hLcEtOaEdKZFc3RUpRdjVDaVRkZlNRUE9KODlVRlZLMHcwaFdudFB6TTJtOUc1cHJpb04ySzFUZE9ic09FeHdfQQ?oc=5",
           "source": "CTV News",
           "published": "2026-12-15T10:38:09Z"
@@ -83,18 +83,18 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Protesters say Martensville High School protected alleged suspect over victims of fake AI nudes",
-          "title_ko": "시위대, Martensville 고등학교가 가짜 AI 누드 피해자 용의자를 보호했다고 주장",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1RmaEtyV2FxT01jeVVYaTlONkJ3cllBNnRjX09IYzFRUkhKRzhIdW1GandTS1pyMFRDMU9WM1pael9ra0xsNHMyVlhjNjJicEhpdnpvdEJ3QzVkOGR5cFo3OWJPTldGSjk1am9YdURYVk43TzhrZHpfUDUxR05lMnBMMG1lbmlOajhaTUN2bTgyRjA?oc=5",
-          "source": "CBC",
-          "published": "2026-12-15T22:17:43Z"
+          "title": "‘These girls do not deserve this’: Students protest alleged AI-generated nude images",
+          "title_ko": "'이 소녀들은 이럴 자격이 없습니다': 학생들은 AI가 생성한 누드 이미지 주장에 항의합니다.",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcWhPX1dGYUtwQXgyOGJqNndCWDFCVld4b0lHWWQxSnlneGV4ekwwbDd4eUY5Qy1Fb1pWMEVvWkVNSnJnUllVOE13aGpqNWVFc1lwUVRyREhTd1pFNjd1NWxsdV83MXdwVmItZ05jUjFQWEZycUZDRWN1NUN4NElqWGFLQ0hybXA0S0ZaWWs5eERackFFb1pGTUEtelVldVpxRU0yMVBDMEt3cWE1aF8zMU40a2VsM2ExTDA5Tw?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-16T02:54:00Z"
         },
         {
-          "title": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks",
-          "title_ko": "캐나다 사이버 스파이 기관이 공격의 발진을 예측함에 따라 정부는 현금을 확보할 것을 ​​촉구합니다.",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3lXbkFrNXR5b2ktUlhyZFhfVlRwUVFMeTJqU1lvUldqV1pYSmtGNUMxRF95VzhUZ1htSWpUWXBOZUlNNEMtZzRZa0N4dmZ2WjhsS0owVGUxXzJVWkN6d19PbmJ4RklkVzdPUXFsWnNNX2FwOHBadUs1dmE0LW1KYVN3MGREWmlhLXZJeFQzbExLOTVSLU9EVno2YVBTeDdENFhOVk9Oc1lYRjhjVUFuRmstQWNEZmV5RGI2eF9hQ3loTDF0SU1VTHdSd0lmeDFGejNFTkw3bXVQcW9ORFU3N3l5SHZNbjdMdjF4MXhxR3ZtLTg1OVhBUG5JZnFoY3U2bWlvcVU0UFJnTWM?oc=5",
-          "source": "Toronto Star",
-          "published": "2026-12-15T22:00:00Z"
+          "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
+          "title_ko": "연방 정부는 강력한 비밀번호, 오프라인 백업, 보유 현금을 통해 주요 사이버 공격에 대비한다고 밝혔습니다.",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50VlBQSzhKc05Yd2YxU2YtSnZ3cUhPTDNPZkxMTWlLVV9ubWNGeTB1SlZTUUQtUnphTlNwdUo0LVJEWHpYQkc4S3doXzlIU1BiVXNYZUx3QTNVWThPNTU5UFVYVzFfNzl2ZERQM2IyVngzR290akdZM2MtTQ?oc=5",
+          "source": "CBC",
+          "published": "2026-12-16T01:52:26Z"
         },
         {
           "title": "2 air traffic controllers fired after deadly Air Canada crash at LaGuardia",
