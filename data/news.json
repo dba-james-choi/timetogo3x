@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-15T11:03:42Z",
+  "updated_at": "2026-12-16T06:19:32Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
-          "title": "141-year-old church on Vancouver Island burns down",
-          "title_ko": "밴쿠버 섬의 141년 된 교회가 불에 탔습니다.",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
-          "source": "CBC",
-          "published": "2026-12-10T01:26:23Z"
+          "title": "Mobile cancer screening coming to more rural communities across B.C.",
+          "title_ko": "브리티시 컬럼비아 전역의 더 많은 농촌 지역 사회에 모바일 암 검진 제공",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkFoSndOTGtkeFo2aXNfQkVJZmwxbnlGaVRQTVB1U3BTdkQwZlFmTVZVT1ZvcHloVGZ2SGRKTGpXUk9SWFhPTWZBUWFGR2dUTXRWQ1FCXzI1XzdYY3M1aGpzRkNpbXNRM1VWY2RCMUZrdl9OVk5GYXctbDYzXzV2UU1uQW1kRnlWTzdFQzZXLVRwSlZCMENndDB1dmszUkxBSkE?oc=5",
+          "source": "Saanich News",
+          "published": "2026-12-15T17:01:21Z"
+        },
+        {
+          "title": "Yacht clubs dive into fun rivalry to raise funds for the Saanich Peninsula Lions Food Bank",
+          "title_ko": "요트 클럽은 Saanich 반도 라이온스 푸드 뱅크를 위한 기금 마련을 위해 재미있는 경쟁에 뛰어들었습니다.",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFF4YnRNbktyU19Ld3FEQURuaU5RcENIb3UwdGMyOGU5VGlZNk1BUGVSU1V0WTdMMmp6UkhfbGR6c0hwdUdxSUdQcDAzcGpuZUh1QS1qZE9lMlJEX29QNVJQOVZFOTBTX0JwSkJRTUxsbmxnelJDeTNfMVd2Znl2Y05hOVVwVjlBYlBqSk4yMXZuUHF1NDRlZkNBVER3U18waklzLWN1anc5VVZqbnBnMTJTZS1hWVczSzVUWUdXTzhicVZQVG1JdGJ6cnU3c2c?oc=5",
+          "source": "Peninsula News Review",
+          "published": "2026-12-15T12:45:42Z"
         },
         {
           "title": "Saanich Predators - Schedule",
-          "title_ko": null,
+          "title_ko": "Saanich Predators - 일정",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ba3JNeFE0WkdMWlVGM0IxUjRZMDNfRmRsWnJrVEtZYjliVGxGTkJBMVZBZEZCVWZxSmRTRkI3elBPVWpIWHhQc1A4Mk9iMzRnX2VnVU5fcy1KMVhBWTZ3LVFhR19sS084eERlTURISWVlUlJG?oc=5",
           "source": "FloHockey",
           "published": "2026-12-12T02:25:59Z"
-        },
-        {
-          "title": "‘Overwhelmed, frozen:’ Family moves into new, affordable Saanich home",
-          "title_ko": "'압도적, 얼어붙음:' 가족이 저렴한 새 주택으로 이사",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGhjYTkxb1FzTWhEbnBVZEktUTBpSHdqS3pUWUFwQW5RUXJzeHozbXJzLXVJdk1SYURfS2NnaGlrMVQyTXRFN2pLWGlQTVZCNGQwRWc0cm1VNzBOY1J4YUlkekwwSF9yQUxnQXctVHZVdnhTZ1F0TEdrbzFXamhTUjdNWUE0YTFnV00wcUI0cHB6TmU0clhkMEdfdURTV1E?oc=5",
-          "source": "Today in BC",
-          "published": "2026-12-14T19:20:16Z"
         }
       ]
     },
@@ -31,38 +31,31 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "Wind and snowfall warnings throughout B.C. as cold front rolls in",
-          "title_ko": "한랭전선이 유입됨에 따라 브리티시컬럼비아 전역에 강설 경보가 발령됨",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHhrQUhLM21tb05qMWYtNjRwSkVGWVk3Y01jTG1idHM3YVB5aVVnYXY0MXlNWldON2xJLWtKcVVYUGFQWHZLZGxYNlR2eU8tV1JIMjh0ZTlnbmF1elpmbEFuQ0RfS3RFelpHMS1jbVI3QTBLcklpV01HWmFzZzVqX1J6alU5Sk5oNTdBZjRwMFZiRklwcHNlVXZVQWFvdw?oc=5",
-          "source": "CBC",
-          "published": "2026-12-15T00:21:24Z"
+          "title": "School board defies B.C. government, votes to keep SOGI resources",
+          "title_ko": "교육청은 브리티시 컬럼비아 정부를 무시하고 SOGI 자원을 유지하기로 투표했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMU50Ykd2R3FHYmt1OElvbUFhVy1YLTFacHVKRkFlSG5iOFh1MGJXU1N3WmRTV2laaFBWRGlucjhTQWlDZzktQmNFWnRVbUw3M2pMalNyQ3B1UWtJQzFzeUNCaDg0NG5PckpSeVlidHNUN3dvVmpoVDM5MjQ0TmV5Sjg3cERpUEY0bjdjWjcxR3lwQkVxMmdDQ2lzYk5oWHF5ME5LMDFqZC12QlRKMU9RUnJWM2FDRjdDQVppc3dR?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-15T21:19:04Z"
         },
         {
-          "title": "Donald Adam Kasianchuk Obituary – Victoria, BC",
-          "title_ko": "Donald Adam Kasianchuk 사망 기사 – BC 주 빅토리아",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbEpFT0hUM2VhRUk0M3hBT2VpRVl4d1B1OUlzZmNEVENOcTdxNW94c1I3WTY1SjZoRy11SG1hVzlRR1E2N2dqQUlENXdEc3VUR3FHVnJWczQ5RmRoU0hGNEw4LWVpREVDTk9HWXpkdW9RMXhOdjFVZDEyOWVkNmc?oc=5",
-          "source": "Canadian Obituaries",
-          "published": "2026-12-15T03:40:29Z"
+          "title": "Fentanyl variety is more commonly detected in B.C. overdose deaths, coroner says",
+          "title_ko": "펜타닐 품종은 브리티시 컬럼비아의 과다복용 사망에서 더 흔히 발견된다고 검시관은 밝혔습니다.",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVcwU3g4VWg3OXZuUEVoUjBzaFBfOUl1YU02UXMzbVNlMmI3ODdZSXI1QWdLWlA4T2xtZjJFUXV5OFdiVEFRcWpnakQxbXhPem9zVWRFOURsUTBncU8zc3FFN1U5YndGVEdFaWkyTWtJWWlRU2ItalNqdC1tT1NMbG5JY21JYkRjdTlMQnA5V3FKbEtVaGwtdlo4aFk0YVlTeWJjZTVBNlNpMXhCWHdyWmx5TUs3N240dGx0V2ROMk5EZnJ2MXc?oc=5",
+          "source": "Times Colonist",
+          "published": "2026-12-15T19:49:32Z"
         },
         {
-          "title": "BC Ferries 4 pm sailing from Victoria to Vancouver on hold for police incident",
-          "title_ko": "BC페리 오후 4시 빅토리아발 밴쿠버행 항해, 경찰 사건으로 보류",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeVFTSmtQVEhRVld2SVVLTk1GTFQxaDFVTF9LOTRIWFprZTBDcTQ3bVRzajQtM2syc2ZROTlUUUk4TGlKcHNBMzlfVmdQbUZUZDZpb3liS3FSNHJ2azRJSGMtSG10LUpIV2VCMzZyZHAwdlYyYzFLRW1sdTFfY1Vxal9DTzBHbGhqU3NTY0RkZk9aR0ZvckszTTVkLU1KVE1fUXp1NVdNbklmM3RtcWc?oc=5",
-          "source": "islandsocialtrends.ca",
-          "published": "2026-12-13T23:39:23Z"
+          "title": "Second quake, magnitude 4.3, strikes in waters off B.C.’s coast within days",
+          "title_ko": "규모 4.3의 두 번째 지진이 며칠 내에 브리티시컬럼비아 해안에서 발생했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjVmZm94STRKU0E3NWdtMUFEcjJiMGxMalNvWG9IcmNmQjNNaEoxc1k2ZW1wNEhHVVQ4WF8teW43SVVvcHNwTjFxWXo2NFh0bVdsSVJtV0hhZ1c2M3pGNk1MNGh5VkIxU0hYNmtvRmIzNkZBblZkTWRDakg2WEZ1WGpNQUR3UmhwUDdxclVDS2VBcGNfRHVTNF94UGNhQnpuVEtn?oc=5",
+          "source": "CHEK News",
+          "published": "2026-12-15T16:54:32Z"
         }
       ]
     },
     "vancouver": {
       "label": "Vancouver",
       "articles": [
-        {
-          "title": "Fire, explosion reported atop condo building in Vancouver's Yaletown neighbourhood",
-          "title_ko": "밴쿠버 예일타운 인근 콘도 건물에서 화재 및 폭발이 보고됐다.",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdkdBXzktRVRCckR5eDFSTGlqR3J3X2dMTDFfazVhMjZTTVRRenRwcGxuMlltNERSV3AtcjR3Z2xjZ3R5eVlTdTZTOC1MNE11ZFAxcVVjNWROV1NPb3U0Wjl4VXhHTmFkNW9IZm55a090Yi1FQ0oyWHlwNHFRbGFqT2RjMEZvWGNH?oc=5",
-          "source": "CBC",
-          "published": "2026-12-12T03:38:53Z"
-        },
         {
           "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
           "title_ko": "밴쿠버에서 오전 9시가 처음으로 새벽을 맞이함에 따라 뉴 브리티시 컬럼비아 시간대가 우려를 불러일으킵니다.",
@@ -71,11 +64,18 @@
           "published": "2026-12-15T10:38:09Z"
         },
         {
-          "title": "Tickets on sale Monday for MLS Cup at BC Place",
-          "title_ko": "월요일 BC 플레이스에서 MLS 컵 티켓 판매",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUUzcXBsUngyc19sSEoza2U5YmpYbVlaU3pXSkxhUUYxeXFNdDRfYmtFTDl2LU1aNEVXMW05YTV1LUItSXlLMGpZVXhWRnplOTFnX0NuMWc3aExRbVF3VVM2TFYxc2ZyQ2VRS3JLdjV6ckdhTzc2OUFMZUJJNmZvNGszT0YyUQ?oc=5",
-          "source": "www.whitecapsfc.com",
-          "published": "2026-12-13T04:20:46Z"
+          "title": "Second quake, magnitude 4.3, strikes in waters off B.C.'s coast within days",
+          "title_ko": "규모 4.3의 두 번째 지진이 며칠 안에 브리티시컬럼비아 해안에서 발생했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJCLWwtTUI0ZU1WazQxVHBjYy1WTDVPOC1kdG1nNGM0RjhaM1FDRDdvX056SlZTLTFiNjROMmZqQUNTMTlyWVJyemVINW92bUNGbmdGTkN0MWhiTjE3Ylhab3FzU0c0OWN4MkFJdkJJN2tlVlgyR3QzOGd6T0czeERQU2dTQ0V5Ukp2OF9scEVmM1Bxd0FkYXQyQWxHb05XVXYwS3hYTUg0Yk5YR1pYZQ?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-15T17:11:35Z"
+        },
+        {
+          "title": "Could Vancouver lose the Whitecaps? Stadium uncertainty raises concerns",
+          "title_ko": "밴쿠버가 Whitecaps를 잃을 수도 있습니까? 경기장 불확실성이 우려를 낳는다",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkFJNWU0Nm5zVXphRG1fSDZiTWVQY21hQ3BDZ0lvZXlzNkRLVG5ReWlkbEhqekVjSEQ1UmFTcEVXRmtyb3otWVgxRVJMS0dYb1NRRjAxbFBGSktpTmlHV0pvTkxVcW02LXlJTTV4eEROVDVrTTRqWjZkaTFMTWcyZGo2ZmNPUHBjOFBqTnpsZm4?oc=5",
+          "source": "Global News",
+          "published": "2026-12-15T01:12:35Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Ottawa's Trump Avenue poised to be renamed Brooklyn Avenue",
-          "title_ko": "오타와 트럼프 애비뉴, 브루클린 애비뉴로 이름 변경 예정",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkFXa3dkYzU3dUx5NFExQWxWMDBFN2hKY2x5RWFyTlE5UmotZHlSRHpqWUttXzU4ZldwZExCeGtaN1BrQjZscHhGVVFWVFhlSHl4R3IycjRrNkRBMGpjSXBCNEUwMi1FMlBzVDlVdWc1RVk5R0ZNYmZmcW9fbFQ0T1I4dFN3WmRKNHow?oc=5",
+          "title": "Protesters say Martensville High School protected alleged suspect over victims of fake AI nudes",
+          "title_ko": "시위대, Martensville 고등학교가 가짜 AI 누드 피해자 용의자를 보호했다고 주장",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc1RmaEtyV2FxT01jeVVYaTlONkJ3cllBNnRjX09IYzFRUkhKRzhIdW1GandTS1pyMFRDMU9WM1pael9ra0xsNHMyVlhjNjJicEhpdnpvdEJ3QzVkOGR5cFo3OWJPTldGSjk1am9YdURYVk43TzhrZHpfUDUxR05lMnBMMG1lbmlOajhaTUN2bTgyRjA?oc=5",
           "source": "CBC",
-          "published": "2026-12-14T22:35:36Z"
+          "published": "2026-12-15T22:17:43Z"
         },
         {
-          "title": "B.C. premier admits he’s no fan of dark mornings after time change",
-          "title_ko": "브리티시 컬럼비아 총리는 시간이 변한 후 어두운 아침을 좋아하지 않는다고 인정했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVIzajNSUEh4YjJZY2ZLOHdWc3RaWXBEUkJlYmpRbEVVYWFJeF9lT3BSazEzLUtGZ2lNOGJBdXZDTHZBQm5PaTVPRWdFWVlyc015WWxTeHJhNGJPc09WZkcwZXJxQWhYNUxBSU8taE5VTEJSaWJnODdITEwyVWlNQVVyZmlUOVNUZ01tV0xsS2w?oc=5",
+          "title": "Keep cash on hand, government urges, as Canada’s cyber spy agency predicts rash of attacks",
+          "title_ko": "캐나다 사이버 스파이 기관이 공격의 발진을 예측함에 따라 정부는 현금을 확보할 것을 ​​촉구합니다.",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb3lXbkFrNXR5b2ktUlhyZFhfVlRwUVFMeTJqU1lvUldqV1pYSmtGNUMxRF95VzhUZ1htSWpUWXBOZUlNNEMtZzRZa0N4dmZ2WjhsS0owVGUxXzJVWkN6d19PbmJ4RklkVzdPUXFsWnNNX2FwOHBadUs1dmE0LW1KYVN3MGREWmlhLXZJeFQzbExLOTVSLU9EVno2YVBTeDdENFhOVk9Oc1lYRjhjVUFuRmstQWNEZmV5RGI2eF9hQ3loTDF0SU1VTHdSd0lmeDFGejNFTkw3bXVQcW9ORFU3N3l5SHZNbjdMdjF4MXhxR3ZtLTg1OVhBUG5JZnFoY3U2bWlvcVU0UFJnTWM?oc=5",
+          "source": "Toronto Star",
+          "published": "2026-12-15T22:00:00Z"
+        },
+        {
+          "title": "2 air traffic controllers fired after deadly Air Canada crash at LaGuardia",
+          "title_ko": "라구아디아에서 에어캐나다 추락사고로 항공관제사 2명 해고",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0tVRC1veHRDUmo3Mm9CeHVoRFBUSXM3VEVRWGxGVlNBUG5JejRwLS04OVQtczRfRElxZEpacGczT25Rd2NvVkRGb2t6Z2ZNMlZpQnQxd1NncklYU0YzTjBiai1UMTVwWXVVa1pFSUVQS01hYl9BZ3IyRXkxNWJPcG10VmdQMmpS?oc=5",
           "source": "Global News",
-          "published": "2026-12-14T19:42:26Z"
-        },
-        {
-          "title": "Looking back at former PM Paul Martin and U2 frontman Bono’s friendship",
-          "title_ko": "폴 마틴 전 총리와 U2 프론트맨 보노의 우정을 돌아보며",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc08zTURxV0FJZ2ZsR1ljbzJMWUhGbjVIZnRhOGxqOExsUU5GbXEtcEluQlNKYXpTVk4tS1VIbGRrcUwzQklGMmk5bXg5a2dQVmw5YkdXczNrNjVrN0FTQmhTZE1zd1lVNUlWb0dRazNWQjhlZVdzRFFIeC01U3Z5alpST1VuR2U5VjVfLTRiOTgydmtQeFRzUk9PQTlrX3RVaUVfd0l1amxJLV84c25vMQ?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-14T20:39:52Z"
+          "published": "2026-12-16T01:36:45Z"
         }
       ]
     }
