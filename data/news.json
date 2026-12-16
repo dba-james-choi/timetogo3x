@@ -1,16 +1,9 @@
 {
-  "updated_at": "2026-12-16T06:50:50Z",
+  "updated_at": "2026-12-16T21:30:19Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
-        {
-          "title": "Mobile cancer screening coming to more rural communities across B.C.",
-          "title_ko": "브리티시 컬럼비아 전역의 더 많은 농촌 지역 사회에 모바일 암 검진 제공",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkFoSndOTGtkeFo2aXNfQkVJZmwxbnlGaVRQTVB1U3BTdkQwZlFmTVZVT1ZvcHloVGZ2SGRKTGpXUk9SWFhPTWZBUWFGR2dUTXRWQ1FCXzI1XzdYY3M1aGpzRkNpbXNRM1VWY2RCMUZrdl9OVk5GYXctbDYzXzV2UU1uQW1kRnlWTzdFQzZXLVRwSlZCMENndDB1dmszUkxBSkE?oc=5",
-          "source": "Saanich News",
-          "published": "2026-12-15T17:01:21Z"
-        },
         {
           "title": "Saanich Predators - Schedule",
           "title_ko": "Saanich Predators - 일정",
@@ -19,11 +12,18 @@
           "published": "2026-12-12T02:25:59Z"
         },
         {
-          "title": "Yacht clubs dive into fun rivalry to raise funds for the Saanich Peninsula Lions Food Bank",
-          "title_ko": "요트 클럽은 Saanich 반도 라이온스 푸드 뱅크를 위한 기금 마련을 위해 재미있는 경쟁에 뛰어들었습니다.",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFF4YnRNbktyU19Ld3FEQURuaU5RcENIb3UwdGMyOGU5VGlZNk1BUGVSU1V0WTdMMmp6UkhfbGR6c0hwdUdxSUdQcDAzcGpuZUh1QS1qZE9lMlJEX29QNVJQOVZFOTBTX0JwSkJRTUxsbmxnelJDeTNfMVd2Znl2Y05hOVVwVjlBYlBqSk4yMXZuUHF1NDRlZkNBVER3U18waklzLWN1anc5VVZqbnBnMTJTZS1hWVczSzVUWUdXTzhicVZQVG1JdGJ6cnU3c2c?oc=5",
-          "source": "Peninsula News Review",
-          "published": "2026-12-15T12:45:42Z"
+          "title": "141-year-old church on Vancouver Island burns down",
+          "title_ko": "밴쿠버 섬의 141년 된 교회가 불에 탔습니다.",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
+          "source": "CBC",
+          "published": "2026-12-10T01:26:23Z"
+        },
+        {
+          "title": "Mobile cancer screening coming to more rural communities across B.C.",
+          "title_ko": "브리티시 컬럼비아 전역의 더 많은 농촌 지역 사회에 모바일 암 검진 제공",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkFoSndOTGtkeFo2aXNfQkVJZmwxbnlGaVRQTVB1U3BTdkQwZlFmTVZVT1ZvcHloVGZ2SGRKTGpXUk9SWFhPTWZBUWFGR2dUTXRWQ1FCXzI1XzdYY3M1aGpzRkNpbXNRM1VWY2RCMUZrdl9OVk5GYXctbDYzXzV2UU1uQW1kRnlWTzdFQzZXLVRwSlZCMENndDB1dmszUkxBSkE?oc=5",
+          "source": "Saanich News",
+          "published": "2026-12-15T17:01:21Z"
         }
       ]
     },
@@ -31,25 +31,25 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "School board defies B.C. government, votes to keep SOGI resources",
-          "title_ko": "교육청은 브리티시 컬럼비아 정부를 무시하고 SOGI 자원을 유지하기로 투표했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMU50Ykd2R3FHYmt1OElvbUFhVy1YLTFacHVKRkFlSG5iOFh1MGJXU1N3WmRTV2laaFBWRGlucjhTQWlDZzktQmNFWnRVbUw3M2pMalNyQ3B1UWtJQzFzeUNCaDg0NG5PckpSeVlidHNUN3dvVmpoVDM5MjQ0TmV5Sjg3cERpUEY0bjdjWjcxR3lwQkVxMmdDQ2lzYk5oWHF5ME5LMDFqZC12QlRKMU9RUnJWM2FDRjdDQVppc3dR?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-15T21:19:04Z"
+          "title": "Designated winter tire and chain routes - Province of British Columbia",
+          "title_ko": "지정된 겨울용 타이어 및 체인 노선 - 브리티시 컬럼비아 주",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYTVUUVlnYllyTDdRY0ZjZUdHZXYtcHJrRS1lYnBaUzdLaVZrS0ZMTEQ0eXNKNHpXei0tY3cwWGtiOEh6V3hWX2dsUVYxZXpPUmwwMmp4NjFQcUpuNzM4U0Jmbkk4cXJXZmRLcW9oaVNZY1pwd2x1N1pqUFJhWEU5SmFtTENFVzdqdU5jcDA2cml0dkFKVEFuNW1KdllyOTFZRk94MjRybkhDRGpKOE1yUUdrQkRZazhDUVptWjJMN2MzQ2dscjBHU19TSy1mb1d6dlFIZ2JRckoxUlJWS1BqUQ?oc=5",
+          "source": "Government of British Columbia",
+          "published": "2026-12-14T08:00:00Z"
         },
         {
-          "title": "Fentanyl variety is more commonly detected in B.C. overdose deaths, coroner says",
-          "title_ko": "펜타닐 품종은 브리티시 컬럼비아의 과다복용 사망에서 더 흔히 발견된다고 검시관은 밝혔습니다.",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVcwU3g4VWg3OXZuUEVoUjBzaFBfOUl1YU02UXMzbVNlMmI3ODdZSXI1QWdLWlA4T2xtZjJFUXV5OFdiVEFRcWpnakQxbXhPem9zVWRFOURsUTBncU8zc3FFN1U5YndGVEdFaWkyTWtJWWlRU2ItalNqdC1tT1NMbG5JY21JYkRjdTlMQnA5V3FKbEtVaGwtdlo4aFk0YVlTeWJjZTVBNlNpMXhCWHdyWmx5TUs3N240dGx0V2ROMk5EZnJ2MXc?oc=5",
-          "source": "Times Colonist",
-          "published": "2026-12-15T19:49:32Z"
+          "title": "Victoria, BC Current Weather",
+          "title_ko": "빅토리아, BC 현재 날씨",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmRmVm5GbjJ4bE5UbHZIb3lsV0lZc2JLRHd6cVJia0s0QWRzeUZMeDlrVnRwcG1HY2N3a3J3d2huUkNsUWhOM3E4NU5abkZ4MFhIakp1bkZURXEzVm9ZM0dwQmU1RFRlRlRvbHR5cG0wYy1QQWJjbnZaYU5KV0tCSk5SUjU?oc=5",
+          "source": "The Weather Network",
+          "published": "2026-12-14T08:00:00Z"
         },
         {
-          "title": "Second quake, magnitude 4.3, strikes in waters off B.C.’s coast within days",
-          "title_ko": "규모 4.3의 두 번째 지진이 며칠 내에 브리티시컬럼비아 해안에서 발생했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjVmZm94STRKU0E3NWdtMUFEcjJiMGxMalNvWG9IcmNmQjNNaEoxc1k2ZW1wNEhHVVQ4WF8teW43SVVvcHNwTjFxWXo2NFh0bVdsSVJtV0hhZ1c2M3pGNk1MNGh5VkIxU0hYNmtvRmIzNkZBblZkTWRDakg2WEZ1WGpNQUR3UmhwUDdxclVDS2VBcGNfRHVTNF94UGNhQnpuVEtn?oc=5",
-          "source": "CHEK News",
-          "published": "2026-12-15T16:54:32Z"
+          "title": "Jack Wong",
+          "title_ko": "잭 웡",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmltTFhTWklZR19MRHRwR0tyMGQzQWVFaUdFWXlCcWpIYkNXSGpZOWdZclQ4NG93b2NlUzItUE9iRmhOcGhlblFPd0I0emVJUWZSZFYtbUtibGY4dkM2RWhuSQ?oc=5",
+          "source": "McCall Gardens Funeral and Cremation Service",
+          "published": "2026-11-30T08:00:00Z"
         }
       ]
     },
@@ -58,24 +58,24 @@
       "articles": [
         {
           "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
-          "title_ko": "뉴 브리티시 컬럼비아 시간대는 밴쿠버가 오전 9시 새벽을 경험함에 따라 우려를 불러일으킵니다.",
+          "title_ko": "밴쿠버에서 오전 9시가 처음으로 새벽을 맞이함에 따라 뉴 브리티시 컬럼비아 시간대가 우려를 불러일으킵니다.",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXpOOGJIbzVlMGhEQmdpbkp1UWtxRDN2c09nak1ycmpha2NXVW1vZHk4NHJ5c1BSWVZjLWI1eWhCZF9HM3JFSm5rWUJOckpHRkJEajV6eUo5TWp4blNtQVZvZzhXU2JTR21TMjhXVU9zNklNd2hLcEtOaEdKZFc3RUpRdjVDaVRkZlNRUE9KODlVRlZLMHcwaFdudFB6TTJtOUc1cHJpb04ySzFUZE9ic09FeHdfQQ?oc=5",
           "source": "CTV News",
           "published": "2026-12-15T10:38:09Z"
         },
         {
-          "title": "Second quake, magnitude 4.3, strikes in waters off B.C.'s coast within days",
-          "title_ko": "규모 4.3의 두 번째 지진이 며칠 안에 브리티시컬럼비아 해안에서 발생했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJCLWwtTUI0ZU1WazQxVHBjYy1WTDVPOC1kdG1nNGM0RjhaM1FDRDdvX056SlZTLTFiNjROMmZqQUNTMTlyWVJyemVINW92bUNGbmdGTkN0MWhiTjE3Ylhab3FzU0c0OWN4MkFJdkJJN2tlVlgyR3QzOGd6T0czeERQU2dTQ0V5Ukp2OF9scEVmM1Bxd0FkYXQyQWxHb05XVXYwS3hYTUg0Yk5YR1pYZQ?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-15T17:11:35Z"
+          "title": "Woman killed in Vancouver crash was passenger, not pedestrian, IIO says",
+          "title_ko": "밴쿠버 충돌 사고로 사망한 여성은 보행자가 아닌 승객이었다고 IIO가 밝혔습니다.",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWdGOHlVUW5tWTF3aUhMWDhET0plbG1INTVCMXBnX0QwSTdpcm14MmVLRThidVNLNjlEZkh1aWU0NUI4NWdIUTlCVFlZdUNyeXlpeFhieWtiVWpRYWFFUVZGV2JGelhzT2psa19TaUtmYnQxblB4WURLLTl2cUdjT0tVNXJoYmZoWTlzQ1pYOGliNnBvcnJpZkc3ZkZtc2JDWDFqcHE2cVd4YXVuMXo4b0VvZ2hoc2hYcWNn?oc=5",
+          "source": "CityNews Vancouver",
+          "published": "2026-12-16T20:36:45Z"
         },
         {
-          "title": "Could Vancouver lose the Whitecaps? Stadium uncertainty raises concerns",
-          "title_ko": "밴쿠버가 Whitecaps를 잃을 수도 있습니까? 경기장 불확실성이 우려를 낳는다",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTkFJNWU0Nm5zVXphRG1fSDZiTWVQY21hQ3BDZ0lvZXlzNkRLVG5ReWlkbEhqekVjSEQ1UmFTcEVXRmtyb3otWVgxRVJMS0dYb1NRRjAxbFBGSktpTmlHV0pvTkxVcW02LXlJTTV4eEROVDVrTTRqWjZkaTFMTWcyZGo2ZmNPUHBjOFBqTnpsZm4?oc=5",
-          "source": "Global News",
-          "published": "2026-12-15T01:12:35Z"
+          "title": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations",
+          "title_ko": "밴쿠버 에스코트가 NHL 선수를 강탈한 혐의로 기소되었습니다. 법원 문서에는 유사한 주장이 길게 이어져 있음을 보여줍니다.",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRF90YUxha25fRFpXZW9RTmk1Zkh3V0M0Q1ljNU9HYlNmQXpyd3d1WVdzZHFKLTZLa0Jhdm1CV1ZSY2k3Wlc4aVVTY0tSaFdnSWpVSVNZQlNYc0hWV0xFVVdxaGxKc0g5UnNqWGUwSTh0Vk5ZVVVwdkJ5Y2VhYVZjeF9XZkVwNVlrTFpIMHc0cVNjM2c?oc=5",
+          "source": "CBC",
+          "published": "2026-12-16T11:03:10Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "‘These girls do not deserve this’: Students protest alleged AI-generated nude images",
-          "title_ko": "'이 소녀들은 이럴 자격이 없습니다': 학생들은 AI가 생성한 누드 이미지 주장에 항의합니다.",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcWhPX1dGYUtwQXgyOGJqNndCWDFCVld4b0lHWWQxSnlneGV4ekwwbDd4eUY5Qy1Fb1pWMEVvWkVNSnJnUllVOE13aGpqNWVFc1lwUVRyREhTd1pFNjd1NWxsdV83MXdwVmItZ05jUjFQWEZycUZDRWN1NUN4NElqWGFLQ0hybXA0S0ZaWWs5eERackFFb1pGTUEtelVldVpxRU0yMVBDMEt3cWE1aF8zMU40a2VsM2ExTDA5Tw?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-16T02:54:00Z"
-        },
-        {
-          "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
-          "title_ko": "연방 정부는 강력한 비밀번호, 오프라인 백업, 보유 현금을 통해 주요 사이버 공격에 대비한다고 밝혔습니다.",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50VlBQSzhKc05Yd2YxU2YtSnZ3cUhPTDNPZkxMTWlLVV9ubWNGeTB1SlZTUUQtUnphTlNwdUo0LVJEWHpYQkc4S3doXzlIU1BiVXNYZUx3QTNVWThPNTU5UFVYVzFfNzl2ZERQM2IyVngzR290akdZM2MtTQ?oc=5",
+          "title": "Research finds 1000s of burials in Winnipeg's Lemay Forest, pedophile chaplain worked at orphanage",
+          "title_ko": "연구에 따르면 위니펙의 르메이 숲(Lemay Forest)에서 수천 개의 매장지가 발견되었으며, 소아성애자 목사는 고아원에서 일했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmNaSXpVdVVIUV9pRXRWU0FuUzhZd0ktdm5LRy1DeEdKT0lGY3AwOFNGd2dfQ25GSVRPaVhJek8xTi11Q2RqOXVna2dTVHdycGdUZ0U3M0N6dVpnWjVsN2RWY01iS2dHUmRZczYtODdoT2pwcC1iVGpaR0JuUk9NeUY3NFdQbUNlcklWTThoQlJINV9EakZ0Zy1WRC12OVpyVkE?oc=5",
           "source": "CBC",
-          "published": "2026-12-16T01:52:26Z"
+          "published": "2026-12-16T20:10:53Z"
         },
         {
-          "title": "2 air traffic controllers fired after deadly Air Canada crash at LaGuardia",
-          "title_ko": "라구아디아에서 에어캐나다 추락사고로 항공관제사 2명 해고",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0tVRC1veHRDUmo3Mm9CeHVoRFBUSXM3VEVRWGxGVlNBUG5JejRwLS04OVQtczRfRElxZEpacGczT25Rd2NvVkRGb2t6Z2ZNMlZpQnQxd1NncklYU0YzTjBiai1UMTVwWXVVa1pFSUVQS01hYl9BZ3IyRXkxNWJPcG10VmdQMmpS?oc=5",
+          "title": "Carfentanil produced in Griffintown condo was sold around the world on dark web: RCMP",
+          "title_ko": "그리핀타운 콘도에서 생산된 카펜타닐은 다크웹(RCMP)을 통해 전 세계에 판매됐다.",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWJlMERkRnhXNHBtbmVWekRfdnZVUl9HeUxISWVINHVhT3FEWWVvS0dfX29PS2tXMXFzU0RySGIxMmFUNlFFLUxCVzVENVRndjJ5cTgwNW9ucVk1Ni1aVU5HTGdraW5mTVQ1LVFrd1JVb0VFVnhsUUE5cEhSWmhkSGJaaE1ORGlwbnVfQm1kOVduS1NVV0duVEE2UkJVRzZsU3c3VGJ6UlMyUkMwbkh6WjBYMXhxNnRWMW15VDgzb04xMWc?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-16T16:30:00Z"
+        },
+        {
+          "title": "Doctor proposed mushrooms to Tumbler Ridge shooter, mom said. Advocates are skeptical",
+          "title_ko": "의사는 Tumbler Ridge 총격범에게 버섯을 제안했다고 엄마가 말했습니다. 옹호론자들은 회의적이다",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5M3YzS0lkMkhST3M5YlRMbEFraE9VREQtZjZ6RTJLSm5vZlZtYlU3MUFqUERHTjJJWnVFSUhuRzR4XzVwazlNNnJrWW03WXJZdFhBam15R1kwU2RwOXpuR213aDR1Rmo4cjNfOXczaENrRDlH?oc=5",
           "source": "Global News",
-          "published": "2026-12-16T01:36:45Z"
+          "published": "2026-12-16T13:24:33Z"
         }
       ]
     }
