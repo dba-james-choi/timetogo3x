@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-16T21:58:15Z",
+  "updated_at": "2026-12-17T18:12:27Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
+        {
+          "title": "B.C. cancelling Massey Tunnel project, switching to bridge",
+          "title_ko": "브리티시 컬럼비아, Massey Tunnel 프로젝트 취소, 교량으로 전환",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWVvYU82ZEwzX0JtR1l2YjlFUk5QX2VKNTN2bkZSZUctMV9rOXdXTGpMZGRQWGRJYVFDWno2blZ3MHhxT2xfQWszMm82M3F3REthdUx1OTNnWkRvMlQyOWxEQTg4S08zQi0zWFlwWF8tSU1fQUw4akRpY2RFemdWaGg4TGhxaTdtMGNPYzRSZUpHLXNLdjFF?oc=5",
+          "source": "Saanich News",
+          "published": "2026-12-17T17:16:44Z"
+        },
+        {
+          "title": "Missing 91-year-old man last seen in Gordon Head area: Saanich police",
+          "title_ko": "고든 헤드 지역에서 마지막으로 목격된 91세 남성 실종: 사니치 경찰",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFc2V0pkSllhTVhvLVRPal8zT1VtS3k2Um54N2hHUjdvaUYzVTVVS0lmNTA0TzRyWmJIYkg0WEFHQmRQMnk2ZWZPbzRZYWY0b1hKYWZQTWtIQlRjWWNQTVBoRXNVWE1mUXlSSW9Yc2JNeXBsZnNWOE1aRzY5RlAyTGtQSERCZUdON3ZYRWh5dDFPVUZPSFh1YUpySXZfUkNKcEEyWUFPVW8yZzJfRnJibFlB?oc=5",
+          "source": "Peninsula News Review",
+          "published": "2026-12-17T14:41:12Z"
+        },
         {
           "title": "Saanich Predators - Schedule",
           "title_ko": "Saanich Predators - 일정",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ba3JNeFE0WkdMWlVGM0IxUjRZMDNfRmRsWnJrVEtZYjliVGxGTkJBMVZBZEZCVWZxSmRTRkI3elBPVWpIWHhQc1A4Mk9iMzRnX2VnVU5fcy1KMVhBWTZ3LVFhR19sS084eERlTURISWVlUlJG?oc=5",
           "source": "FloHockey",
           "published": "2026-12-12T02:25:59Z"
-        },
-        {
-          "title": "Mobile cancer screening coming to more rural communities across B.C.",
-          "title_ko": "브리티시 컬럼비아 전역의 더 많은 농촌 지역 사회에 모바일 암 검진 제공",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkFoSndOTGtkeFo2aXNfQkVJZmwxbnlGaVRQTVB1U3BTdkQwZlFmTVZVT1ZvcHloVGZ2SGRKTGpXUk9SWFhPTWZBUWFGR2dUTXRWQ1FCXzI1XzdYY3M1aGpzRkNpbXNRM1VWY2RCMUZrdl9OVk5GYXctbDYzXzV2UU1uQW1kRnlWTzdFQzZXLVRwSlZCMENndDB1dmszUkxBSkE?oc=5",
-          "source": "Saanich News",
-          "published": "2026-12-15T17:01:21Z"
-        },
-        {
-          "title": "‘Devastating’: One of the oldest churches in B.C. has burned down",
-          "title_ko": "'파괴적': 브리티시 컬럼비아에서 가장 오래된 교회 중 하나가 불에 탔습니다.",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4ZnZtZUotWGNINGRpcUphUEwweEJMX0Jvd0pvQVhpbHdYQnMtYjAtSklidFVtdFRYYVI5aWxwVDE0bTk1WnZCaFNMcU9ObF9LSFpjRHNjNW9wOTR5ei1oTGJKTW9SS0dpOVp3UXpwS3ZHLVk?oc=5",
-          "source": "Daily Hive",
-          "published": "2026-12-10T21:32:00Z"
         }
       ]
     },
@@ -31,38 +31,31 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "B.C. premier says ‘we’ll change the legislation’ after Victoria school board backs SOGI",
-          "title_ko": "브리티시 컬럼비아 총리는 빅토리아 교육청이 SOGI를 지지한 후 '법안을 변경할 것'이라고 말했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0NTNTNNbDBWNWdJd0psb3NTWE5qZzh0dDF2X251N084OEZnRDFndWNZUDMzbjVFbko4Q1FSSlpTWFdpeDA4WEI0VHpIVm8tMlF1Skhib09sQ003aE1xQkNqWnFmbTBNcEtaVldPZEhieHkxZTVJZmlFLTRXRVJmdW9MVVVHRk01dU1IVThxLUJGN1Y1ck1pdWZjeXdZOURaMFhaNDliUUxXM0hXT3lwLVg5MjdoczNVTEFz?oc=5",
-          "source": "Chilliwack Progress",
-          "published": "2026-12-16T21:39:38Z"
+          "title": "Victoria School Board defies B.C. government over SOGI resources",
+          "title_ko": "빅토리아 교육청, SOGI 자원에 대해 브리티시 컬럼비아 정부에 항의하다",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzc0SHk0bmJPdmxZQlg5RkdCZlRGV2tzekIzaHJkd2ZlQ05KVWFCX25Fd2N1ZU9YaE1QQmdQYjR5TlRZTk1RcF93aUo3c05PTmR6am1NY3g0X0kxeVpqZ1MwejRTS2xnTEJnNEtEZ1U1Z0ZxRUI0UENuX05Fbi0zZFNoTF9XMUYzZ2JRS2ROMzFSd1FhSmpwbGhB?oc=5",
+          "source": "Global News",
+          "published": "2026-12-16T23:56:38Z"
         },
         {
-          "title": "Designated winter tire and chain routes - Province of British Columbia",
-          "title_ko": "지정된 겨울용 타이어 및 체인 노선 - 브리티시 컬럼비아 주",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYTVUUVlnYllyTDdRY0ZjZUdHZXYtcHJrRS1lYnBaUzdLaVZrS0ZMTEQ0eXNKNHpXei0tY3cwWGtiOEh6V3hWX2dsUVYxZXpPUmwwMmp4NjFQcUpuNzM4U0Jmbkk4cXJXZmRLcW9oaVNZY1pwd2x1N1pqUFJhWEU5SmFtTENFVzdqdU5jcDA2cml0dkFKVEFuNW1KdllyOTFZRk94MjRybkhDRGpKOE1yUUdrQkRZazhDUVptWjJMN2MzQ2dscjBHU19TSy1mb1d6dlFIZ2JRckoxUlJWS1BqUQ?oc=5",
-          "source": "Government of British Columbia",
-          "published": "2026-12-14T08:00:00Z"
+          "title": "Birders Are Flocking to See Victoria’s Big-Billed ‘Climate Refugees’",
+          "title_ko": "조류 관찰자들은 빅토리아주의 '기후 난민'을 보기 위해 모여들고 있습니다.",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXpJZUZSM1FmRTlNVnFJYjNRNzBzX3RQVlVyT0xYYzlKb2YzTkFlMkRaaFBXT2FHWTJyN0pIMklVTWNEZE15UDdKUWE4Ql9GaXN0S3MyQ3kxVGdfVnVMRDVoTUg4MkVRaUhTeG9HZm90V1BpaU5pNjFMMzRGaEtzZk93RFhPREtOcFFPV2N4QnNTZWVPRUFpSTd2Q3NHTHM?oc=5",
+          "source": "The Tyee",
+          "published": "2026-12-17T13:49:46Z"
         },
         {
-          "title": "Victoria, BC Current Weather",
-          "title_ko": "빅토리아, BC 현재 날씨",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmRmVm5GbjJ4bE5UbHZIb3lsV0lZc2JLRHd6cVJia0s0QWRzeUZMeDlrVnRwcG1HY2N3a3J3d2huUkNsUWhOM3E4NU5abkZ4MFhIakp1bkZURXEzVm9ZM0dwQmU1RFRlRlRvbHR5cG0wYy1QQWJjbnZaYU5KV0tCSk5SUjU?oc=5",
-          "source": "The Weather Network",
-          "published": "2026-12-14T08:00:00Z"
+          "title": "B.C. premier doesn't like dark mornings, but is waiting for 'the science'",
+          "title_ko": "브리티시 컬럼비아 총리는 어두운 아침을 좋아하지 않지만 '과학'을 기다리고 있습니다",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTkNNVlJNLVpEZmtiaDhBTURoLW8yb2VTSklFRlFQQlpMMDluZm9TWjZPY1JqU3pVSTZTWUNHaXhjdjBZenkxR3dLT0tDQXB3QWUyMU45ZnB5LWNXbjg3cUFwTUdXSGxuOXJZdGZtLVppekQyeVhDVEdpSmROc21qVl83RzZXZWlRTGVoaE0wMjUyVlUwbGdFQ3IzU0tzWHBWMWduaUZ3NlVpelNnZE1oMjZnY3ZsSWk2?oc=5",
+          "source": "Times Colonist",
+          "published": "2026-12-17T12:00:00Z"
         }
       ]
     },
     "vancouver": {
       "label": "Vancouver",
       "articles": [
-        {
-          "title": "New B.C. time zone brings concerns as Vancouver experiences first 9 a.m. dawn",
-          "title_ko": "뉴 브리티시 컬럼비아 시간대는 밴쿠버가 오전 9시 새벽을 경험함에 따라 우려를 불러일으킵니다.",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORXpOOGJIbzVlMGhEQmdpbkp1UWtxRDN2c09nak1ycmpha2NXVW1vZHk4NHJ5c1BSWVZjLWI1eWhCZF9HM3JFSm5rWUJOckpHRkJEajV6eUo5TWp4blNtQVZvZzhXU2JTR21TMjhXVU9zNklNd2hLcEtOaEdKZFc3RUpRdjVDaVRkZlNRUE9KODlVRlZLMHcwaFdudFB6TTJtOUc1cHJpb04ySzFUZE9ic09FeHdfQQ?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-15T10:38:09Z"
-        },
         {
           "title": "Woman killed in Vancouver crash was passenger, not pedestrian, IIO says",
           "title_ko": "밴쿠버 충돌 사고로 사망한 여성은 보행자가 아닌 승객이었다고 IIO가 밝혔습니다.",
@@ -71,11 +64,18 @@
           "published": "2026-12-16T20:36:45Z"
         },
         {
-          "title": "B.C. Conservatives to let government lawyers argue Indigenous title is ‘extinguished’",
-          "title_ko": "브리티시 컬럼비아 보수당, 정부 변호사가 원주민 소유권이 '소멸'되었다고 주장하도록 허용",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWHlKY0FhWDFyZ0JVSkdXR2JnSFBHanhUYzhkYWZaeFRMRjA5ZmJmbUg5dlI4REdlWlFzR3ZLSWNBUFRReklnZHVZd1B5dHg2emUzNWhLOGlRSHBVN2wteUdNVm4yYkhJZjdRQ0ZTTUJqSzBobEx2R0JEMGZ3SHYzVDEzWWY2UEJWZEZnaWdHdFhqdzFqeV9GWEg0cTRWVDZCLUlDOEVRemZnQURYSE5zR3VVTklWbkNuMzFDbTRvLXNLUQ?oc=5",
+          "title": "Here's how much it costs to rent a one-bedroom apartment in Vancouver this December",
+          "title_ko": "올 12월 밴쿠버에서 1베드룸 아파트를 임대하는 데 드는 비용은 다음과 같습니다.",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0VUbXVmUnNhSUxjRG5aVV9nSDhSNzJ1SFAwNkhGM0Zlc0tMR0VzLU1PTUppRThaaDlVWWppZjl4VXhYTWE5RGUxU1QwX2c4T25uTXpOQ0l4Z1Q2cmVRSk1qbUwyLWZyQzFIeDltYUdqMEpTQTA3VHJJSWZmdDJadjZMUWVHNU1WQkhWdVRSbXMzYVB4a2ZCUA?oc=5",
+          "source": "Vancouver Is Awesome",
+          "published": "2026-12-17T07:15:00Z"
+        },
+        {
+          "title": "B.C. developer sues presale buyers for not completing purchases on 16 units at Langley condo project",
+          "title_ko": "브리티시 컬럼비아 개발자는 Langley 콘도 프로젝트의 16개 유닛에 대한 구매를 완료하지 않은 이유로 사전 판매 구매자를 고소했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQzJWT2JOVWw4QVBkQ0xLOENpcnlFVHdwNF84akJfWTRyWXJzRi1VRWd3UGU3b280YVc2dWlKZzN2WWRLTDhXcWM4WXFQS3hORzFza1hwNUFKLVd0VW9ramJxMXBLQ1B4OXU5SkRmSGEwTXl1SmM3YU1qemtxYUpkY1hsTDI2QVN5X1NfVVMwZU4xUGJWREgxeWxqcnZNWWNBVl93MDd0aVNzRHVaajZJMF90eUpRTndXaEZndlBycw?oc=5",
           "source": "Vancouver Sun",
-          "published": "2026-12-16T00:01:51Z"
+          "published": "2026-12-17T13:00:00Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Research finds over 2,000 burials likely in Winnipeg's Lemay Forest; pedophile chaplain worked at orphanage",
-          "title_ko": "연구에 따르면 위니펙의 르메이 숲(Lemay Forest)에는 2,000개 이상의 매장지가 있을 가능성이 있습니다. 소아성애자 목사는 고아원에서 일했다",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmNaSXpVdVVIUV9pRXRWU0FuUzhZd0ktdm5LRy1DeEdKT0lGY3AwOFNGd2dfQ25GSVRPaVhJek8xTi11Q2RqOXVna2dTVHdycGdUZ0U3M0N6dVpnWjVsN2RWY01iS2dHUmRZczYtODdoT2pwcC1iVGpaR0JuUk9NeUY3NFdQbUNlcklWTThoQlJINV9EakZ0Zy1WRC12OVpyVkE?oc=5",
-          "source": "CBC",
-          "published": "2026-12-16T20:10:53Z"
-        },
-        {
-          "title": "Carfentanil produced in Griffintown condo was sold around the world on dark web: RCMP",
-          "title_ko": "그리핀타운 콘도에서 생산된 카펜타닐은 다크웹(RCMP)을 통해 전 세계에 판매됐다.",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWJlMERkRnhXNHBtbmVWekRfdnZVUl9HeUxISWVINHVhT3FEWWVvS0dfX29PS2tXMXFzU0RySGIxMmFUNlFFLUxCVzVENVRndjJ5cTgwNW9ucVk1Ni1aVU5HTGdraW5mTVQ1LVFrd1JVb0VFVnhsUUE5cEhSWmhkSGJaaE1ORGlwbnVfQm1kOVduS1NVV0duVEE2UkJVRzZsU3c3VGJ6UlMyUkMwbkh6WjBYMXhxNnRWMW15VDgzb04xMWc?oc=5",
+          "title": "Mother speaks out after pediatrician accused of sexual assault",
+          "title_ko": "성폭행 혐의로 기소된 소아과 의사에게 어머니가 말하다",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUliX290bGJlVWQxcm5TZlZfNEFsbEZfVGlxMUZ2TFhqZF9SZmE1elRmZ3Q2Wk5RejZKMHR5dHE0RUtiblJwYXdleTkyeFZSeVdaZ0owb2JzS0hYSUxVcnZIelRFUHhWWERuZFg2WE9mamF3ZV9IZWlqWDFyZFY3WEtEX0lSWXRRSEtpbmY0ZnhiZHNPeHBvampkR3dqZjhXMDBsaFV2OEJXT1dOS09LV1FuNA?oc=5",
           "source": "CTV News",
-          "published": "2026-12-16T16:30:00Z"
+          "published": "2026-12-17T11:36:55Z"
         },
         {
-          "title": "B.C. finance minister says it will take years to fix $14 billion deficit",
-          "title_ko": "브리티시 컬럼비아 재무장관은 140억 달러의 적자를 해결하는 데 수년이 걸릴 것이라고 말했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2NNSlJhUEdnRXByNldyb3d5QVhfRFJFWmJodzZxMjdRMjhtMi1GQkVrNWswS0E1ZUtvRzA2eTVzT3MtZE15SkMzM0IxTmFSYW9LQlBrMktpTnlxTm1VWTFad09RcDZ4a2JqcnI4R1lXbDZfbGU2N1EzbkdLTGtXZEZCaktDNUYzSldnOHlYNUtNRThwVThBR3JuSWxHNko4RzZ3NUswS2k1bmhCMy1B?oc=5",
+          "title": "Mark Carney cautions Doug Ford over demand for Criminal Code changes targeting home invasions",
+          "title_ko": "Mark Carney는 Doug Ford에게 주택 침입을 겨냥한 형법 변경 요구에 대해 경고했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOU56QngwSE8yVVg1bHpBdmJkMmJJNnVYNkxiVjNTWExLNHQwMkdSOGlIV2M4eEdtcWdZWVp6ZHBSRXgxSUtTLUg5bU1Hc1FkSGFxMXVlNTRwaDNXN25HZVI2Z0g5RUYxc0hrYTM4S1JUVEoycjlwcElVMWVNa2VCZ3A2cU1HUjhhaERkYkFRT1puQWh1NzZfQ1d3V2lfaEVQa2tOMWQ3b2RrTmVPMVg1cTdWcURYc1pkY0s2ZXcxZEQyTmgwWjltLTVYVGlzQWNiamEzd2dEZS00LUV2ak54MmpDbUhJNE1nbEM3M29fSk1NSE5kZkZLMEhjNDRiV1U?oc=5",
+          "source": "Toronto Star",
+          "published": "2026-12-16T21:00:00Z"
+        },
+        {
+          "title": "Singapore's PM to host 'fireside chat' with Carney today during official visit",
+          "title_ko": "싱가포르 총리, 오늘 공식 방문 중 카니와 '노변담화' 주최",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUxic2lPMWlqNDRWYjBqSjUzYXZTYks4NXhTZXY3NFkzV004cUZkRWVCVWU4YXN3cGktUE9oMWRpSlhOUjJIMEJvNnFxMnJpdW9Bd2h4d1d4SEhpeDktMFFDeTBVQnAyVHdIVThRZEpKdU12eEVvRHpkQ2VzMGU1M05sQldPeldOVzdiT3BaRzJZVms0MGsxcU0tZXBqcHc3S2g3REFKeF82em5ENlJ3U0trSDI5R0ZjTFVoTA?oc=5",
           "source": "Castanet",
-          "published": "2026-12-16T20:33:01Z"
+          "published": "2026-12-17T14:02:00Z"
         }
       ]
     }
