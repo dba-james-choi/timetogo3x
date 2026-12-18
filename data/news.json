@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-17T18:44:59Z",
+  "updated_at": "2026-12-18T17:58:25Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
+          "title": "Woman dies following Saanich police arrest, IIO confirms",
+          "title_ko": "Saanich 경찰 체포 후 여성 사망, IIO 확인",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObTVRMXRieFVBTGp1cC1zRElYZkxESXE4VXlwTkM0X3otS1AwTWkzZVh5VmJFYVhmRXVWWlZTVnhtZ2ZoWjl1WHhaRUgzWGNzcmZ4WnpXT1J6UjViT3pjV1Q1bzBxMTlkWTRYZ09LSThDajMzWXFMam5YYUE5SFo5amhRNnNiSzhIdXRxeEhVSWpGeTFMRVcwaA?oc=5",
+          "source": "The Interior News",
+          "published": "2026-12-18T15:00:17Z"
+        },
+        {
           "title": "B.C. cancelling Massey Tunnel project, switching to bridge",
           "title_ko": "브리티시 컬럼비아, Massey Tunnel 프로젝트 취소, 교량으로 전환",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWVvYU82ZEwzX0JtR1l2YjlFUk5QX2VKNTN2bkZSZUctMV9rOXdXTGpMZGRQWGRJYVFDWno2blZ3MHhxT2xfQWszMm82M3F3REthdUx1OTNnWkRvMlQyOWxEQTg4S08zQi0zWFlwWF8tSU1fQUw4akRpY2RFemdWaGg4TGhxaTdtMGNPYzRSZUpHLXNLdjFF?oc=5",
           "source": "Saanich News",
-          "published": "2026-12-17T17:16:44Z"
-        },
-        {
-          "title": "Missing 91-year-old man last seen in Gordon Head area: Saanich police",
-          "title_ko": "고든 헤드 지역에서 마지막으로 목격된 91세 남성 실종: 사니치 경찰",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFc2V0pkSllhTVhvLVRPal8zT1VtS3k2Um54N2hHUjdvaUYzVTVVS0lmNTA0TzRyWmJIYkg0WEFHQmRQMnk2ZWZPbzRZYWY0b1hKYWZQTWtIQlRjWWNQTVBoRXNVWE1mUXlSSW9Yc2JNeXBsZnNWOE1aRzY5RlAyTGtQSERCZUdON3ZYRWh5dDFPVUZPSFh1YUpySXZfUkNKcEEyWUFPVW8yZzJfRnJibFlB?oc=5",
-          "source": "Peninsula News Review",
-          "published": "2026-12-17T14:41:12Z"
+          "published": "2026-12-17T20:15:12Z"
         },
         {
           "title": "Saanich Predators - Schedule",
@@ -31,6 +31,13 @@
       "label": "Victoria",
       "articles": [
         {
+          "title": "Victoria, BC Current Weather",
+          "title_ko": "빅토리아, BC 현재 날씨",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenZSQmlkZk9fdTVvWlRJOGh3eHEwcHlYUGZOWG1YejBXMEtwUWFLb01xUVBXdm9sVzRZSlJBdXJZd3lmU2xqY2hBY3hWYzBseEI2RDZsMGROMld6VXktb0VRZEoyNGtWT0diNXp0Z24ydnM5QnlzWVlqX0Q5bS03RGZkemdjVTQ?oc=5",
+          "source": "The Weather Network",
+          "published": "2026-12-15T08:00:00Z"
+        },
+        {
           "title": "Victoria School Board defies B.C. government over SOGI resources",
           "title_ko": "빅토리아 교육청, SOGI 자원에 대해 브리티시 컬럼비아 정부에 항의하다",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzc0SHk0bmJPdmxZQlg5RkdCZlRGV2tzekIzaHJkd2ZlQ05KVWFCX25Fd2N1ZU9YaE1QQmdQYjR5TlRZTk1RcF93aUo3c05PTmR6am1NY3g0X0kxeVpqZ1MwejRTS2xnTEJnNEtEZ1U1Z0ZxRUI0UENuX05Fbi0zZFNoTF9XMUYzZ2JRS2ROMzFSd1FhSmpwbGhB?oc=5",
@@ -38,18 +45,11 @@
           "published": "2026-12-16T23:56:38Z"
         },
         {
-          "title": "Birders Are Flocking to See Victoria’s Big-Billed ‘Climate Refugees’",
-          "title_ko": "조류 관찰자들은 빅토리아의 큰 부리를 자랑하는 '기후 난민'을 보기 위해 모여들고 있습니다",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXpJZUZSM1FmRTlNVnFJYjNRNzBzX3RQVlVyT0xYYzlKb2YzTkFlMkRaaFBXT2FHWTJyN0pIMklVTWNEZE15UDdKUWE4Ql9GaXN0S3MyQ3kxVGdfVnVMRDVoTUg4MkVRaUhTeG9HZm90V1BpaU5pNjFMMzRGaEtzZk93RFhPREtOcFFPV2N4QnNTZWVPRUFpSTd2Q3NHTHM?oc=5",
-          "source": "The Tyee",
-          "published": "2026-12-17T13:49:46Z"
-        },
-        {
-          "title": "B.C. premier doesn't like dark mornings, but is waiting for 'the science'",
-          "title_ko": "브리티시 컬럼비아 총리는 어두운 아침을 좋아하지 않지만 '과학'을 기다리고 있습니다",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTkNNVlJNLVpEZmtiaDhBTURoLW8yb2VTSklFRlFQQlpMMDluZm9TWjZPY1JqU3pVSTZTWUNHaXhjdjBZenkxR3dLT0tDQXB3QWUyMU45ZnB5LWNXbjg3cUFwTUdXSGxuOXJZdGZtLVppekQyeVhDVEdpSmROc21qVl83RzZXZWlRTGVoaE0wMjUyVlUwbGdFQ3IzU0tzWHBWMWduaUZ3NlVpelNnZE1oMjZnY3ZsSWk2?oc=5",
-          "source": "Times Colonist",
-          "published": "2026-12-17T12:00:00Z"
+          "title": "Designated winter tire and chain routes - Province of British Columbia",
+          "title_ko": "지정된 겨울용 타이어 및 체인 노선 - 브리티시 컬럼비아 주",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYTVUUVlnYllyTDdRY0ZjZUdHZXYtcHJrRS1lYnBaUzdLaVZrS0ZMTEQ0eXNKNHpXei0tY3cwWGtiOEh6V3hWX2dsUVYxZXpPUmwwMmp4NjFQcUpuNzM4U0Jmbkk4cXJXZmRLcW9oaVNZY1pwd2x1N1pqUFJhWEU5SmFtTENFVzdqdU5jcDA2cml0dkFKVEFuNW1KdllyOTFZRk94MjRybkhDRGpKOE1yUUdrQkRZazhDUVptWjJMN2MzQ2dscjBHU19TSy1mb1d6dlFIZ2JRckoxUlJWS1BqUQ?oc=5",
+          "source": "Government of British Columbia",
+          "published": "2026-12-14T08:00:00Z"
         }
       ]
     },
@@ -57,25 +57,25 @@
       "label": "Vancouver",
       "articles": [
         {
-          "title": "Woman killed in Vancouver crash was passenger, not pedestrian, IIO says",
-          "title_ko": "밴쿠버 충돌 사고로 사망한 여성은 보행자가 아닌 승객이었다고 IIO가 밝혔습니다.",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWdGOHlVUW5tWTF3aUhMWDhET0plbG1INTVCMXBnX0QwSTdpcm14MmVLRThidVNLNjlEZkh1aWU0NUI4NWdIUTlCVFlZdUNyeXlpeFhieWtiVWpRYWFFUVZGV2JGelhzT2psa19TaUtmYnQxblB4WURLLTl2cUdjT0tVNXJoYmZoWTlzQ1pYOGliNnBvcnJpZkc3ZkZtc2JDWDFqcHE2cVd4YXVuMXo4b0VvZ2hoc2hYcWNn?oc=5",
+          "title": "B.C. Government to proceed with 10-lane bridge for Fraser River crossing",
+          "title_ko": "브리티시 컬럼비아 주 정부, 프레이저 강을 건너는 10차선 교량 건설 추진",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmsyUUlTdzhmOGhDRHNzWVZQTWo3dXlZSi12bW1Ha21pODl2UnI4MFhGcDdTb2xpdWRNd0VmRFlmM3VheTE4dkdPMjc0SkdpRGhLeVFWMWdwOUtzVzVrNXdWRmFTQnM5cWZBRWR6cHNpSGtweGVPTnFDOUZEZHVUdEtNVHJEN0VnajA4eXRaSDJ5YlhOWWxNSU5iRHQ3cDdDOW1qT3pFN1N6NXlDb0p6R1ROaw?oc=5",
           "source": "CityNews Vancouver",
-          "published": "2026-12-16T20:36:45Z"
+          "published": "2026-12-18T05:17:45Z"
         },
         {
-          "title": "Here's how much it costs to rent a one-bedroom apartment in Vancouver this December",
-          "title_ko": "올 12월 밴쿠버에서 1베드룸 아파트를 임대하는 데 드는 비용은 다음과 같습니다.",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0VUbXVmUnNhSUxjRG5aVV9nSDhSNzJ1SFAwNkhGM0Zlc0tMR0VzLU1PTUppRThaaDlVWWppZjl4VXhYTWE5RGUxU1QwX2c4T25uTXpOQ0l4Z1Q2cmVRSk1qbUwyLWZyQzFIeDltYUdqMEpTQTA3VHJJSWZmdDJadjZMUWVHNU1WQkhWdVRSbXMzYVB4a2ZCUA?oc=5",
-          "source": "Vancouver Is Awesome",
-          "published": "2026-12-17T07:15:00Z"
+          "title": "B.C. scraps new Massey Tunnel in favour of Fraser River bridge",
+          "title_ko": "브리티시 컬럼비아는 프레이저 강 교량을 위해 새로운 매시 터널을 폐기합니다.",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkVQSHRUV0NMMk40Q2Jya3daV3ZGa09LaE0yc3gyQW9MWDhWRTItcTh6TkQ0X2NmTGdJWFlyTGt0amdTNzVaYTJ2MThkelJYMjB5Rk9FemlEQzZJVmhzVWI0eDZwbk8zbEc0RVhCSWkxNDlVQnhPdzZiVHBWdTFrSVNWbTY4aDBQRWdVQ21hQTZNUE0?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-17T17:18:30Z"
         },
         {
-          "title": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations",
-          "title_ko": "밴쿠버 에스코트가 NHL 선수를 강탈한 혐의로 기소되었습니다. 법원 문서에는 유사한 주장이 길게 이어져 있음을 보여줍니다.",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRF90YUxha25fRFpXZW9RTmk1Zkh3V0M0Q1ljNU9HYlNmQXpyd3d1WVdzZHFKLTZLa0Jhdm1CV1ZSY2k3Wlc4aVVTY0tSaFdnSWpVSVNZQlNYc0hWV0xFVVdxaGxKc0g5UnNqWGUwSTh0Vk5ZVVVwdkJ5Y2VhYVZjeF9XZkVwNVlrTFpIMHc0cVNjM2c?oc=5",
+          "title": "From light displays to public markets, Christmas spaces have surged across Metro Vancouver",
+          "title_ko": "조명 디스플레이부터 공공 시장까지, 크리스마스 공간이 메트로 밴쿠버 전역에 급증했습니다.",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNGtkT0ZLRDlic0ItaF82ZEZtMFc3VWppbEl0ZUhwVjhYOERCNVcxeUZRRDVITDhwQ3JjUlNCTzVsQnFXZ0xLS2MwMTFHbGloMWU5Xy1vZDB1QVQybGxSZnFRWnJzdTJwSUtFcTd4clY3VTZsaGdvVjZjWUJXWmFUUGR6YWdwZl9URmI2cE9hemdCR1U3VUE?oc=5",
           "source": "CBC",
-          "published": "2026-12-16T11:03:10Z"
+          "published": "2026-12-18T14:14:58Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Mother speaks out after pediatrician accused of sexual assault",
-          "title_ko": "성폭행 혐의로 기소된 소아과 의사에게 어머니가 말하다",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUliX290bGJlVWQxcm5TZlZfNEFsbEZfVGlxMUZ2TFhqZF9SZmE1elRmZ3Q2Wk5RejZKMHR5dHE0RUtiblJwYXdleTkyeFZSeVdaZ0owb2JzS0hYSUxVcnZIelRFUHhWWERuZFg2WE9mamF3ZV9IZWlqWDFyZFY3WEtEX0lSWXRRSEtpbmY0ZnhiZHNPeHBvampkR3dqZjhXMDBsaFV2OEJXT1dOS09LV1FuNA?oc=5",
+          "title": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
+          "title_ko": "퀘벡의 무작위 경찰이 흑인 운전자의 권리를 부당하게 침해한다고 대법원 판결",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2c2d3dOeXhyVWk1ZmxJczB3bGl4VVVSXzRQVU4tQXZwTVpDZHI0SUxsTUQxejFOSWJwTFRBclhaM205MEtaYnhfSldRN3h3bWcwUnI4blhzeFNDWkRZbDRjaWtuOWszMy1KNkpaU2VsLVhWNDA1bWVRUjRjMDRES1hpNE0tZmtEanZIVjk3Q2U0NDN0dmhQUEdyZzY2Ykdoa1VZZjNVaw?oc=5",
+          "source": "CBC",
+          "published": "2026-12-18T16:28:50Z"
+        },
+        {
+          "title": "Quebec Premier suspends AI minister amid allegations that she embellished credentials",
+          "title_ko": "퀘벡 주총리는 자격을 장식했다는 의혹으로 AI 장관을 정직시켰다.",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQnJUVWRYa3BFX2dROE1mWUhGMHpmN3A4elB5b1NKajF6bXdYd2twOXY1ZExFUk1ZR29rQmlTeUt5UXJMelZWZVl5NzBjeWNvLU9pd2lRbHlReDIySzRkT28yVnBqWmk4U0RNR0FCRDltTjNDaWhWSzZRY3JvYjRJZS12YkVCNkFyLWs0dlF5ZF8zYzJkVVpGekxXN1ZpWVNLQjNmdlNoaHhBV28?oc=5",
+          "source": "The Globe and Mail",
+          "published": "2026-12-18T15:30:12Z"
+        },
+        {
+          "title": "Undercover U.S. agents were investigating alleged Montreal carfentanil trafficker: court documents",
+          "title_ko": "비밀 미국 요원이 몬트리올 카르펜타닐 밀매 혐의를 조사하고 있었습니다: 법원 문서",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2pjMVh6N3A2dS1lc0x2U2hsaHFJaFVBWW9wRkNsdXlKSVhDRUhjeHQ2enF0S0pJc2s4bGZOaF9RajYtUUM5MFJoOVlTSGM1cmJKVnhfYVU3bE1uajR6TVVuQWFnNy03NkR3YkJDaFJ4ZXJKUXM3bzM2eWNRSkw2c1c2ZFluZHIySnVZVDRiei1TSzdfOTJlcGQxWUpXb3FSaVFHM0R0Yi1mTWFjaDR4N0pNTWVuNkZGWmZrZ0xfeU9fRkpRVUN2RDZZQlNNdXltaWc?oc=5",
           "source": "CTV News",
-          "published": "2026-12-17T11:36:55Z"
-        },
-        {
-          "title": "Mark Carney cautions Doug Ford over demand for Criminal Code changes targeting home invasions",
-          "title_ko": "Mark Carney는 Doug Ford에게 주택 침입을 겨냥한 형법 변경 요구에 대해 경고했습니다.",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOU56QngwSE8yVVg1bHpBdmJkMmJJNnVYNkxiVjNTWExLNHQwMkdSOGlIV2M4eEdtcWdZWVp6ZHBSRXgxSUtTLUg5bU1Hc1FkSGFxMXVlNTRwaDNXN25HZVI2Z0g5RUYxc0hrYTM4S1JUVEoycjlwcElVMWVNa2VCZ3A2cU1HUjhhaERkYkFRT1puQWh1NzZfQ1d3V2lfaEVQa2tOMWQ3b2RrTmVPMVg1cTdWcURYc1pkY0s2ZXcxZEQyTmgwWjltLTVYVGlzQWNiamEzd2dEZS00LUV2ak54MmpDbUhJNE1nbEM3M29fSk1NSE5kZkZLMEhjNDRiV1U?oc=5",
-          "source": "Toronto Star",
-          "published": "2026-12-16T21:00:00Z"
-        },
-        {
-          "title": "Singapore's PM to host 'fireside chat' with Carney today during official visit",
-          "title_ko": "싱가포르 총리, 오늘 공식 방문 중 카니와 '노변담화' 주최",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUxic2lPMWlqNDRWYjBqSjUzYXZTYks4NXhTZXY3NFkzV004cUZkRWVCVWU4YXN3cGktUE9oMWRpSlhOUjJIMEJvNnFxMnJpdW9Bd2h4d1d4SEhpeDktMFFDeTBVQnAyVHdIVThRZEpKdU12eEVvRHpkQ2VzMGU1M05sQldPeldOVzdiT3BaRzJZVms0MGsxcU0tZXBqcHc3S2g3REFKeF82em5ENlJ3U0trSDI5R0ZjTFVoTA?oc=5",
-          "source": "Castanet",
-          "published": "2026-12-17T14:02:00Z"
+          "published": "2026-12-18T11:00:01Z"
         }
       ]
     }
