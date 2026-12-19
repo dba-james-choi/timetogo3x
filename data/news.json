@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T17:27:16Z",
+  "updated_at": "2026-12-19T17:58:21Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
           "title": "Woman dies following Saanich police arrest, IIO confirms",
-          "title_ko": "Saanich 경찰 체포 후 여성 사망, IIO 확인",
+          "title_ko": "Saanich 경찰 체포로 여성 사망, IIO 확인",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObTVRMXRieFVBTGp1cC1zRElYZkxESXE4VXlwTkM0X3otS1AwTWkzZVh5VmJFYVhmRXVWWlZTVnhtZ2ZoWjl1WHhaRUgzWGNzcmZ4WnpXT1J6UjViT3pjV1Q1bzBxMTlkWTRYZ09LSThDajMzWXFMam5YYUE5SFo5amhRNnNiSzhIdXRxeEhVSWpGeTFMRVcwaA?oc=5",
           "source": "The Interior News",
           "published": "2026-12-18T15:00:17Z"
@@ -38,18 +38,18 @@
           "published": "2026-12-16T23:56:38Z"
         },
         {
+          "title": "Victoria, BC Current Weather",
+          "title_ko": "빅토리아, BC 현재 날씨",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenZSQmlkZk9fdTVvWlRJOGh3eHEwcHlYUGZOWG1YejBXMEtwUWFLb01xUVBXdm9sVzRZSlJBdXJZd3lmU2xqY2hBY3hWYzBseEI2RDZsMGROMld6VXktb0VRZEoyNGtWT0diNXp0Z24ydnM5QnlzWVlqX0Q5bS03RGZkemdjVTQ?oc=5",
+          "source": "The Weather Network",
+          "published": "2026-12-16T08:00:00Z"
+        },
+        {
           "title": "Jack Wong",
           "title_ko": "잭 웡",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmltTFhTWklZR19MRHRwR0tyMGQzQWVFaUdFWXlCcWpIYkNXSGpZOWdZclQ4NG93b2NlUzItUE9iRmhOcGhlblFPd0I0emVJUWZSZFYtbUtibGY4dkM2RWhuSQ?oc=5",
           "source": "McCall Gardens Funeral and Cremation Service",
           "published": "2026-11-30T08:00:00Z"
-        },
-        {
-          "title": "Designated winter tire and chain routes - Province of British Columbia",
-          "title_ko": "지정된 겨울용 타이어 및 체인 노선 - 브리티시 컬럼비아 주",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYTVUUVlnYllyTDdRY0ZjZUdHZXYtcHJrRS1lYnBaUzdLaVZrS0ZMTEQ0eXNKNHpXei0tY3cwWGtiOEh6V3hWX2dsUVYxZXpPUmwwMmp4NjFQcUpuNzM4U0Jmbkk4cXJXZmRLcW9oaVNZY1pwd2x1N1pqUFJhWEU5SmFtTENFVzdqdU5jcDA2cml0dkFKVEFuNW1KdllyOTFZRk94MjRybkhDRGpKOE1yUUdrQkRZazhDUVptWjJMN2MzQ2dscjBHU19TSy1mb1d6dlFIZ2JRckoxUlJWS1BqUQ?oc=5",
-          "source": "Government of British Columbia",
-          "published": "2026-12-14T08:00:00Z"
         }
       ]
     },
@@ -75,7 +75,7 @@
           "title_ko": "MLS 컵 결승전: 밴쿠버 화이트캡스가 뉴잉글랜드 레볼루션을 1-0으로 꺾고 MLS 챔피언이 되었습니다.",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVlhUazkyVllSelhSakt5QWhnWHlWWEVtYW9WWjFqdjRTUGFaOENFSlBhc1A3QURzZkdKWjlwMTc5WGJ0MjRhWFVNMmxCTFpFQW5RRW9uQXJ3cWRqSzItRzU5d0tCcVE5RFF1Ymo1aEZxV1U1MGtpemtUakJuWkdVT21aSHh2dDBPLVVJX3JfOHhEdm44bV9QS0ZBQ2ttSW41NEtMb3FaVlFHWEdFc1J6UFBOYWhJNWd0cTRXMlA2bUNyWHBIakJHaDZtVE4zT29NYnljTExwRWZhVl9TNVFj?oc=5",
           "source": "CBC",
-          "published": "2026-12-19T06:03:38Z"
+          "published": "2026-12-19T06:29:04Z"
         }
       ]
     },
