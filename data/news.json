@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:26:09Z",
+  "updated_at": "2026-12-21T21:53:35Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
@@ -31,6 +31,13 @@
       "label": "Victoria",
       "articles": [
         {
+          "title": "Highway 1 Bus on Shoulder McKenzie to Colwood - Province of British Columbia",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN1VRMS1FZ18tZEdaSTAwSkxsdDJlNW5HSnNER01LUnRiSGFMREduUHQ4Nkk3OU5ucVpQczV0SUhITnZvbHQwaEYzRXlST0FHVlBFci04ODJXSFpSUDVmcUk4emhuOU15TnZhOFlZUEd2R21wVVZJNVdHMzNZd2ZFUlp1T3hONkNCNU53aHI5QzFpNUwySHJmd0NCWGlxOWdoOU9OcjJXZ2x2eERxb1ZuQ0dUR3Q?oc=5",
+          "source": "Government of British Columbia",
+          "published": "2026-12-17T08:00:00Z"
+        },
+        {
           "title": "Jack Wong",
           "title_ko": null,
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFdmltTFhTWklZR19MRHRwR0tyMGQzQWVFaUdFWXlCcWpIYkNXSGpZOWdZclQ4NG93b2NlUzItUE9iRmhOcGhlblFPd0I0emVJUWZSZFYtbUtibGY4dkM2RWhuSQ?oc=5",
@@ -43,13 +50,6 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0xxV0hzUEtTV0d5cnZuZjVoeG1BdzhCZmgzVU56dmpTVVJYUFU4R2FwdTgzSmx0QThicVUtUmZYY0NvVmV1cHQ0YVJVaWg3bG1acngwR0lmcVpuck90Ym95UUg0MXRQejZmREdxSzRHRU9INldYcTJJNnFIYjFncDdNNkpyUWh0dXM5MzJDbkJGb3hOV1dsN0pxX3hlTkk3VFAtTWQ5MVRYUFhjbzlrRXhlTWNraTZ4YTE5bzNR?oc=5",
           "source": "Times Colonist",
           "published": "2026-12-20T23:11:00Z"
-        },
-        {
-          "title": "Deputy sheriff career opportunities - Province of British Columbia",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanNxcmxjRHVGaEY1dXQ4a0dKbHNpbmxTbXkxaTgzLXZSVFFPSkxQaG1ITEFrTEZVdFozeU5scGVEeUNua0JQeWZrSmJRM2RwekhXaXkybFJ3cHJIakpPc3pUQ0xmWE5vXzFSNWNTX1hzQmN3TkJRcFA2OV9Fc0RHYVZTZlBIdHJCZDNtbVRhMTIyN3l4T3c?oc=5",
-          "source": "Government of British Columbia",
-          "published": "2026-12-17T08:00:00Z"
         }
       ]
     },
