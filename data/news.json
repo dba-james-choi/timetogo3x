@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-24T19:43:10Z",
+  "updated_at": "2026-12-25T19:11:15Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
-          "title": "Minivan rear-ends trailer in Central Saanich slowing holiday traffic",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVHFOUEI3X1N3czd4RDMtU283RzFya21jUWFLYkxfdGVvYUltMkFCNkZUNkt6ME53Q1BOenNpZVJJRHNBZlpLdlhQb1U2eFg3OUVabmljTUE2RlV2VWc0dU1sUENCZzVRNVh5XzFDNnlsQ3ZMZzVQdEN6NV9LbWpQa1JGUHhaZFRxcjNyRGw5TGg4MkNtdWltSEhFNUtCZ0FHUFM4T01EN3JkRko0SHZjNTVB?oc=5",
-          "source": "Peninsula News Review",
-          "published": "2026-12-23T22:46:40Z"
-        },
-        {
-          "title": "‘Security vulnerability’ causes BC Ferries mobile app booking suspension",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYTRuc19IUHByMnlnTEdFMUlrR0RMeVViOGpJRW1rRGF5Y0gzamhKbk5YQzV4TWxfT3BzVGpMMkZIMm1jWmJfTXNvUXdrM0FiT0cwM2VuN2NjcVdrRm5XdnBLSDRpUnYtLUVjMzZGOWk4cUlST2d1eDFuYUlyMkJDOXlMQ19lUG1mRk5Pa2JmTkFQZEhvNVVYdUZ1RnlVa00xeUtuQktUUkRtZw?oc=5",
+          "title": "Alaska Christmas quake poses no tsunami threat to B.C.",
+          "title_ko": "알래스카 크리스마스 지진은 브리티시 컬럼비아에 쓰나미 위협을 가하지 않습니다",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUxHQmcxVFNpRmdEQklvNlpQZDhqZ3IwSW1UVDVLTG9iTDZGak9KajhQaEdLVVZ4MjZqZ1VrWHcyTVNsQXg3ZC12QkRZbGQ1SXUtc2NXT0hQa2tpWXFjRFlYMW5XTlRwd3lQUXhMbVVtSUJwZjktckVqbWdmaXJGTG5zZWFtdWNQTDBkdnUxdWZIZzQ?oc=5",
           "source": "Saanich News",
-          "published": "2026-12-21T16:15:48Z"
+          "published": "2026-12-25T18:07:10Z"
         },
         {
           "title": "141-year-old church on Vancouver Island burns down",
-          "title_ko": null,
+          "title_ko": "밴쿠버 섬의 141년 된 교회가 불에 탔습니다.",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
           "source": "CBC",
           "published": "2026-12-09T08:00:00Z"
+        },
+        {
+          "title": "Saanich Predators - Schedule",
+          "title_ko": "Saanich Predators - 일정",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ba3JNeFE0WkdMWlVGM0IxUjRZMDNfRmRsWnJrVEtZYjliVGxGTkJBMVZBZEZCVWZxSmRTRkI3elBPVWpIWHhQc1A4Mk9iMzRnX2VnVU5fcy1KMVhBWTZ3LVFhR19sS084eERlTURISWVlUlJG?oc=5",
+          "source": "FloHockey",
+          "published": "2026-12-12T02:26:00Z"
         }
       ]
     },
@@ -31,25 +31,25 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "'It's a mess': B.C. holiday travel disrupted by severe weather",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTVNZUxhQ0F4SmdmbjF1NnNocXhGODVkUjJfcS0yOEpIOGtXaE5iYlFBSEFDWk1VdFRvUndtalhxNWNtMGVSbW1RdVlXNUlRek9DOS1RQ2RYRVdubmFQZlhUSFZRcm9SVW5lQkZOS2pEdEdlSTJYemFiOVF1ekxvSG0tX0R0bFhqU3lFN2JtZlpkdnJBbnNhRXU4NENaV21ZTG1XN2JfMVRjUQ?oc=5",
-          "source": "Times Colonist",
-          "published": "2026-12-24T06:15:35Z"
-        },
-        {
           "title": "B.C. virtual health breach: Victoria man caught in Avee Health cyberattack",
-          "title_ko": null,
+          "title_ko": "브리티시 컬럼비아의 가상 건강 침해: 빅토리아주 남성이 Avee Health 사이버 공격에 적발되었습니다.",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFdsM3N5TlR4VFhhb3JBVXpTcEdiVEtHc1BveXB6S3diLUZHNlNPUjBaYi1ZbVNoQXpoem1SRzBzdUdWaWgtaURyWE9hRVdRY0w0U0lFMDUzRkpEZ1A0OERwZ0JPZnJyN1RUZWRweTVyYmRZMFdaVElPVmZsajhPUU1mR2VkandyMWRkTmJRU0JRdkEwaG9Yc1JCazRtMW1HTG1z?oc=5",
           "source": "CHEK News",
           "published": "2026-12-24T18:25:29Z"
         },
         {
-          "title": "Ferries cancelled as wind warning spreads across Greater Victoria, B.C. coast",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU2FBUC1SdUJ2QUFkWmdIWjM0WVVqcmNtX0VRU0c2VWZJTTFOSEZoV1kxRVlBNWNMaG9CS2NRMWtZT1Q1ZHVJdElSbmtyY3JCTzF3akp0OEkweEJZOE9RN25zam13S3R4ZEVKS2lvanNlb0F5aGlxa2ZaNEl4dlRfRnhzY3JKeGZzVGtERHczTmxybjUyaWhONmp1QTR6NGxmeW04?oc=5",
-          "source": "Victoria News",
-          "published": "2026-12-23T18:45:02Z"
+          "title": "Where to eat in Victoria right now: A local food writer’s picks",
+          "title_ko": "지금 빅토리아에서 식사할 곳: 현지 음식 작가가 추천하는 곳",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zR1J1eC1ZTV9KZW9TSFo2TFA5LXQtWHdYQ29nV2tuWk9ndDdDSE9TWkRJUGpiTk9tUFpVSUJJNTRUWUlVclI4bGh2QXlzWTZ3VmxvNjRFWG5yeEZCZG43Z1dOUGFnNlFfLUNQakFLWmNOSXM?oc=5",
+          "source": "BCBusiness",
+          "published": "2026-12-23T14:00:35Z"
+        },
+        {
+          "title": "5 things to do in and around Victoria this Christmas Eve",
+          "title_ko": "이번 크리스마스 이브에 빅토리아와 그 주변에서 할 수 있는 5가지",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUC1JOVNCaURGS0YyQ3dFWGhsMFZ6dEF2c1RVMjAyYy1ONEJQc29mQlgxRXhpQ1R2S2MwcnVyT1FCV3NCVUgyaGQwaEdvcnZCcnlCWXc0MmdPZWJjbE9DWUhXbkNDQy1iYUNCLTRJMWoyemRjRGNZVFJad18zOFRRbjJWVVdmcDNYbWpOazdMZE5HT243?oc=5",
+          "source": "Victoria Buzz",
+          "published": "2026-12-23T23:56:30Z"
         }
       ]
     },
@@ -57,25 +57,25 @@
       "label": "Vancouver",
       "articles": [
         {
-          "title": "‘I can’t really run away’: Wheelchair user describes Vancouver attack",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGUxRnZ5bGgzYWtDS0ItVkJRcDB0eFpMTFZrekVfTTk3QlFWTFI5Tk5mX2FaalJadTR2VzZtZk9tWHNRZzFIcnJyRTQwcDFYVGtrdklDUFctbjNjZUZ2YVZaSjVScDBkVzY1ejJsUUllWUpoTzJJWldHUGsxc1ZvQQ?oc=5",
+          "title": "Family of slain Vancouver teen frustrated by years of court delays",
+          "title_ko": "수년간의 법원 지연으로 좌절한 밴쿠버 살해된 10대 가족",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMS1oMW9yQjFJQTJaZm05SHJLa0xSOXRYODY4eVZFMG9zZWFCVGVGTGh2Z1dFdnpPSFdWUUw4NEtLT1FmY1ZPLVRvZGNUd014LTlTV1FyVm9TeFRJdHR0NzdORl9aNVl3YXdBZnJCLUVIWk1Jd2NvLWsxTFRjbzd6c08teERHVXBOMzZhMGJ5allVcEl0RHhGM3NB?oc=5",
           "source": "Global News",
-          "published": "2026-12-22T20:07:28Z"
+          "published": "2026-12-24T02:30:54Z"
         },
         {
-          "title": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUl8xYldPNWcta0ZLcUVJbkZFbWg1Tms5Slc1dFg5VkFpZmh4WlBmcmVWcGdWYXdBT2JCLUUtR1J5eWo1WllUQTNyazluRno5RXAwLVhjdEo1cEl1eDFvaTJoWXFiWnduMm4zcFVZZkRUSkd4eTNYeGx0dmY0WHhlWS1seGlSYjY1ZW5zUUlmUUwxNTdBTmJLQ1k0SGNzX01raktNOGI1NEhIaG5UcTVKczRKQXpjZzEzU0pCakR6QQ?oc=5",
+          "title": "More storms and king tides expected on Vancouver Island",
+          "title_ko": "밴쿠버 섬에 더 많은 폭풍과 조수 발생 예상",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1QcDhhQ2pxMVVLaWdHYVk2SHFTMW5wZUtJTGRhNjlGQjY4WEg2d2NBSmJGVVB5bTkxbktsWmNCMDNlVy1rQllyQk1kUi0xRkNZMTI4V1pvSXRST0o4REM3MGp4TWt5ek03dUU2Z2xaSzF0WXpoU1ZzeTlhS24tNmR3M2lBN1BlNjlHR0gwQldUUkNET1lidnA5YmtXVEQxSjl1cDl6QQ?oc=5",
           "source": "CBC",
-          "published": "2026-12-24T06:15:07Z"
+          "published": "2026-12-23T20:35:52Z"
         },
         {
-          "title": "B.C. settles class-action lawsuit over ‘birth alerts’ for $66 million",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmxnbER1ajRkVDY5YXAtcENyMEZuSk41LUpjcmxQem9GckZPc1JyR1ljbmNPUWJDSWJNOWVORTNLc3FJam5IcHlUTXl1eFBROE1EZmpoOWtEQmd1bUdES0VLam9ZRXF6TG5CcnNmNElMT0F2NzlJNmVVbGxwOHpZb3d0ZmxFZDlvNkdxbzQta2VSU0cxSDdrNXJNY0g2TUlQVHF5RmFLeVN0b1E?oc=5",
+          "title": "While not everyone is getting a white Christmas, many across B.C. are having a wet one",
+          "title_ko": "모든 사람이 화이트 크리스마스를 맞이하는 것은 아니지만 브리티시컬럼비아 전역의 많은 사람들이 기분 좋은 크리스마스를 보내고 있습니다.",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRnpWbTFnVHFpU3NzRWFvalVfS1lZSUo1NE02RTFCTXFnUVZ6VmV2VjkxT1piZWRXYzNkTE5zcFdqTGtscWFBQU15WWNDaF9saHloNVBSaDhzN0FiSTVKZnhPLXlybnlwc3A2TTZ2aE5zS3ZWdjRPYW1CbS1wWV9hU2NjOVJmRVVLXzNhZkZoODdBUmRHZkgxWmhIeHNZa0pieHlpVDJqVDZ6YmE1Z0Z2cGd0Z3MxMG1sbHFmQmJIbFpZcUxneWc1RGJ4RGs?oc=5",
           "source": "CityNews Vancouver",
-          "published": "2026-12-24T00:16:41Z"
+          "published": "2026-12-25T16:17:22Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Chaotic Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LemtFWENUSXZ1Qlk0YUh1dXlGdzF3NHFCQ29TSWxqQkRsaVdvM0xCbllERV90eEVGSVlwN1ZTQlltWHBjYlVtanBzSjRSQVZpMXloX2JSd2N1S1dLLS1JWV93QjRHZDVvbTQwbDRzVmVMWExjN2M4?oc=5",
-          "source": "CBC",
-          "published": "2026-12-24T19:22:46Z"
-        },
-        {
-          "title": "Bernie Farber, Jewish activist, dedicated his life to fighting hate",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEFoSUVCblVkZW9tbWZFZW5oUGl5R09oYzRMNzEwejN6TkVUaEdmdlRMTDFWTXdqQUU0dUpIcTdQTTdDR3ZMSjFOUDR6SGNBakstcWhDU1Y2azBvNFhfT0djVXhUbmkxYW0wZFRUMC1lOGdUNTNyZlBham83NGcyV3cyc2RHbkpnN2VtX0JpeGZWeHR4RzJHS3YzLURXLW15bmFNZVVn?oc=5",
-          "source": "The Globe and Mail",
-          "published": "2026-12-24T02:33:01Z"
-        },
-        {
-          "title": "ECCC warns of ‘dramatic’ temperature shift, winds and up to 30 cm of snow",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWJXRkt0a25yTWhrMXhUYzZ0bUczYm9rdnpPZHN2dUpHZnpVb3JYWEtqanRtdmhmdTB3djBPcTQzVXdPekFUN19UWWJmUXR0eEozUGliRVQtMzJaa0RlVkh6TWJkYmxkX2U4N05KRGVHbDY4UEdqOG9qNVdtN0s3ZEdSMmIza3FnS3l1cG4yd1prRldoLUMyQ3ZEVlFHUTFnaUpaYzBrNmdLV1FZakVn?oc=5",
+          "title": "Stormy Christmas morning for parts of Canada, thousands without power in Maritimes",
+          "title_ko": "캐나다 일부 지역에는 폭풍우가 치는 크리스마스 아침, 해상에서는 수천 명의 전력 공급이 중단되었습니다.",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVB5MFNKTnpUOU9oVEFNSGk3d1lQRW1Xd2FfRm83akwyVnFYSzFpR3NQR2RpaGtKMzEzRHItNkF1MDJGQ2V4R1hkSmhpcXdvVy1qNllSSEw5UkJjaG8ySmdnYUo3YmFpcTFEdDJKTmp6Z0RKQm9IRF9MZGM1RHBiZFZWelNvUW1sOVJGb212QTczOVdjanFlY0tiRTl5NlpaVU96VDJ6eGFzZmJZVWZDd2VxQllMS3V1enQyYlE2a3p3M3Mtc0RiRHNTcEFPMHFuQzB3?oc=5",
           "source": "CTV News",
-          "published": "2026-12-24T12:57:51Z"
+          "published": "2026-12-25T18:20:15Z"
+        },
+        {
+          "title": "Alberta family hears the late father's voice for the first time in 60 years after restoring lost documentary | CBC News",
+          "title_ko": "앨버타 가족, 잃어버린 다큐멘터리 복원 후 60년 만에 고인이 된 아버지의 목소리를 듣다 | CBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1FCZHFGMFFaMkRqS290QVdiRFMtdHhrYXh0RDl6dzRWcnpZNktPa0JfeDBlMDh0UDhFTnlQVUdMMHlTVS05VTlfY1Joa0FCbEx4RHdqZkN2OVhqeUFFTVVhU1JZZEh3TklDNEF3anZTR04wMlpkRlFJRTRuNURPcU10OGpYdE1JcTliLXVKMng?oc=5",
+          "source": "CBC",
+          "published": "2026-12-25T14:06:41Z"
+        },
+        {
+          "title": "With threats rising, crisis-response advocate touts German volunteer model for Canada",
+          "title_ko": "위협이 증가함에 따라 위기 대응 옹호자는 캐나다를 위한 독일 자원 봉사 모델을 선전합니다.",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNlVuR21fenhmN3U5YnpmYndXVGZUX3Rhc3dpVjBMTFFUa1RWQXRIY1IwcnM3dG5ZNXJ2LUNFdG5qS2k3eURWNlFZQWhYczJpY01UTjVYZ0YtRkU4cEp2eFdJVEM1elFiRC1nazZnU0MxRFcxZ0lzTG1PNDlheTZ0VVQzMDk1Y1NWYWtfcTk3RjhXUVFRdHY0SjA5aWZLRkNuVF9lWFlILU9oUmUxRktDU0VqVU40OVZtYnREZVVoMTE?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-25T11:37:14Z"
         }
       ]
     }
