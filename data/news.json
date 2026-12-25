@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:11:15Z",
+  "updated_at": "2026-12-25T19:29:58Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
@@ -46,7 +46,7 @@
         },
         {
           "title": "5 things to do in and around Victoria this Christmas Eve",
-          "title_ko": "이번 크리스마스 이브에 빅토리아와 그 주변에서 할 수 있는 5가지",
+          "title_ko": "이번 크리스마스 이브에 빅토리아와 주변에서 할 수 있는 5가지",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUC1JOVNCaURGS0YyQ3dFWGhsMFZ6dEF2c1RVMjAyYy1ONEJQc29mQlgxRXhpQ1R2S2MwcnVyT1FCV3NCVUgyaGQwaEdvcnZCcnlCWXc0MmdPZWJjbE9DWUhXbkNDQy1iYUNCLTRJMWoyemRjRGNZVFJad18zOFRRbjJWVVdmcDNYbWpOazdMZE5HT243?oc=5",
           "source": "Victoria Buzz",
           "published": "2026-12-23T23:56:30Z"
@@ -83,11 +83,18 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Stormy Christmas morning for parts of Canada, thousands without power in Maritimes",
-          "title_ko": "캐나다 일부 지역에는 폭풍우가 치는 크리스마스 아침, 해상에서는 수천 명의 전력 공급이 중단되었습니다.",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVB5MFNKTnpUOU9oVEFNSGk3d1lQRW1Xd2FfRm83akwyVnFYSzFpR3NQR2RpaGtKMzEzRHItNkF1MDJGQ2V4R1hkSmhpcXdvVy1qNllSSEw5UkJjaG8ySmdnYUo3YmFpcTFEdDJKTmp6Z0RKQm9IRF9MZGM1RHBiZFZWelNvUW1sOVJGb212QTczOVdjanFlY0tiRTl5NlpaVU96VDJ6eGFzZmJZVWZDd2VxQllMS3V1enQyYlE2a3p3M3Mtc0RiRHNTcEFPMHFuQzB3?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-25T18:20:15Z"
+          "title": "More than 40,000 New Brunswickers hit by power outages on Christmas Day",
+          "title_ko": "크리스마스에 40,000명이 넘는 뉴브런즈윅 주민들이 정전으로 피해를 입었습니다.",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeEYyNTB5dW1Zd2E2WWI5NEpOSDRZdU80amEydmM3dFV1TjdhdWtMNHctSVlrckN4MmFCZE50c0xhaGp6MjR5WWlfMU9xREZMQ3hsNnhVemV1MEdwZ0gwUFZBTzYzVllLeXB1SE5DM1JkSF9EUlNGam01U0prT0RRejVnRkJjV1JDXzY2NVFuajhZREpLSy13M2IwU05DM1k?oc=5",
+          "source": "CBC",
+          "published": "2026-12-25T17:21:47Z"
+        },
+        {
+          "title": "Christmas morning sees storms for parts of Canada",
+          "title_ko": "크리스마스 아침, 캐나다 일부 지역에 폭풍우 발생",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wLU56ckRrczRZVzJkRUYxcTNKemZrSlhGQVBYTWQ5eWlObHJyYXpVWFgtQ2p1cWRXQjJNUEQ5ejdkcG51dHppaFVmeWxpVVRsQ0Ftem5abTI4UmtNZnJhS25Cajl4c1VydWNhRnlOOGk?oc=5",
+          "source": "Global News",
+          "published": "2026-12-25T13:18:56Z"
         },
         {
           "title": "Alberta family hears the late father's voice for the first time in 60 years after restoring lost documentary | CBC News",
@@ -95,13 +102,6 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1FCZHFGMFFaMkRqS290QVdiRFMtdHhrYXh0RDl6dzRWcnpZNktPa0JfeDBlMDh0UDhFTnlQVUdMMHlTVS05VTlfY1Joa0FCbEx4RHdqZkN2OVhqeUFFTVVhU1JZZEh3TklDNEF3anZTR04wMlpkRlFJRTRuNURPcU10OGpYdE1JcTliLXVKMng?oc=5",
           "source": "CBC",
           "published": "2026-12-25T14:06:41Z"
-        },
-        {
-          "title": "With threats rising, crisis-response advocate touts German volunteer model for Canada",
-          "title_ko": "위협이 증가함에 따라 위기 대응 옹호자는 캐나다를 위한 독일 자원 봉사 모델을 선전합니다.",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNlVuR21fenhmN3U5YnpmYndXVGZUX3Rhc3dpVjBMTFFUa1RWQXRIY1IwcnM3dG5ZNXJ2LUNFdG5qS2k3eURWNlFZQWhYczJpY01UTjVYZ0YtRkU4cEp2eFdJVEM1elFiRC1nazZnU0MxRFcxZ0lzTG1PNDlheTZ0VVQzMDk1Y1NWYWtfcTk3RjhXUVFRdHY0SjA5aWZLRkNuVF9lWFlILU9oUmUxRktDU0VqVU40OVZtYnREZVVoMTE?oc=5",
-          "source": "CTV News",
-          "published": "2026-12-25T11:37:14Z"
         }
       ]
     }
