@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:55:05Z",
+  "updated_at": "2026-12-26T18:32:42Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
@@ -31,31 +31,38 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "Buses re-routed starting in January to avoid work on Douglas",
+          "title": "Ferries cancelled as wind warning spreads across Greater Victoria, B.C. coast",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcDVMeGVCUjFqNWhIckhKZXljRTBOMnBtRk1BZ0Itam9GSnJkSDJOek80c2d2RERqOEVoZEd5NHZPZUxPbkVzWHAtcmNYUmxkSVZ4VEV3Y0VhV2h0Ym1xamZ1bWl0VmNRSU9kMGRWS3V5ZFl3TjJMVWUzYk14cWJHXzBNQlBQbHZJTy0yN29nQ3E1Y3BGQ2VPWlg0bnUzcnFsOGhNYURYY1lCMXBFcV9J?oc=5",
-          "source": "Times Colonist",
-          "published": "2026-12-26T11:00:00Z"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU2FBUC1SdUJ2QUFkWmdIWjM0WVVqcmNtX0VRU0c2VWZJTTFOSEZoV1kxRVlBNWNMaG9CS2NRMWtZT1Q1ZHVJdElSbmtyY3JCTzF3akp0OEkweEJZOE9RN25zam13S3R4ZEVKS2lvanNlb0F5aGlxa2ZaNEl4dlRfRnhzY3JKeGZzVGtERHczTmxybjUyaWhONmp1QTR6NGxmeW04?oc=5",
+          "source": "Victoria News",
+          "published": "2026-12-23T18:45:02Z"
         },
         {
-          "title": "B.C. virtual health breach: Victoria man caught in Avee Health cyberattack",
+          "title": "Children and Youth with Support Needs - Province of British Columbia",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFdsM3N5TlR4VFhhb3JBVXpTcEdiVEtHc1BveXB6S3diLUZHNlNPUjBaYi1ZbVNoQXpoem1SRzBzdUdWaWgtaURyWE9hRVdRY0w0U0lFMDUzRkpEZ1A0OERwZ0JPZnJyN1RUZWRweTVyYmRZMFdaVElPVmZsajhPUU1mR2VkandyMWRkTmJRU0JRdkEwaG9Yc1JCazRtMW1HTG1z?oc=5",
-          "source": "CHEK News",
-          "published": "2026-12-24T18:25:29Z"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjlndVdMZEhwbzhpUkh3SG1qS2dFR2I3cm5sTFQxNWREQnBGSEQzVjctSDJNaF9jeUhaMFU3MlRrYXVPTzVGN1N4TTRUSjBSREVYMHVOWEZDcWlBMllPaUNTT3BRMHEza1JYaXVYR1VHejNUSHhySlBQN2FFVW4wMWpxUmVxblZ2dk5JR2x2SEVJaGh2bW5aMWRfZGUwcXlEaEF2azhWaw?oc=5",
+          "source": "Government of British Columbia",
+          "published": "2026-12-23T08:00:00Z"
         },
         {
-          "title": "Where to eat in Victoria right now: A local food writer’s picks",
+          "title": "Visit to Victoria, B.C.",
           "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zR1J1eC1ZTV9KZW9TSFo2TFA5LXQtWHdYQ29nV2tuWk9ndDdDSE9TWkRJUGpiTk9tUFpVSUJJNTRUWUlVclI4bGh2QXlzWTZ3VmxvNjRFWG5yeEZCZG43Z1dOUGFnNlFfLUNQakFLWmNOSXM?oc=5",
-          "source": "BCBusiness",
-          "published": "2026-12-23T14:00:35Z"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80RzJ5N2hNaEZQMHpHVFBVdHlSZ0ZNUVBiWFdFZnQ1OWFnVEx2dzdtZThzTmVpSGRrWXJxWFN2aXFwMjNwTlpDaFA3SXkzaTZKajBJaUFrd3hoMHBLaEE?oc=5",
+          "source": "Governor General of Canada",
+          "published": "2026-11-16T08:00:00Z"
         }
       ]
     },
     "vancouver": {
       "label": "Vancouver",
       "articles": [
+        {
+          "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
+          "title_ko": null,
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-26T17:58:14Z"
+        },
         {
           "title": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
           "title_ko": null,
@@ -69,13 +76,6 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMS1oMW9yQjFJQTJaZm05SHJLa0xSOXRYODY4eVZFMG9zZWFCVGVGTGh2Z1dFdnpPSFdWUUw4NEtLT1FmY1ZPLVRvZGNUd014LTlTV1FyVm9TeFRJdHR0NzdORl9aNVl3YXdBZnJCLUVIWk1Jd2NvLWsxTFRjbzd6c08teERHVXBOMzZhMGJ5allVcEl0RHhGM3NB?oc=5",
           "source": "Global News",
           "published": "2026-12-24T02:30:54Z"
-        },
-        {
-          "title": "B.C. heat-pump rebate program put on ice",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTTkpocXQ0RG9Vb3N0M3J3LVRlU0FjME1zS1FTZWVoX0tVREZObGpNR0ttQUt3LUhvZ044QThXR2V5SjhXX1N3THZEN1UxUHBuYTlDODBFdHpGdkQ4cHlxcWZNTkJTNDNBOS1pWExMTkVfZDlM?oc=5",
-          "source": "Vancouver Sun",
-          "published": "2026-12-24T13:00:00Z"
         }
       ]
     },
