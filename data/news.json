@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-26T18:32:42Z",
+  "updated_at": "2026-12-27T18:20:26Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
       "articles": [
         {
           "title": "Thousands without power across Greater Victoria on Boxing Day",
-          "title_ko": null,
+          "title_ko": "박싱 데이에 광역 빅토리아 전역에서 수천 명의 전력 공급 중단",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0FRYi15aUxwY1A0Z25NYWRzaE9rWlNPSlhvUjVhbExGb1lOS2l4VXY3cS1NTlY0UExqUVpkalh6QUpvOE5NV2xHRWZ6U01ON0o5dGEtajBOZ0dyb05JOWwxYXhLajVvb1VvZ1d0cUxOQ0N1djI5aGg1V29sUW1IQ1VXWDZyMVQtT3Y1X0IxcW50ZnB3ZG5YRUpTZVFiQQ?oc=5",
           "source": "Saanich News",
-          "published": "2026-12-26T16:55:02Z"
+          "published": "2026-12-26T22:46:06Z"
         },
         {
           "title": "141-year-old church on Vancouver Island burns down",
-          "title_ko": null,
+          "title_ko": "밴쿠버 섬의 141년 된 교회가 불에 탔습니다.",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdTAyemlrYUxYRGtCZWU5U18tamY4NW00VTI3NS05SUtXcl9hNVV5U0huQXV4UmVHekJEVFRBM3JiN0lNcGpqYW5TZ2JORERNRTlJcWxzV1RiRS1jakdWVzk2VjhVZzd1UTduNzlwbTktTGg4YnJxZkNUMjB6UElCM1EySVdqWjJYSHZiQ2QwcGtNV2VxZHN0ZWFoLVg?oc=5",
           "source": "CBC",
           "published": "2026-12-09T08:00:00Z"
         },
         {
-          "title": "Saanich Predators - Schedule",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ba3JNeFE0WkdMWlVGM0IxUjRZMDNfRmRsWnJrVEtZYjliVGxGTkJBMVZBZEZCVWZxSmRTRkI3elBPVWpIWHhQc1A4Mk9iMzRnX2VnVU5fcy1KMVhBWTZ3LVFhR19sS084eERlTURISWVlUlJG?oc=5",
-          "source": "FloHockey",
-          "published": "2026-12-12T02:26:00Z"
+          "title": "Minister’s statement on North Saanich adviser",
+          "title_ko": "North Saanich 고문에 대한 장관의 성명",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JZE1mbk93WU9PaVZPcU5JMzltbG9yR243d3J4bVB0bW1TZVdHWXVhc0htSFlJdjQyZnlsSUFtcGF4VGVKYVo5eTQ4S1p4NEJ6N1cxSTZVUzNVS05zWmtV?oc=5",
+          "source": "BC Gov News",
+          "published": "2026-06-16T21:40:14Z"
         }
       ]
     },
@@ -31,25 +31,25 @@
       "label": "Victoria",
       "articles": [
         {
-          "title": "Ferries cancelled as wind warning spreads across Greater Victoria, B.C. coast",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU2FBUC1SdUJ2QUFkWmdIWjM0WVVqcmNtX0VRU0c2VWZJTTFOSEZoV1kxRVlBNWNMaG9CS2NRMWtZT1Q1ZHVJdElSbmtyY3JCTzF3akp0OEkweEJZOE9RN25zam13S3R4ZEVKS2lvanNlb0F5aGlxa2ZaNEl4dlRfRnhzY3JKeGZzVGtERHczTmxybjUyaWhONmp1QTR6NGxmeW04?oc=5",
-          "source": "Victoria News",
-          "published": "2026-12-23T18:45:02Z"
+          "title": "Victoria, BC Current Weather",
+          "title_ko": "빅토리아, BC 현재 날씨",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenZSQmlkZk9fdTVvWlRJOGh3eHEwcHlYUGZOWG1YejBXMEtwUWFLb01xUVBXdm9sVzRZSlJBdXJZd3lmU2xqY2hBY3hWYzBseEI2RDZsMGROMld6VXktb0VRZEoyNGtWT0diNXp0Z24ydnM5QnlzWVlqX0Q5bS03RGZkemdjVTQ?oc=5",
+          "source": "The Weather Network",
+          "published": "1970-01-01T00:00:00Z"
         },
         {
-          "title": "Children and Youth with Support Needs - Province of British Columbia",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZjlndVdMZEhwbzhpUkh3SG1qS2dFR2I3cm5sTFQxNWREQnBGSEQzVjctSDJNaF9jeUhaMFU3MlRrYXVPTzVGN1N4TTRUSjBSREVYMHVOWEZDcWlBMllPaUNTT3BRMHEza1JYaXVYR1VHejNUSHhySlBQN2FFVW4wMWpxUmVxblZ2dk5JR2x2SEVJaGh2bW5aMWRfZGUwcXlEaEF2azhWaw?oc=5",
-          "source": "Government of British Columbia",
-          "published": "2026-12-23T08:00:00Z"
+          "title": "Child cancels Porter flight from Victoria and BC Ferries mechanical cancellations: CHEK's most read in August 2026",
+          "title_ko": "어린이가 Victoria 및 BC Ferries에서 Porter 항공편을 취소함 기계적 취소: 2026년 8월 CHEK에서 가장 많이 읽음",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZWR5S0tXVXhYN1MwQmw3STFFLUROdVh6OHlsOFN3emdkZjRfbDlOTnItdVFoNndZaXJxRzV4RGhGTU1qSWk1ZHZydWVQb1dKNVpoMDhhSkF2QXBUMVhGTXV2dW56RXpsa3N4V012TWI2b0NBQUlINVgtek9PN1NOVVNOQi13cEVLcFBSUmRSVEpOcmVabWZ3dVZFdDc5bDJrTFgwV0l1SW5SRTcyOVlmaERjb2Z1ak12R1NjeWxibWl0elFaMjMtUnhGU3ZiUUNuRmJWOXhyMlU?oc=5",
+          "source": "CHEK News",
+          "published": "2026-12-27T14:00:00Z"
         },
         {
-          "title": "Visit to Victoria, B.C.",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80RzJ5N2hNaEZQMHpHVFBVdHlSZ0ZNUVBiWFdFZnQ1OWFnVEx2dzdtZThzTmVpSGRrWXJxWFN2aXFwMjNwTlpDaFA3SXkzaTZKajBJaUFrd3hoMHBLaEE?oc=5",
-          "source": "Governor General of Canada",
-          "published": "2026-11-16T08:00:00Z"
+          "title": "Stormy weather across parts of B.C. disrupts Boxing Day travel",
+          "title_ko": "브리티시컬럼비아 일부 지역의 폭풍우로 인해 박싱 데이 여행이 중단되었습니다.",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMHRYMDh6eXgzRUUwcUNKVnJ6b293aWxGZXU5TkVmekRjN1BlNkVhOUpNYm5jdjBtbVgxZ00xNWV1ZTdTZTFsWE9BQkNhQ0dxZ2VZb18wTVlNNEhVQ1hob3ZJVFRHRlhjV3h6ZjZzeW9zaGhjWUJfbUlzcDNmV1BYaXUyLXRKUQ?oc=5",
+          "source": "CBC",
+          "published": "2026-12-27T03:50:44Z"
         }
       ]
     },
@@ -58,24 +58,24 @@
       "articles": [
         {
           "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
-          "title_ko": null,
+          "title_ko": "브리티시컬럼비아 해안에 바람이 휘몰아쳐 수천 명 전원 끊김, 페리 운항 중단",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0szbS1pYVo5N29RMXh0a01BUmk4YzZwSkRHOFBkUUNaVjQ4aExRYmhJV3RBQWhVcllZVW1zU3RZQzJsUHh6WnQ2QmVBcUdNQ0tMQXY5QjRYLU9oZElETDR2dWNWTHJaV0pCUnJPQWszdnRUUmZTUEtQNEJnSEtDX2lHTXdRM2V6UEFLLXBHOXZpaEUzTHV5ZTFZUGhkeUdPNVlJdFhKM1pYdw?oc=5",
           "source": "CTV News",
           "published": "2026-12-26T17:58:14Z"
         },
         {
-          "title": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUl8xYldPNWcta0ZLcUVJbkZFbWg1Tms5Slc1dFg5VkFpZmh4WlBmcmVWcGdWYXdBT2JCLUUtR1J5eWo1WllUQTNyazluRno5RXAwLVhjdEo1cEl1eDFvaTJoWXFiWnduMm4zcFVZZkRUSkd4eTNYeGx0dmY0WHhlWS1seGlSYjY1ZW5zUUlmUUwxNTdBTmJLQ1k0SGNzX01raktNOGI1NEhIaG5UcTVKczRKQXpjZzEzU0pCakR6QQ?oc=5",
-          "source": "CBC",
-          "published": "2026-12-24T06:15:07Z"
+          "title": "B.C. heat-pump rebate program put on ice",
+          "title_ko": "브리티시 컬럼비아 열 펌프 리베이트 프로그램 동결",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTTkpocXQ0RG9Vb3N0M3J3LVRlU0FjME1zS1FTZWVoX0tVREZObGpNR0ttQUt3LUhvZ044QThXR2V5SjhXX1N3THZEN1UxUHBuYTlDODBFdHpGdkQ4cHlxcWZNTkJTNDNBOS1pWExMTkVfZDlM?oc=5",
+          "source": "Vancouver Sun",
+          "published": "2026-12-24T13:00:00Z"
         },
         {
-          "title": "Family of slain Vancouver teen frustrated by years of court delays",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMS1oMW9yQjFJQTJaZm05SHJLa0xSOXRYODY4eVZFMG9zZWFCVGVGTGh2Z1dFdnpPSFdWUUw4NEtLT1FmY1ZPLVRvZGNUd014LTlTV1FyVm9TeFRJdHR0NzdORl9aNVl3YXdBZnJCLUVIWk1Jd2NvLWsxTFRjbzd6c08teERHVXBOMzZhMGJ5allVcEl0RHhGM3NB?oc=5",
-          "source": "Global News",
-          "published": "2026-12-24T02:30:54Z"
+          "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
+          "title_ko": "브리티시컬럼비아 해안에 바람이 휘몰아쳐 수천 명 전원 끊김, 페리 운항 중단",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFBLNjVtMGJNSVl3aFBpMDY4ZmJBZzFkMXNaSTZiLVlLbWVqSGlrd2lSdlBkNHRUc3JvOVowY3d3SlREaE5yOV8yOTdlUzAyRVdqTEdGZWVNTHJWaVlOSFNMN3RmT1FUV3RsdHJQcUd4SDdXY21xZXp0S1FHc29ZQWlTLWpxZm9DYnU4N0ZZUG1sbHNuNzN1a1ZWdkNrdkFJSmpRbGxycUM?oc=5",
+          "source": "Castanet",
+          "published": "2026-12-26T19:30:00Z"
         }
       ]
     },
@@ -83,25 +83,25 @@
       "label": "Canada",
       "articles": [
         {
-          "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1JKOEkwc2JMd0VmYTA2d0x5eXdhb2ZfZnpMcGdxaEdjSlZXV2NCUktoZ0xxME5fZThFWGh3M09JUTBrVG9mWVBJSjlyRHhFVjBvWENUUlVCMEpwX1JZVG05TFB4Q1dkWjdKaEJqS01FYno5RUFULWV6Q19FakNtZmtQcDJjd2ZTVlVlV1hfb2syeGRQdWpxVA?oc=5",
-          "source": "CBC",
-          "published": "2026-12-26T09:04:27Z"
-        },
-        {
-          "title": "Experts predict ‘roller coaster’ season for outdoor winter sports",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORHVkNU4weG1BSjRPRTF2Q1I0eEtQd0dOWmtYNTFUN2l1OVZMNUxvYWZNUWJXU0lsR0Q0dzNFYjExUVdYLUpfVUlRWmtscjZTRG5YS2RXcHg5SnVrbGJFanpNSVJKdGl4OVgxN2tJNU0zSUhYaC15aHlvZ2FHMVhUZjN3ZHB4ZzFQWHdtWWM5U0dlRXJSa1hZdVB3SVo?oc=5",
+          "title": "Premier Danielle Smith and Alberta gear up for 2027 election after tumultuous year",
+          "title_ko": "Danielle Smith 총리와 앨버타는 격동의 한 해를 보낸 후 2027년 선거를 준비합니다.",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3FjUkQxWDJMbEF0NGliSEtPM081LVRmME9fUVZzbzJPaFp3djVUZ1JiaERjWkVhM2ZiaHU4S1RiQm9USzhmTzN5SmJZekR0QjlkNFNXZWREV011aGx6NEk2WVdrV3A1bHJjUW9mQnZHYmdwRU9acFpVaFBWMEFnc21uR25SamNoYzhTbjRkTlFNbDhncDhReUQ3ZmJDWXRQQ3lJb1M1STBUYm1UQjFieWRrMnFNMlhpNlZ6aV9vWWU?oc=5",
           "source": "CTV News",
-          "published": "2026-12-26T11:00:00Z"
+          "published": "2026-12-27T12:32:58Z"
         },
         {
-          "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
-          "title_ko": null,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcm9mMHpPeG9EMXAtMXhTTnRXc3pvSzF1NVJuN3FLLVlvM1NTZWpqd1JUSUtSTHNUY1NfeWVWemtXakRRbVRUUkhYSmlnc1F6eFIyU2hYTldIRFZmalpDMFg1VktnV1JwUVotSzFRTTlTR2pMbk14Z0M5c2tmdEtOZlBHN3pYTVVNT1JKWkZRcUdzZnpIZHRBLTJka2Fuc0U?oc=5",
+          "title": "Laval police searching for missing teen girl who may be injured and in danger",
+          "title_ko": "부상을 입고 위험에 처한 실종된 10대 소녀를 수색하는 라발 경찰",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd1VlNkx0b0lOVlFaVUhsZGtjUWxaSTRrSlZjVXZKZHFhMGpFOTNnUVp4aGd5Q3hoZzlTOFVnLTRQWkxDSUttY3k2ajlZUHBFeFFMaGI3SzFnTVJpWnBUMnRGVEJvYkZOT3kxREMwMnh5azZtOEQ0b21oMlhkN2dOVXFuZ0xrajQxNXhpLUlJQWhFU19NSGE0YUlpOVFMXy1vZVk0d2lvYzBIUDE0ZFM4S3phdWZfWTY1OVE?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-27T14:45:39Z"
+        },
+        {
+          "title": "Square One Shopping Centre reopens after safety concerns prompt Boxing Day closure",
+          "title_ko": "박싱 데이(Boxing Day) 폐쇄로 인해 안전 문제로 인해 Square One 쇼핑센터가 다시 문을 열었습니다.",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeW5IZ0lpMllzRVlEcVBEYllEbUhhZURDSVpud0ZXbGtvVDVtalN2eGlLcXNOcllxUWhTQWI1WkZtZlc3dTVJNS1odUdwQ1RMNVRWVy12M0xnY3czZ3FNUzc3TklkTS1iVnJkUkJSMXpVcG1jUzJqRlNsRzFHeXhrTmJNWXBjdVRuTF85VlAtakw1bVo3VGlYSEVoTGlya3UzWjZ6bXg0WkFKUkh6enFr?oc=5",
           "source": "CBC",
-          "published": "2026-12-26T10:04:14Z"
+          "published": "2026-12-27T17:33:18Z"
         }
       ]
     }
