@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:11:23Z",
+  "updated_at": "2026-12-28T23:34:45Z",
   "sections": {
     "saanich": {
       "label": "Saanich",
@@ -58,7 +58,7 @@
       "articles": [
         {
           "title": "Bus fire in North Vancouver forces passengers to evacuate",
-          "title_ko": "노스밴쿠버 버스 화재, 승객 대피",
+          "title_ko": "노스밴쿠버 버스 화재로 승객 대피",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTgtY1V3bzYxR2RsYnVQTVZ5WGdOWkFoT1VuNDc2SWo5bWVjY01OdkFMSDA5NFlZRmR6MWI1LXktQ2tmcEc2bWs0emx4c19FMUF2V0VTM0djWURkUWxzS3ZmSExqdkswRjY1U0dxZ0t3MDdTb01zd3Bndy1PN2xwQ1lydktGa1RiWHFMSTBCLWl3RVVnWEQ2YlM0UzdUYm9jdWc?oc=5",
           "source": "CBC",
           "published": "2026-12-27T19:06:15Z"
@@ -71,11 +71,11 @@
           "published": "2026-12-28T17:42:59Z"
         },
         {
-          "title": "An ode to, and lament for, Vancouver's neighbourhood pubs",
-          "title_ko": "밴쿠버 인근 펍에 대한 찬사와 애도",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TVEF6TmxKUVZrZE95VVJ2MWRtYzJnRXBnUmd1LWQ1NzFxeDNUVkc0bXVjeDBqQXd2NFVwSGVuczJYVTNlR3Z1SlZxS3VDNlJIZllVTXhLeE5sekJYVkNhSWVRYTRodFlxSG9xRjdFV2Izel9BZm82MGFwTDI?oc=5",
-          "source": "Vancouver Sun",
-          "published": "2026-12-28T13:00:00Z"
+          "title": "$5,200 penalty imposed on B.C. tenant who ‘deliberately’ failed to pay rent",
+          "title_ko": "'고의로' 임대료를 지불하지 않은 브리티시 컬럼비아 세입자에게 $5,200의 벌금 부과",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMU5KQVhFNXFOUFR0YUwxckRTRFQxSHRxT0hXU2JfVUZkSHlySWZDYkR0Tml5dFBiOWxBVGZVYm9HQk5weENUVEdtZlhSMXpzRlRVQ2w0MHZ1Y1FkZXcxenM4angwZXhvdXhvN3RmTllnc2ZsQTlnVG1VZkxVcjJGMkhUUnNtMVpVTzR1V29vRTVOREoybzVqNWlhQmNrdm1fd2lIM1RlWFNvNWdqZWFVRmpVREN6V0FMT0ZBc3FB?oc=5",
+          "source": "CTV News",
+          "published": "2026-12-28T22:13:38Z"
         }
       ]
     },
@@ -90,18 +90,18 @@
           "published": "2026-12-28T17:55:51Z"
         },
         {
-          "title": "Crews working to recover 29-metre yacht submerged at Lunenburg Shipyard",
-          "title_ko": "Lunenburg 조선소에서 침수된 29미터 크기의 요트를 복구하는 승무원들",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSVB2WUFvTm1VdDY1M2gwWmdwMVdsNXFyTFFXZ2p2NGVWRVVFQVhTQ0tZLUh4dVZwLTl4akNZaUNKb2pXYWZMcE9EVXA0UHlOTFM3eFI5SzVPTTRQRUlrX3pyMk1GTF8tWDRvMEYtckVMWjVuY1ZJY3BuNl9YcU5wLTNueUk?oc=5",
-          "source": "CBC",
-          "published": "2026-12-28T21:48:55Z"
-        },
-        {
           "title": "Vancouver Island, parts of southern B.C. under wind and coastal flooding warnings",
           "title_ko": "밴쿠버 아일랜드, 브리티시컬럼비아 남부 일부 지역에 바람과 해안 홍수 경고가 내려졌습니다.",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc3lBWU4tQ0lIZWJDV3hLSnJsR3BSQktnbE9FNlIzY25CY0F3eTFNUGZTbFowOXBmZmJlV0ZLWF9aUWVyWVlidUZJTVAzSEdzYzBSUUVZUXEtRGhueVFwMUlDQ2tvc3JaNFVSbHVZWDM1eVhLQ2Nka1pudjlPeGVmMEM1UDdDR0MxeUdEMlQwOUJYbS1KY1JWRjdBRXpWbHJxVTRIWkpYazd4SWt1NzVFNmJVTWNyZmM?oc=5",
           "source": "Global News",
           "published": "2026-12-28T21:35:54Z"
+        },
+        {
+          "title": "Canadian tourist found dead, 3 Canadians arrested in Mexico",
+          "title_ko": "캐나다 관광객 숨진 채 발견, 멕시코서 캐나다인 3명 체포",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXdib2FMWndYVFF3MWl5c3hCQ1dGZEVuWkVoOWQ3VGFOcjlFYUtHU095VXl1N3huNkREQTVEWWpjS3QxZVkyT0k4YWRMbDY4TzRmd0Nqak1rRUk3WExRdXVHMFRyOTFodXpDVklmNWVCbWFaMnRJdlpERlpvYkdfaGRFWkxoZEh0RkxR?oc=5",
+          "source": "CBC",
+          "published": "2026-12-28T20:34:20Z"
         }
       ]
     }
